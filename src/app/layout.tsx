@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import Script from "next/script";
 // import { Libre_Baskerville } from "next/font/google";
 
 // Libre Baskerville
@@ -37,6 +38,22 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
+          {/* Google tag (gtag.js) */}
+          {/* Google tag (gtag.js) */}
+          <Script
+            async
+            src="https://www.googletagmanager.com/gtag/js?id=G-X649HWVX6M"
+            strategy="afterInteractive"
+          />
+          <Script id="google-analytics" strategy="afterInteractive">
+            {`
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-X649HWVX6M');
+            `}
+          </Script>
+
       <body className={`${montserrat.variable} ${libreBaskerville.variable} antialiased`}>
         {children}
       </body>
