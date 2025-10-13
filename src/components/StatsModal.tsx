@@ -203,27 +203,30 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
     <>
     {character && (
         <>
-        <div ref={leftRightRef}
-            className="left-right-buttons">
-            <div onClick={() => {fetchPrevCharacter(character)}}
-                className="left" 
-                tabIndex={0}
-                ref={leftRightRef}
-            >
-                &#10096;
+        {characterInfo !== EMPTY_CHARACTER &&
+            <div ref={leftRightRef}
+                className="left-right-buttons">
+                <div onClick={() => {fetchPrevCharacter(character)}}
+                    className="left" 
+                    tabIndex={0}
+                    ref={leftRightRef}
+                >
+                    &#10096;
+                </div>
+                <div onClick={() => {fetchNextCharacter(character)}}
+                    className="right" 
+                    tabIndex={0}
+                    ref={leftRightRef}
+                >
+                    &#10097;
+                </div>
             </div>
-            <div onClick={() => {fetchNextCharacter(character)}}
-                className="right" 
-                tabIndex={0}
-                ref={leftRightRef}
-            >
-                &#10097;
-            </div>
-        </div>
+        }
 
         <div ref={outerRef}
             className="outer-modal" 
-            onClick={outerModalClick}></div>
+            onClick={outerModalClick}>
+        </div>
 
         <div className="full-stats" ref={modalRef}>
             <header className="top-bar">
