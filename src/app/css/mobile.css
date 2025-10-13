@@ -109,7 +109,7 @@
         box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.3);
     }
     .promotion-boxes {
-        flex-direction: column;
+        flex-direction: column !important;
     }
     .skill-description {
         width: auto;

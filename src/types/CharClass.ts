@@ -1,5 +1,5 @@
 export type CharClass = {
-    className: String;
+    className: string;
     weapons: Record<string, string>;
     skills: Record<string, string[]>;
     classGrowthRates: {

@@ -1,5 +1,5 @@
 'use client'
-import { Card, Character } from '@/types/Character'
+import { Card } from '@/types/Character'
 import { getCards } from '@/services/getCards'
 import { useEffect, useState } from 'react';
 
@@ -26,7 +26,7 @@ export default function Cards({ character, setCurrentCharacter }: CardProps) {
             <h1>Character list:</h1>
 
             {isLoading && (
-                <h2 className="text-center pt-[20px] order-2">Loading...</h2>
+                <h2 className="loading text-center order-2">Loading...</h2>
             )}
             
             <div className="character-list">
@@ -47,7 +47,7 @@ export default function Cards({ character, setCurrentCharacter }: CardProps) {
             <div className="character-cards">
                 {cards.map(card => {
                     // add class growth rates to growth rates, get final_growth_rates
-                    let final_growth_rates: Record<string, string> = {};
+                    const final_growth_rates: Record<string, string> = {};
                     for (const stat of Object.keys(card.growthRates) as (keyof typeof card.growthRates)[]) {
                         const base = parseInt(card.growthRates[stat], 10);
                         const bonus = parseInt(card.startingClassGrowthRates[stat], 10);

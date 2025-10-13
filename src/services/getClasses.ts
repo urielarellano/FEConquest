@@ -4,7 +4,7 @@ import { CharClass } from '@/types/CharClass'
 interface ApiClass {
     class: string;
     weapons: Record<string, string>;
-    skills: Record<string, any>;
+    skills: Record<string, string[]>;
     classGrowthRates: Record<string, string>;
     classMaxStats: Record<string, string>;
 }

@@ -14,14 +14,14 @@ import { useEffect, useState } from "react";
 export default function Home() {
   const [currentCharacter, setCurrentCharacter] = useState('');
 
-  useEffect(() => {
-    async function warmup() {
-      await fetch(`/api/characters/Corrin`);
-      await fetch(`/api/characters/Corrin/next`);
-      await fetch(`/api/characters/Corrin/prev`);
-    }
-    warmup();
-  }, []);
+  // useEffect(() => {
+  //   async function warmup() {
+  //     await fetch(`/api/characters/Corrin`);
+  //     await fetch(`/api/characters/Corrin/next`);
+  //     await fetch(`/api/characters/Corrin/prev`);
+  //   }
+  //   warmup();
+  // }, []);
 
   useEffect(() => {
     console.log(currentCharacter);

@@ -23,9 +23,9 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
     const [showFathers, setShowFathers] = useState(false);
     const [showMothers, setShowMothers] = useState(false);
 
-    const classesDropdownRef = useRef(null);
-    const fathersDropdownRef = useRef(null);
-    const mothersDropdownRef = useRef(null);
+    const classesDropdownRef = useRef<HTMLDivElement>(null);
+    const fathersDropdownRef = useRef<HTMLDivElement>(null);
+    const mothersDropdownRef = useRef<HTMLDivElement>(null);
     const modalRef = useRef<HTMLDivElement>(null);
     const outerRef = useRef<HTMLDivElement>(null);
     const leftRightRef = useRef<HTMLDivElement>(null);
@@ -41,7 +41,7 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
             setTimeout(() => {
 
                 setCurrentCharacter('');
-            }, 1);
+            }, 300);
         }
     }
 
@@ -81,16 +81,23 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
 
     // handle clicks outside of dropdown menu
     useEffect(() => {
-        function handleClickOutside(event) {
+        function handleClickOutside(event: MouseEvent) {
+            const target = event.target as Node | null;
+            
             const outsideClasses =
                 classesDropdownRef.current &&
-                !classesDropdownRef.current.contains(event.target);
+                target &&
+                !classesDropdownRef.current.contains(target);
+
             const outsideFathers =
                 fathersDropdownRef.current &&
-                !fathersDropdownRef.current.contains(event.target);
+                target &&
+                !fathersDropdownRef.current.contains(target);
+
             const outsideMothers =
                 mothersDropdownRef.current &&
-                !mothersDropdownRef.current.contains(event.target);
+                target &&
+                !mothersDropdownRef.current.contains(target);
 
             // close all if clicked outside ANY open one
             if (
@@ -427,18 +434,22 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
                                 {classesInfo[1] && (
                                 <>
                                     <p>Class Promotions</p>
-                                    <ClassBox characterInfo={characterInfo} 
-                                        classInfo={classesInfo[1]}
-                                        fatherInfo={fatherInfo}
-                                        motherInfo={motherInfo}
-                                    />
+                                    <div className="promotion-boxes">
+
+                                        <ClassBox characterInfo={characterInfo} 
+                                            classInfo={classesInfo[1]}
+                                            fatherInfo={fatherInfo}
+                                            motherInfo={motherInfo}
+                                        />
+                                    
+                                        {classesInfo[2] && (<ClassBox characterInfo={characterInfo} 
+                                            classInfo={classesInfo[2]}
+                                            fatherInfo={fatherInfo}
+                                            motherInfo={motherInfo}
+                                        />)}
+                                    </div>
                                 </>
                                 )} 
-                                {classesInfo[2] && (<ClassBox characterInfo={characterInfo} 
-                                                        classInfo={classesInfo[2]}
-                                                        fatherInfo={fatherInfo}
-                                                        motherInfo={motherInfo}
-                                                    />)}
                             </div>
                         </div>
                     </section>
