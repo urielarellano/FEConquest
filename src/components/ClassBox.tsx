@@ -80,9 +80,16 @@ export default function ClassBox({ characterInfo, classInfo, fatherInfo, motherI
                             e.currentTarget.src = `/sprites/default_sprites/${characterInfo.gender}-${classInfo.className}.gif`
                     }}
                     className='sprite'
-                    alt="base class name" 
+                    alt="base class name"
                 />
-                <div>{classInfo.className}</div>
+                <div className='max-w-[210px]'>
+                    {classInfo.className}
+                    {classInfo.className === 'Hoshido Noble' && (
+                        <span style={{ fontSize: '14px', fontStyle: 'italic', color: '#555' }}>
+                        {' (Birthright/Revelation Only)'}
+                        </span>
+                    )}
+                </div>
             </h1>
 
             <div className="weapon-ranks">
