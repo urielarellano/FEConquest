@@ -1,3 +1,4 @@
+import { EMPTY_CHARACTER } from "@/services/getCharacter";
 import { Character } from "@/types/Character"
 import { CharClass } from "@/types/CharClass"
 import { useEffect } from "react";
@@ -17,34 +18,22 @@ export default function ClassBox({ characterInfo, classInfo, fatherInfo, motherI
     const addGrowthRates = (char_info: typeof characterInfo.growthRates, class_info: typeof classInfo.classGrowthRates) => {
         const final_rates: Record<string, string> = {};
         for (const stat of Object.keys(char_info) as (keyof typeof char_info)[]) {
-            console.log('--------', stat, '---------');
             
             let base = parseInt(char_info[stat], 10);
-            console.log('real base: ', base);
             if (characterInfo.isChild && 
                 characterInfo.fathers.length === 1 &&
                 motherInfo.name !== '') {
-                console.log(motherInfo.name);
-                //console.log(characterInfo.name, ' child growth rates: ', base);
                 const mother_base = parseInt(motherInfo.growthRates[stat], 10);
-                //console.log('mother growth rates: ', mother_base);
                 base = Math.floor((base + mother_base) / 2);
-                //console.log('true child growth rates: ', base);
             } else if (characterInfo.isChild && 
                     characterInfo.mothers.length === 1 &&
                     fatherInfo.name !== '') {
-                console.log(fatherInfo.name)
-                //console.log('child growth rates: ', base);
                 const father_base = parseInt(fatherInfo.growthRates[stat], 10);
-                //console.log('father growth rates: ', father_base);
                 base = Math.floor((base + father_base) / 2);
-                //console.log(characterInfo.name, ' true child growth rates: ', base);
             }
 
             const bonus = parseInt(class_info[stat], 10);
             const final_rate = base + bonus;
-            console.log('base: ', base);
-            console.log('bonus: ', bonus);
             final_rates[stat] = final_rate.toString();
         }
         return final_rates
@@ -58,7 +47,6 @@ export default function ClassBox({ characterInfo, classInfo, fatherInfo, motherI
             
             const base = parseInt(class_info[stat], 10);
             const bonus = Number(char_info[stat] || "0");
-            //console.log(stat, ' | class max stat: ', base, ' || char stat modifier: ', bonus);
             let final_rate = base + bonus;
 
             if (characterInfo.isChild) {
@@ -76,12 +64,15 @@ export default function ClassBox({ characterInfo, classInfo, fatherInfo, motherI
     let final_max_stats = addMaxStats(characterInfo.maxStats, classInfo.classMaxStats);
     
     useEffect(() => {
-        final_growth_rates = addGrowthRates(characterInfo.growthRates, classInfo.classGrowthRates);
-        final_max_stats = addMaxStats(characterInfo.maxStats, classInfo.classMaxStats);
+        if (characterInfo !== EMPTY_CHARACTER) {
+            final_growth_rates = addGrowthRates(characterInfo.growthRates, classInfo.classGrowthRates);
+            final_max_stats = addMaxStats(characterInfo.maxStats, classInfo.classMaxStats);
+        }
     }, [fatherInfo, motherInfo])
     
 
     return (
+        
         <div className="class-box">
             <h1 className="class-title">
                 <img src={`/sprites/${characterInfo.name}/${characterInfo.name}-${classInfo.className}.gif`}
@@ -110,7 +101,7 @@ export default function ClassBox({ characterInfo, classInfo, fatherInfo, motherI
             </div>
 
             <div className="skill-list">
-                {(() => {
+                {characterInfo.personalSkill && (() => {
                     const [skillName, [desc, icon]] = Object.entries(characterInfo.personalSkill)[0];
                     return (
                         <div className="skill"

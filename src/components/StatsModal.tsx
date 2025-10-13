@@ -33,6 +33,10 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
 
     // close modal
     const outerModalClick = () => {
+        setCharacterInfo(EMPTY_CHARACTER);
+        setClassesInfo([]);
+        setMotherInfo(EMPTY_CHARACTER);
+        setFatherInfo(EMPTY_CHARACTER);
         if (modalRef.current && outerRef.current && leftRightRef.current) {
             leftRightRef.current.style.display = 'none !important';
             outerRef.current.style.display = 'none';
@@ -232,11 +236,15 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
             <div className="content-area">
                 {/* character fullsize art and name */}
                 <section className="character-panel">
-                    <img src={`/fullsize_art/${characterInfo.name}-fullsize.webp`}
-                        alt={`${characterInfo.name} fullsize`} 
-                        className="character-fullsize" 
-                    />
-                    <h1 className="character-name">{characterInfo.name}</h1>
+                    {characterInfo.name && (
+                        <>
+                        <img src={`/fullsize_art/${characterInfo.name}-fullsize.webp`}
+                            alt={`${characterInfo.name} fullsize`} 
+                            className="character-fullsize" 
+                        />
+                        <h1 className="character-name">{characterInfo.name}</h1>
+                        </>
+                    )}
                 </section>
 
                 {/* set class/father/mother choices */}
