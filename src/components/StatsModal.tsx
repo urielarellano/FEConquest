@@ -1,0 +1,456 @@
+'use client'
+import { getCharacter, getNextCharacter, getPrevCharacter } from '@/services/getCharacter';
+import { getClasses } from '@/services/getClasses';
+import { Character } from '@/types/Character';
+import { CharClass } from '@/types/CharClass';
+import { EMPTY_CHARACTER } from '@/services/getCharacter';
+
+import { useEffect, useRef, useState } from 'react';
+import ClassBox from './ClassBox';
+
+interface StatsModalProps {
+  character: string;
+  setCurrentCharacter: React.Dispatch<React.SetStateAction<string>>;
+}
+
+export default function StatsModal({ character, setCurrentCharacter }: StatsModalProps) {
+    const [characterInfo, setCharacterInfo] = useState<Character>(EMPTY_CHARACTER);
+    const [classesInfo, setClassesInfo] = useState<CharClass[]>([]);
+    const [motherInfo, setMotherInfo] = useState<Character>(EMPTY_CHARACTER);
+    const [fatherInfo, setFatherInfo] = useState<Character>(EMPTY_CHARACTER);
+    const [loading, setLoading] = useState(false);
+    const [showClasses, setShowClasses] = useState(false);
+    const [showFathers, setShowFathers] = useState(false);
+    const [showMothers, setShowMothers] = useState(false);
+
+    const classesDropdownRef = useRef(null);
+    const fathersDropdownRef = useRef(null);
+    const mothersDropdownRef = useRef(null);
+    const modalRef = useRef<HTMLDivElement>(null);
+    const outerRef = useRef<HTMLDivElement>(null);
+    const leftRightRef = useRef<HTMLDivElement>(null);
+
+
+    // close modal
+    const outerModalClick = () => {
+        if (modalRef.current && outerRef.current && leftRightRef.current) {
+            leftRightRef.current.style.display = 'none !important';
+            outerRef.current.style.display = 'none';
+            modalRef.current.classList.add('reverse-animation');
+            // wait for the animation to finish before closing
+            setTimeout(() => {
+
+                setCurrentCharacter('');
+            }, 1);
+        }
+    }
+
+    // toggle classes/mothers/fathers dropdowns
+    const toggleClassesDropdown = () => {
+        setShowClasses(prev => {
+            const next = !prev;
+            if (next) {
+                setShowFathers(false);
+                setShowMothers(false);
+            }
+            return next;
+        });
+    };
+
+    const toggleFathersDropdown = () => {
+        setShowFathers(prev => {
+            const next = !prev;
+            if (next) {
+                setShowClasses(false);
+                setShowMothers(false);
+            }
+            return next;
+        });
+    };
+
+    const toggleMothersDropdown = () => {
+        setShowMothers(prev => {
+            const next = !prev;
+            if (next) {
+                setShowClasses(false);
+                setShowFathers(false);
+            }
+            return next;
+        });
+    };
+
+    // handle clicks outside of dropdown menu
+    useEffect(() => {
+        function handleClickOutside(event) {
+            const outsideClasses =
+                classesDropdownRef.current &&
+                !classesDropdownRef.current.contains(event.target);
+            const outsideFathers =
+                fathersDropdownRef.current &&
+                !fathersDropdownRef.current.contains(event.target);
+            const outsideMothers =
+                mothersDropdownRef.current &&
+                !mothersDropdownRef.current.contains(event.target);
+
+            // close all if clicked outside ANY open one
+            if (
+                (showClasses && outsideClasses) ||
+                (showFathers && outsideFathers) ||
+                (showMothers && outsideMothers)
+            ) {
+                setShowClasses(false);
+                setShowFathers(false);
+                setShowMothers(false);
+            }
+        }
+
+        document.addEventListener('mousedown', handleClickOutside);
+        return () => document.removeEventListener('mousedown', handleClickOutside);
+    }, [showClasses, showFathers, showMothers])
+
+    // update character info
+    async function fetchNextCharacter(character_name: string) {
+        if (loading) return;
+        setLoading(true);
+        const character_info = await getNextCharacter(character_name);
+        if (character_info.name !== '') {
+            setCharacterInfo(character_info);
+            setCurrentCharacter(character_info.name);
+        }
+        setLoading(false);
+    }
+    async function fetchPrevCharacter(character_name: string) {
+        if (loading) return;
+        setLoading(true);
+        const character_info = await getPrevCharacter(character_name);
+        if (character_info.name !== '') {
+            setCharacterInfo(character_info);
+            setCurrentCharacter(character_info.name);
+        }
+        setLoading(false);
+    }
+    // get classes info
+    // parameter: string with one or more classes separated by comma
+    // e.g. 'Archer,Sniper,Bow Knight'
+    async function fetchClassesInfo(classes: string) {
+        const classes_info = await getClasses(classes);
+        setClassesInfo(classes_info);
+    }
+
+    // get parent character info
+    async function fetchParentInfo(parent_name: string) {
+        const parent_info = await getCharacter(parent_name);
+        if (parent_info.gender === 'M' || 
+            (character === 'Kana F' && parent_info.name === 'Corrin') ||
+            (character === 'Shigure' && parent_info.name === 'Corrin')) {
+            setFatherInfo(parent_info);
+        } else {
+            setMotherInfo(parent_info);
+        }
+    }
+
+    // load character info, classes info and father/mother info
+    // whenever character changes
+    useEffect(() => {
+        async function fetchData() {
+            const character_info = await getCharacter(character);
+            setCharacterInfo(character_info);
+
+            const start_classes_string = character_info.baseClass.join(",");
+            await fetchClassesInfo(start_classes_string);
+            
+            if (character_info.fathers.length === 1) {
+                setMotherInfo(EMPTY_CHARACTER);
+                await fetchParentInfo(character_info.fathers[0]);
+            }
+            else if (character_info.mothers.length === 1) {
+                setFatherInfo(EMPTY_CHARACTER);
+                await fetchParentInfo(character_info.mothers[0]);
+            }
+        }
+        fetchData();
+    }, [character]);
+
+
+    useEffect(() => {
+
+        const handleKeyDown = (e: KeyboardEvent) => {
+            if (e.key === "ArrowLeft") fetchPrevCharacter(character);
+            if (e.key === "ArrowRight") fetchNextCharacter(character);
+        };
+
+        window.addEventListener("keydown", handleKeyDown);
+
+        // Cleanup
+        return () => {
+            window.removeEventListener("keydown", handleKeyDown);
+        };
+    }, [classesInfo, character]);
+
+
+    return (
+    <>
+    {character && (
+        <>
+        <div ref={leftRightRef}
+            className="left-right-buttons">
+            <div onClick={() => {fetchPrevCharacter(character)}}
+                className="left" 
+                tabIndex={0}
+                ref={leftRightRef}
+            >
+                &#10096;
+            </div>
+            <div onClick={() => {fetchNextCharacter(character)}}
+                className="right" 
+                tabIndex={0}
+                ref={leftRightRef}
+            >
+                &#10097;
+            </div>
+        </div>
+
+        <div ref={outerRef}
+            className="outer-modal" 
+            onClick={outerModalClick}></div>
+
+        <div className="full-stats" ref={modalRef}>
+            <header className="top-bar">
+                <div>
+                    Close Character Info
+                    <div onClick={outerModalClick}>&#10005;</div>
+                </div>
+            </header>
+
+            <div className="content-area">
+                {/* character fullsize art and name */}
+                <section className="character-panel">
+                    <img src={`/fullsize_art/${characterInfo.name}-fullsize.webp`}
+                        alt={`${characterInfo.name} fullsize`} 
+                        className="character-fullsize" 
+                    />
+                    <h1 className="character-name">{characterInfo.name}</h1>
+                </section>
+
+                {/* set class/father/mother choices */}
+                {classesInfo.length > 0 && (
+                    <section className="class-info-panel">
+                        <div className="class-choices">
+                            {/* choose class */}
+                            <div className="choose-class" ref={classesDropdownRef}>
+                                <p>Set Class:</p>
+                                <button className='dropdown-button'
+                                    onClick={toggleClassesDropdown}>
+                                    {classesInfo[0].className}<span>&#10095;</span>
+                                </button>
+                                {showClasses &&
+                                    <div className={`dropdown-menu ${characterInfo.isChild ? '' : 'adult-dropdown'}`} >
+                                        <div className="heart-sets">
+                                            {/* if adult character, set heart classes */}
+                                            {!characterInfo.isChild && (
+                                                <>
+                                                <h3 className="font-bold">Heart Sets</h3>
+                                                <p onClick={() => {
+                                                    toggleClassesDropdown();
+                                                    fetchClassesInfo(`${characterInfo.baseClass.join(',')}`)}}
+                                                    className="class-choice"
+                                                >
+                                                    <img 
+                                                        src={`/sprites/${characterInfo.name}/${characterInfo.name}-${characterInfo.baseClass[0]}.gif`}
+                                                        alt={`${characterInfo.name} ${characterInfo.baseClass[0]} sprite`}
+                                                        style={{ width: 'auto', maxHeight: '24px' }} 
+                                                    /> 
+                                                    <span>{'Base - ' + `${characterInfo.baseClass.join('/ ')}`}</span>
+                                                </p>
+                                                {Object.entries(characterInfo.heartSets).map(([start_class, classes]) => (
+                                                    <p key={`${classes.join('-')}`}
+                                                        onClick={() => {
+                                                            toggleClassesDropdown();
+                                                            fetchClassesInfo(`${classes.join(',')}`)}}
+                                                        className="class-choice"
+                                                    >
+                                                        <img 
+                                                            src={`/sprites/${characterInfo.name}/${characterInfo.name}-${classes[0]}.gif`}
+                                                            onError={e => {
+                                                                    e.currentTarget.src = `/sprites/default_sprites/${characterInfo.gender}-${classes[0]}.gif`
+                                                            }}
+                                                            alt={`${characterInfo.name} ${classes[0]} sprite`}
+                                                            style={{ width: 'auto', maxHeight: '24px' }} 
+                                                        /> 
+                                                        <span>{`${classes.join('/ ')}`}</span>
+                                                    </p>
+                                                ))}
+                                                </>
+                                            )}
+                                            {/* if child character, set parent classes */}
+                                            {characterInfo.isChild && (
+                                                <>
+                                                <h3 className="font-bold">Parent (Heart) Sets</h3>
+                                                <p onClick={() => {
+                                                    toggleClassesDropdown();
+                                                    fetchClassesInfo(`${characterInfo.baseClass.join(',')}`)}}
+                                                    className='class-choice'
+                                                >
+                                                    <img 
+                                                        src={`/sprites/${characterInfo.name}/${characterInfo.name}-${characterInfo.baseClass[0]}.gif`}
+                                                        alt={`${characterInfo.name} ${characterInfo.baseClass[0]} sprite`}
+                                                        style={{ width: 'auto', maxHeight: '24px' }} 
+                                                    />
+                                                    <span>{'Base - ' + `${characterInfo.baseClass.join('/ ')}`}</span>
+                                                </p>
+                                                {Object.entries(characterInfo.heartSets).map(([parent_name, classes]) => (
+                                                    <p key={parent_name}
+                                                        onClick={() => {
+                                                            fetchParentInfo(parent_name);
+                                                            toggleClassesDropdown();
+                                                            fetchClassesInfo(`${classes.join(',')}`)}}
+                                                        className='class-choice'
+                                                    >
+                                                        <img 
+                                                            src={`/sprites/${parent_name}/${parent_name}-${classes[0]}.gif`}
+                                                            alt={`${parent_name} ${classes[0]} sprite`}
+                                                            style={{ width: 'auto', maxHeight: '24px' }} 
+                                                        /> 
+                                                        <span>{parent_name + ' - ' +  `${classes.join('/ ')}`}</span>
+                                                    </p>
+                                                ))}
+                                                </>
+                                            )}
+                                        </div>
+
+                                        <div className="partner-sets">
+                                            <h3 className="font-bold">Partner Sets</h3>
+                                            {Object.entries(characterInfo.partnerSets).map(([partner_name, classes]) => (
+                                                <p key={partner_name}
+                                                    onClick={() => {
+                                                        toggleClassesDropdown();
+                                                        fetchClassesInfo(`${classes.join(',')}`)}}
+                                                    className="class-choice"
+                                                >
+                                                    <img 
+                                                        src={`/sprites/${partner_name}/${partner_name}-${classes[0]}.gif`}
+                                                        alt={`${partner_name} ${classes[0]} sprite`}
+                                                        style={{ width: 'auto', maxHeight: '24px' }} 
+                                                    />
+                                                    <span>{partner_name + ' - ' + `${classes.join('/ ')}`}</span>
+                                                </p>
+                                            ))}
+                                        </div>
+
+                                        <div className="buddy-sets">
+                                            <h3 className="font-bold">Buddy Sets</h3>
+                                            {Object.entries(characterInfo.buddySets).map(([buddy_name, classes]) => (
+                                                <p  key={buddy_name}
+                                                    onClick={() => {
+                                                        toggleClassesDropdown();
+                                                        fetchClassesInfo(`${classes.join(',')}`)}}
+                                                    className="class-choice"
+                                                >
+                                                    <img 
+                                                        src={`/sprites/${buddy_name}/${buddy_name}-${classes[0]}.gif`}
+                                                        alt={`${buddy_name} ${classes[0]} sprite`}
+                                                        style={{ width: 'auto', maxHeight: '24px' }} 
+                                                    />
+                                                    <span>{buddy_name + ' - ' + `${classes.join('/ ')}`}</span>
+                                                </p>
+                                            ))}
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+
+                            {/* choose father/mother */}
+                            {characterInfo.isChild && (
+                            <>
+                                {/* set father */}
+                                <div className="choose-father" ref={fathersDropdownRef}>
+                                    <p>Set Father:</p>
+                                    <button className='dropdown-button'
+                                        onClick={toggleFathersDropdown}>
+                                        {fatherInfo.name || 'None'}<span>&#10095;</span>
+                                    </button>
+                                    {showFathers && (
+                                        <div className="dropdown-menu father-dropdown-menu">
+                                            <h3 className='font-bold'>Fathers</h3>
+                                            {characterInfo.fathers.map(father => (
+                                                <p key={father}
+                                                    onClick={() => {
+                                                        toggleFathersDropdown();
+                                                        fetchParentInfo(father)}}
+                                                    className='class-choice'
+                                                >
+                                                    &#10146; {father}
+                                                </p>
+                                            ))}
+                                        </div>
+                                    )}
+                                </div>
+
+                                {/* set mother */}
+                                <div className="choose-mother" ref={mothersDropdownRef}>
+                                    <p>Set Mother:</p>
+                                    <button className='dropdown-button'
+                                        onClick={toggleMothersDropdown}>
+                                        {motherInfo.name || 'None'}<span>&#10095;</span>
+                                    </button>
+                                    {showMothers && (
+                                        <div className="dropdown-menu mother-dropdown-menu">
+                                            <h3 className="font-bold">Mothers</h3>
+                                            {characterInfo.mothers.map(mother => (
+                                                <p key={mother} 
+                                                    onClick={() => {
+                                                        toggleMothersDropdown();
+                                                        fetchParentInfo(mother)}}
+                                                    className='class-choice'
+                                                >
+                                                    &#10146; {mother}
+                                                </p>
+                                            ))}
+                                        </div>
+                                    )}
+                                </div>
+                            </>
+                            )}
+                        </div>
+
+                        {/* class cards */}
+                        <div className="class-cards">
+                            <div className="base">
+                                <p>Base Class</p>
+                                <ClassBox characterInfo={characterInfo} 
+                                    classInfo={classesInfo[0]}
+                                    fatherInfo={fatherInfo}
+                                    motherInfo={motherInfo}
+                                />
+                            </div>
+                            <div className="promotions">
+                                {classesInfo[1] && (
+                                <>
+                                    <p>Class Promotions</p>
+                                    <ClassBox characterInfo={characterInfo} 
+                                        classInfo={classesInfo[1]}
+                                        fatherInfo={fatherInfo}
+                                        motherInfo={motherInfo}
+                                    />
+                                </>
+                                )} 
+                                {classesInfo[2] && (<ClassBox characterInfo={characterInfo} 
+                                                        classInfo={classesInfo[2]}
+                                                        fatherInfo={fatherInfo}
+                                                        motherInfo={motherInfo}
+                                                    />)}
+                            </div>
+                        </div>
+                    </section>
+                )}
+            </div>
+        </div>
+        </>
+    )}
+    </>
+  )
+}
+
+// onClick={() => fetchParentInfo('Selena')}
+// <ClassDetails characterInfo={characterInfo} classesInfo={classesInfo}/>
+// http://localhost:4000/classes?names=

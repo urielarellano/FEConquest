@@ -1,0 +1,5523 @@
+[
+  {
+    "name": "Corrin",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Nohr Princess",
+    "startLevel": "1",
+    "baseStats": {
+      "HP": "19*",
+      "Str": "7*",
+      "Mag": "4*",
+      "Skl": "7*",
+      "Spd": "6*",
+      "Lck": "5*",
+      "Def": "6*",
+      "Res": "2*",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Supportive": [
+        "When user is the support unit, if the lead unit has a C Support or higher, the lead unit’s Hit Rate +10, damage +2 and damage received -2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_127.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "45",
+      "Str": "45",
+      "Mag": "30",
+      "Skl": "40",
+      "Spd": "45",
+      "Lck": "45",
+      "Def": "35",
+      "Res": "25"
+    },
+    "maxStats": {
+      "Str": "0",
+      "Mag": "0",
+      "Skl": "0",
+      "Spd": "0",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "0"
+    },
+    "baseClass": [
+      "Nohr Princess",
+      "Nohr Noble",
+      "Hoshido Noble"
+    ],
+    "heartSets": {
+      "Archer": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Cavalier": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Dark Mage": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Fighter": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Apothecary": [
+        "Apothecary",
+        "Mechanist",
+        "Merchant"
+      ],
+      "Knight": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Spear Fighter": [
+        "Spear Fighter",
+        "Spear Master",
+        "Basara"
+      ],
+      "Mercenary": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Ninja": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Oni Savage": [
+        "Oni Savage",
+        "Oni Chieftain",
+        "Blacksmith"
+      ],
+      "Outlaw": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Sky Knight": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Troubadour": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Shrine Maiden": [
+        "Shrine Maiden",
+        "Priestess",
+        "Onmyoji"
+      ],
+      "Samurai": [
+        "Samurai",
+        "Swordmaster",
+        "Master of Arms"
+      ],
+      "Diviner": [
+        "Diviner",
+        "Onmyoji",
+        "Basara"
+      ],
+      "Wyvern Rider": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    },
+    "partnerSets": {},
+    "buddySets": {}
+  },
+  {
+    "name": "Azura",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Songstress",
+    "startLevel": "1",
+    "baseStats": {
+      "HP": "16",
+      "Str": "5",
+      "Mag": "2",
+      "Skl": "8",
+      "Spd": "8",
+      "Lck": "6",
+      "Def": "4",
+      "Res": "7",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Healing Descant": [
+        "Allies within a 2 tile radius recover 10% HP at the start of the user’s Turn",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_133.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "25",
+      "Str": "50",
+      "Mag": "25",
+      "Skl": "60",
+      "Spd": "60",
+      "Lck": "40",
+      "Def": "15",
+      "Res": "35"
+    },
+    "maxStats": {
+      "Str": "0",
+      "Mag": "0",
+      "Skl": "+1",
+      "Spd": "+3",
+      "Lck": "0",
+      "Def": "-3",
+      "Res": "0"
+    },
+    "baseClass": [
+      "Songstress"
+    ],
+    "heartSets": {
+      "Sky Knight": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ]
+    },
+    "partnerSets": {
+      "Jakob": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Leo": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Odin": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Keaton": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ]
+    }
+  },
+  {
+    "name": "Felicia",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Maid",
+    "startLevel": "1",
+    "baseStats": {
+      "HP": "19",
+      "Str": "5",
+      "Mag": "9",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "12",
+      "Def": "5",
+      "Res": "9",
+      "Mov": "6"
+    },
+    "personalSkill": {
+      "Devoted Partner": [
+        "If the Avatar is the lead unit, Avatar’s damage +2, damage received -2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_129.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "40",
+      "Str": "10",
+      "Mag": "35",
+      "Skl": "30",
+      "Spd": "40",
+      "Lck": "55",
+      "Def": "15",
+      "Res": "35"
+    },
+    "maxStats": {
+      "Str": "-2",
+      "Mag": "+2",
+      "Skl": "0",
+      "Spd": "+1",
+      "Lck": "0",
+      "Def": "-1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Troubadour",
+      "Maid",
+      "Strategist"
+    ],
+    "heartSets": {
+      "Mercenary": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "partnerSets": {
+      "Jakob": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Leo": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Odin": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Keaton": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Flora": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ]
+    }
+  },
+  {
+    "name": "Jakob",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Butler",
+    "startLevel": "1",
+    "baseStats": {
+      "HP": "21",
+      "Str": "8",
+      "Mag": "6",
+      "Skl": "12",
+      "Spd": "9",
+      "Lck": "10",
+      "Def": "7",
+      "Res": "6",
+      "Mov": "6"
+    },
+    "personalSkill": {
+      "Evasive Partner": [
+        "If the Avatar is the lead unit, Avatar’s Avoid +15, damage received -3",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_130.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "50",
+      "Str": "30",
+      "Mag": "15",
+      "Skl": "40",
+      "Spd": "35",
+      "Lck": "45",
+      "Def": "25",
+      "Res": "25"
+    },
+    "maxStats": {
+      "Str": "+2",
+      "Mag": "-2",
+      "Skl": "+2",
+      "Spd": "0",
+      "Lck": "-1",
+      "Def": "0",
+      "Res": "-1"
+    },
+    "baseClass": [
+      "Troubadour",
+      "Butler",
+      "Strategist"
+    ],
+    "heartSets": {
+      "Cavalier": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "partnerSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ]
+    },
+    "buddySets": {}
+  },
+  {
+    "name": "Silas",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Cavalier",
+    "startLevel": "6",
+    "baseStats": {
+      "HP": "22",
+      "Str": "11",
+      "Mag": "0",
+      "Skl": "9",
+      "Spd": "8",
+      "Lck": "7",
+      "Def": "10",
+      "Res": "5",
+      "Mov": "7"
+    },
+    "personalSkill": {
+      "Vow of Friendship": [
+        "If the Avatar is an ally, when the Avatar is under half HP, user’s damage +3 and damage received -3",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_137.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "40",
+      "Str": "45",
+      "Mag": "5",
+      "Skl": "50",
+      "Spd": "40",
+      "Lck": "40",
+      "Def": "40",
+      "Res": "25"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "0",
+      "Skl": "+2",
+      "Spd": "0",
+      "Lck": "-1",
+      "Def": "0",
+      "Res": "-1"
+    },
+    "baseClass": [
+      "Cavalier",
+      "Paladin",
+      "Great Knight"
+    ],
+    "heartSets": {
+      "Mercenary": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "partnerSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Peri": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ]
+    },
+    "buddySets": {
+      "Jakob": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ]
+    }
+  },
+  {
+    "name": "Kaze",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Ninja",
+    "startLevel": "3",
+    "baseStats": {
+      "HP": "19",
+      "Str": "7",
+      "Mag": "0",
+      "Skl": "9",
+      "Spd": "12",
+      "Lck": "4",
+      "Def": "5",
+      "Res": "10",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Miraculous Save": [
+        "When user is the support unit, the lead unit has a Luck% chance of surviving a fatal attack with 1 HP",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_132.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "55",
+      "Str": "40",
+      "Mag": "0",
+      "Skl": "45",
+      "Spd": "65",
+      "Lck": "20",
+      "Def": "20",
+      "Res": "35"
+    },
+    "maxStats": {
+      "Str": "-2",
+      "Mag": "0",
+      "Skl": "+2",
+      "Spd": "+3",
+      "Lck": "-2",
+      "Def": "-1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Ninja",
+      "Master Ninja",
+      "Mechanist"
+    ],
+    "heartSets": {
+      "Samurai": [
+        "Samurai",
+        "Swordmaster",
+        "Master of Arms"
+      ]
+    },
+    "partnerSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "buddySets": {
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    }
+  },
+  {
+    "name": "Mozu",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Villager",
+    "startLevel": "1",
+    "baseStats": {
+      "HP": "16",
+      "Str": "6",
+      "Mag": "0",
+      "Skl": "5",
+      "Spd": "7",
+      "Lck": "3",
+      "Def": "4",
+      "Res": "1",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Forager": [
+        "When standing on Mountain, Woods, Waste or Field terrain, the user recovers 20% HP at the start of the Turn",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_173.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "30",
+      "Str": "40",
+      "Mag": "5",
+      "Skl": "50",
+      "Spd": "55",
+      "Lck": "45",
+      "Def": "35",
+      "Res": "30"
+    },
+    "maxStats": {
+      "Str": "0",
+      "Mag": "0",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "0",
+      "Res": "-2"
+    },
+    "baseClass": [
+      "Villager",
+      "Master of Arms",
+      "Merchant"
+    ],
+    "heartSets": {
+      "Archer": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ]
+    },
+    "partnerSets": {
+      "Jakob": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Leo": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Odin": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Keaton": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ]
+    }
+  },
+  {
+    "name": "Shura",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Adventurer",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "34",
+      "Str": "20",
+      "Mag": "11",
+      "Skl": "23",
+      "Spd": "27",
+      "Lck": "15",
+      "Def": "14",
+      "Res": "24",
+      "Mov": "6+1"
+    },
+    "personalSkill": {
+      "Highwayman": [
+        "When user triggers the battle, if the enemy cannot counter-attack, enemy’s Strength and Speed -3 after the battle (stats recover by 1 each Turn)",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_152.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "30",
+      "Str": "25",
+      "Mag": "10",
+      "Skl": "20",
+      "Spd": "35",
+      "Lck": "30",
+      "Def": "15",
+      "Res": "35"
+    },
+    "maxStats": {
+      "Str": "-1",
+      "Mag": "0",
+      "Skl": "-1",
+      "Spd": "+3",
+      "Lck": "-1",
+      "Def": "-2",
+      "Res": "+2"
+    },
+    "baseClass": [
+      "Outlaw",
+      "Adventurer",
+      "Bow Knight"
+    ],
+    "heartSets": {
+      "Fighter": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Ninja": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ]
+    },
+    "partnerSets": {},
+    "buddySets": {}
+  },
+  {
+    "name": "Xander",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Paladin",
+    "startLevel": "3",
+    "baseStats": {
+      "HP": "40",
+      "Str": "15",
+      "Mag": "1",
+      "Skl": "14",
+      "Spd": "13",
+      "Lck": "15",
+      "Def": "14+4",
+      "Res": "7",
+      "Mov": "8"
+    },
+    "personalSkill": {
+      "Chivalry": [
+        "When enemy’s HP is at maximum, damage +2 and damage received -2 during the battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_168.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "45",
+      "Str": "50",
+      "Mag": "5",
+      "Skl": "40",
+      "Spd": "35",
+      "Lck": "60",
+      "Def": "40",
+      "Res": "15"
+    },
+    "maxStats": {
+      "Str": "+2",
+      "Mag": "-1",
+      "Skl": "-1",
+      "Spd": "-1",
+      "Lck": "+2",
+      "Def": "+1",
+      "Res": "-2"
+    },
+    "baseClass": [
+      "Cavalier",
+      "Paladin",
+      "Great Knight"
+    ],
+    "heartSets": {
+      "Wyvern Rider": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    },
+    "partnerSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Peri": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Leo": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    }
+  },
+  {
+    "name": "Camilla",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Malig Knight",
+    "startLevel": "1",
+    "baseStats": {
+      "HP": "25",
+      "Str": "12+2",
+      "Mag": "8",
+      "Skl": "9",
+      "Spd": "12",
+      "Lck": "7",
+      "Def": "13",
+      "Res": "8",
+      "Mov": "8"
+    },
+    "personalSkill": {
+      "Rose’s Thorn": [
+        "Adjacent allies deal 3 extra damage and receive 1 less damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_159.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "40",
+      "Str": "50",
+      "Mag": "25",
+      "Skl": "50",
+      "Spd": "55",
+      "Lck": "25",
+      "Def": "35",
+      "Res": "45"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "-1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "-2",
+      "Def": "+1",
+      "Res": "0"
+    },
+    "baseClass": [
+      "Wyvern Rider",
+      "Wyvern Lord",
+      "Malig Knight"
+    ],
+    "heartSets": {
+      "Dark Mage": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ]
+    },
+    "partnerSets": {
+      "Jakob": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Keaton": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Beruka": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ]
+    }
+  },
+  {
+    "name": "Leo",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Dark Knight",
+    "startLevel": "1",
+    "baseStats": {
+      "HP": "27",
+      "Str": "9",
+      "Mag": "13",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "8",
+      "Def": "11",
+      "Res": "13",
+      "Mov": "8"
+    },
+    "personalSkill": {
+      "Pragmatic": [
+        "When enemy’s HP is not full, damage +3 and damage received -1 during the battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_166.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "45",
+      "Str": "25",
+      "Mag": "55",
+      "Skl": "35",
+      "Spd": "45",
+      "Lck": "45",
+      "Def": "30",
+      "Res": "45"
+    },
+    "maxStats": {
+      "Str": "-2",
+      "Mag": "+2",
+      "Skl": "0",
+      "Spd": "-2",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "+2"
+    },
+    "baseClass": [
+      "Dark Mage",
+      "Sorcerer",
+      "Dark Knight"
+    ],
+    "heartSets": {
+      "Troubadour": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ]
+    },
+    "partnerSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "buddySets": {
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Odin": [
+        "Samurai",
+        "Swordmaster",
+        "Master of Arms"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ]
+    }
+  },
+  {
+    "name": "Elise",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Troubadour",
+    "startLevel": "4",
+    "baseStats": {
+      "HP": "19",
+      "Str": "2",
+      "Mag": "10",
+      "Skl": "5",
+      "Spd": "9",
+      "Lck": "13",
+      "Def": "4",
+      "Res": "11+2",
+      "Mov": "7"
+    },
+    "personalSkill": {
+      "Lily’s Poise": [
+        "Adjacent allies deal 1 extra damage and received 3 less damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_153.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "30",
+      "Str": "5",
+      "Mag": "65",
+      "Skl": "25",
+      "Spd": "55",
+      "Lck": "70",
+      "Def": "15",
+      "Res": "40"
+    },
+    "maxStats": {
+      "Str": "-1",
+      "Mag": "+3",
+      "Skl": "-2",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "-3",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Troubadour",
+      "Maid",
+      "Strategist"
+    ],
+    "heartSets": {
+      "Wyvern Rider": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    },
+    "partnerSets": {
+      "Jakob": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Keaton": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Odin": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ]
+    }
+  },
+  {
+    "name": "Laslow",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Mercenary",
+    "startLevel": "12",
+    "baseStats": {
+      "HP": "28",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "16",
+      "Spd": "13",
+      "Lck": "14",
+      "Def": "10",
+      "Res": "7",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Fancy Footwork": [
+        "Strength and Speed +1 to all allies within a 2 tile radius for one Turn when the “Rally” command is used",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_162.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "50",
+      "Str": "45",
+      "Mag": "0",
+      "Skl": "45",
+      "Spd": "30",
+      "Lck": "55",
+      "Def": "35",
+      "Res": "25"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "0",
+      "Skl": "+2",
+      "Spd": "-1",
+      "Lck": "+1",
+      "Def": "-1",
+      "Res": "-1"
+    },
+    "baseClass": [
+      "Mercenary",
+      "Hero",
+      "Bow Knight"
+    ],
+    "heartSets": {
+      "Ninja": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ]
+    },
+    "partnerSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Selena": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "buddySets": {
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Odin": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Keaton": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ]
+    }
+  },
+  {
+    "name": "Peri",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Cavalier",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "25",
+      "Str": "13",
+      "Mag": "0",
+      "Skl": "9",
+      "Spd": "13",
+      "Lck": "9",
+      "Def": "10",
+      "Res": "10",
+      "Mov": "7"
+    },
+    "personalSkill": {
+      "Bloodthirst": [
+        "When user triggers the battle and defeats the enemy, Strength, Magic, Skill and Speed +4 for one turn",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_163.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "30",
+      "Str": "50",
+      "Mag": "5",
+      "Skl": "30",
+      "Spd": "50",
+      "Lck": "35",
+      "Def": "25",
+      "Res": "45"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "0",
+      "Skl": "-1",
+      "Spd": "+1",
+      "Lck": "0",
+      "Def": "-2",
+      "Res": "+2"
+    },
+    "baseClass": [
+      "Cavalier",
+      "Paladin",
+      "Great Knight"
+    ],
+    "heartSets": {
+      "Dark Mage": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ]
+    },
+    "partnerSets": {
+      "Jakob": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Silas": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Xander": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Keaton": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    }
+  },
+  {
+    "name": "Selena",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Mercenary",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "24",
+      "Str": "12",
+      "Mag": "3",
+      "Skl": "12",
+      "Spd": "15",
+      "Lck": "9",
+      "Def": "11",
+      "Res": "8",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Fierce Rival": [
+        "When user is the support unit, if the lead unit triggers a critical hit, the user is guaranteed a critical hit (if their attack connects)",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_160.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "40",
+      "Str": "30",
+      "Mag": "5",
+      "Skl": "25",
+      "Spd": "45",
+      "Lck": "30",
+      "Def": "45",
+      "Res": "30"
+    },
+    "maxStats": {
+      "Str": "-1",
+      "Mag": "0",
+      "Skl": "-1",
+      "Spd": "+2",
+      "Lck": "0",
+      "Def": "+1",
+      "Res": "0"
+    },
+    "baseClass": [
+      "Mercenary",
+      "Hero",
+      "Bow Knight"
+    ],
+    "heartSets": {
+      "Sky Knight": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ]
+    },
+    "partnerSets": {
+      "Jakob": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Leo": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Odin": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Keaton": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Laslow": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ]
+    },
+    "buddySets": {
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    }
+  },
+  {
+    "name": "Beruka",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Wyvern Rider",
+    "startLevel": "9",
+    "baseStats": {
+      "HP": "23",
+      "Str": "13+2",
+      "Mag": "0",
+      "Skl": "14",
+      "Spd": "9",
+      "Lck": "10",
+      "Def": "14",
+      "Res": "7",
+      "Mov": "7"
+    },
+    "personalSkill": {
+      "Opportunist": [
+        "When user triggers the battle, if the enemy cannot counter-attack, damage +4",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_161.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "45",
+      "Str": "30",
+      "Mag": "10",
+      "Skl": "55",
+      "Spd": "30",
+      "Lck": "45",
+      "Def": "40",
+      "Res": "25"
+    },
+    "maxStats": {
+      "Str": "-1",
+      "Mag": "0",
+      "Skl": "+2",
+      "Spd": "-2",
+      "Lck": "0",
+      "Def": "+2",
+      "Res": "-1"
+    },
+    "baseClass": [
+      "Wyvern Rider",
+      "Wyvern Lord",
+      "Malig Knight"
+    ],
+    "heartSets": {
+      "Fighter": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ]
+    },
+    "partnerSets": {
+      "Jakob": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Leo": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Odin": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Camilla": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    }
+  },
+  {
+    "name": "Odin",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Dark Mage",
+    "startLevel": "5",
+    "baseStats": {
+      "HP": "21",
+      "Str": "5",
+      "Mag": "8",
+      "Skl": "10",
+      "Spd": "7",
+      "Lck": "9",
+      "Def": "6",
+      "Res": "7",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Aching Blood": [
+        "When equipped with a forged weapon whose name is at least 12 characters, Critical rate +10",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_156.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "55",
+      "Str": "35",
+      "Mag": "30",
+      "Skl": "55",
+      "Spd": "35",
+      "Lck": "60",
+      "Def": "40",
+      "Res": "20"
+    },
+    "maxStats": {
+      "Str": "0",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "-1",
+      "Lck": "+1",
+      "Def": "0",
+      "Res": "-1"
+    },
+    "baseClass": [
+      "Dark Mage",
+      "Sorcerer",
+      "Dark Knight"
+    ],
+    "heartSets": {
+      "Samurai": [
+        "Samurai",
+        "Swordmaster",
+        "Master of Arms"
+      ]
+    },
+    "partnerSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "buddySets": {
+      "Leo": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    }
+  },
+  {
+    "name": "Niles",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Outlaw",
+    "startLevel": "8",
+    "baseStats": {
+      "HP": "22",
+      "Str": "9",
+      "Mag": "5",
+      "Skl": "9",
+      "Spd": "15",
+      "Lck": "6",
+      "Def": "7",
+      "Res": "12",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Kidnap": [
+        "When there is a Prison in My Castle, the user can select the “Capture” command. If a generic enemy is defeated, they will be sent to the Prison",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_157.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "40",
+      "Str": "35",
+      "Mag": "20",
+      "Skl": "40",
+      "Spd": "50",
+      "Lck": "30",
+      "Def": "30",
+      "Res": "40"
+    },
+    "maxStats": {
+      "Str": "-2",
+      "Mag": "0",
+      "Skl": "-1",
+      "Spd": "+3",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Outlaw",
+      "Adventurer",
+      "Bow Knight"
+    ],
+    "heartSets": {
+      "Dark Mage": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ]
+    },
+    "partnerSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Hero",
+        "Berserker"
+      ]
+    },
+    "buddySets": {
+      "Arthur": [
+        "Fighter",
+        "Hero",
+        "Berserker"
+      ]
+    }
+  },
+  {
+    "name": "Effie",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Knight",
+    "startLevel": "6",
+    "baseStats": {
+      "HP": "23",
+      "Str": "13",
+      "Mag": "0",
+      "Skl": "8",
+      "Spd": "5",
+      "Lck": "10",
+      "Def": "12+2",
+      "Res": "4",
+      "Mov": "4"
+    },
+    "personalSkill": {
+      "Puissance": [
+        "When user’s Strength is 5 or more points higher than the enemy’s Strength, damage +3 during battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_155.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "35",
+      "Str": "60",
+      "Mag": "0",
+      "Skl": "35",
+      "Spd": "50",
+      "Lck": "50",
+      "Def": "35",
+      "Res": "30"
+    },
+    "maxStats": {
+      "Str": "+3",
+      "Mag": "0",
+      "Skl": "-1",
+      "Spd": "+1",
+      "Lck": "0",
+      "Def": "-1",
+      "Res": "-1"
+    },
+    "baseClass": [
+      "Knight",
+      "General",
+      "Great Knight"
+    ],
+    "heartSets": {
+      "Troubadour": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ]
+    },
+    "partnerSets": {
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Leo": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Odin": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Benny": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Keaton": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ]
+    }
+  },
+  {
+    "name": "Arthur",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Fighter",
+    "startLevel": "7",
+    "baseStats": {
+      "HP": "24+5",
+      "Str": "12",
+      "Mag": "0",
+      "Skl": "9",
+      "Spd": "8",
+      "Lck": "1",
+      "Def": "9",
+      "Res": "4",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Misfortunate": [
+        "Enemies within a 2 tile radius have their Critical Evade reduced by 15, while the user’s Critical Evade is reduced by 5",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_154.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "50",
+      "Str": "45",
+      "Mag": "0",
+      "Skl": "55",
+      "Spd": "35",
+      "Lck": "5",
+      "Def": "45",
+      "Res": "20"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "0",
+      "Skl": "+3",
+      "Spd": "0",
+      "Lck": "-3",
+      "Def": "+1",
+      "Res": "-1"
+    },
+    "baseClass": [
+      "Fighter",
+      "Berserker",
+      "Hero"
+    ],
+    "heartSets": {
+      "Cavalier": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "partnerSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Charlotte": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Keaton": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ]
+    }
+  },
+  {
+    "name": "Nyx",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Dark Mage",
+    "startLevel": "9",
+    "baseStats": {
+      "HP": "20",
+      "Str": "1",
+      "Mag": "12",
+      "Skl": "5",
+      "Spd": "11",
+      "Lck": "3",
+      "Def": "4",
+      "Res": "8",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Countercurse": [
+        "When enemy triggers the battle and inflicts magical damage, the enemy receives half the same damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_158.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "30",
+      "Str": "5",
+      "Mag": "50",
+      "Skl": "35",
+      "Spd": "50",
+      "Lck": "20",
+      "Def": "15",
+      "Res": "30"
+    },
+    "maxStats": {
+      "Str": "0",
+      "Mag": "+3",
+      "Skl": "-2",
+      "Spd": "+2",
+      "Lck": "-1",
+      "Def": "-2",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Dark Mage",
+      "Sorcerer",
+      "Dark Knight"
+    ],
+    "heartSets": {
+      "Outlaw": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ]
+    },
+    "partnerSets": {
+      "Jakob": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Leo": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Keaton": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Odin": [
+        "Samurai",
+        "Swordmaster",
+        "Master of Arms"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ]
+    }
+  },
+  {
+    "name": "Charlotte",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Fighter",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "28+5",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "10",
+      "Spd": "13",
+      "Lck": "9",
+      "Def": "8",
+      "Res": "2",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Unmask": [
+        "When engaging a female enemy, Damage +4 and Critical rate +20",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_165.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "65",
+      "Str": "55",
+      "Mag": "0",
+      "Skl": "35",
+      "Spd": "50",
+      "Lck": "45",
+      "Def": "20",
+      "Res": "5"
+    },
+    "maxStats": {
+      "Str": "+3",
+      "Mag": "0",
+      "Skl": "0",
+      "Spd": "+2",
+      "Lck": "0",
+      "Def": "-2",
+      "Res": "-2"
+    },
+    "baseClass": [
+      "Fighter",
+      "Berserker",
+      "Hero"
+    ],
+    "heartSets": {
+      "Troubadour": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ]
+    },
+    "partnerSets": {
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Arthur": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Leo": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Odin": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Keaton": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    }
+  },
+  {
+    "name": "Benny",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Knight",
+    "startLevel": "15",
+    "baseStats": {
+      "HP": "31",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "6",
+      "Lck": "12",
+      "Def": "19+2",
+      "Res": "10",
+      "Mov": "4"
+    },
+    "personalSkill": {
+      "Fierce Mien": [
+        "Enemies within a 2 tile radius have their Avoid reduced by 10",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_164.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "50",
+      "Str": "40",
+      "Mag": "0",
+      "Skl": "50",
+      "Spd": "10",
+      "Lck": "35",
+      "Def": "55",
+      "Res": "45"
+    },
+    "maxStats": {
+      "Str": "0",
+      "Mag": "0",
+      "Skl": "0",
+      "Spd": "-3",
+      "Lck": "0",
+      "Def": "+3",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Knight",
+      "General",
+      "Great Knight"
+    ],
+    "heartSets": {
+      "Fighter": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ]
+    },
+    "partnerSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Effie": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "buddySets": {}
+  },
+  {
+    "name": "Keaton",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Wolfskin",
+    "startLevel": "15",
+    "baseStats": {
+      "HP": "35",
+      "Str": "19",
+      "Mag": "0",
+      "Skl": "10",
+      "Spd": "14",
+      "Lck": "9",
+      "Def": "16",
+      "Res": "7",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Collector": [
+        "Luck% chance of obtaining 3 Minerals or Foodstuffs after moving up to the 7th Turn",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_167.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "60",
+      "Str": "60",
+      "Mag": "0",
+      "Skl": "20",
+      "Spd": "35",
+      "Lck": "30",
+      "Def": "50",
+      "Res": "25"
+    },
+    "maxStats": {
+      "Str": "+3",
+      "Mag": "0",
+      "Skl": "-2",
+      "Spd": "-1",
+      "Lck": "0",
+      "Def": "+2",
+      "Res": "-1"
+    },
+    "baseClass": [
+      "Wolfskin",
+      "Wolfssegner"
+    ],
+    "heartSets": {
+      "Fighter": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ]
+    },
+    "partnerSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Mozu": [
+        "Archer",
+        "Sniper",
+        "Kinshi Knight"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "buddySets": {
+      "Benny": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    }
+  },
+  {
+    "name": "Gunter",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Great Knight",
+    "startLevel": "3",
+    "baseStats": {
+      "HP": "24",
+      "Str": "10",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "8",
+      "Lck": "9",
+      "Def": "10",
+      "Res": "4",
+      "Mov": "7"
+    },
+    "personalSkill": {
+      "Forceful Partner": [
+        "If the Avatar is the lead unit, Avatar’s Hit rate +15, damage +3",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_128.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "15",
+      "Str": "5",
+      "Mag": "0",
+      "Skl": "5",
+      "Spd": "0",
+      "Lck": "15",
+      "Def": "5",
+      "Res": "5"
+    },
+    "maxStats": {
+      "Str": "+2",
+      "Mag": "0",
+      "Skl": "+1",
+      "Spd": "-2",
+      "Lck": "0",
+      "Def": "+2",
+      "Res": "-2"
+    },
+    "baseClass": [
+      "Cavalier",
+      "Paladin",
+      "Great Knight"
+    ],
+    "heartSets": {
+      "Wyvern Rider": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Mercenary": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "partnerSets": {},
+    "buddySets": {
+      "Jakob": [
+        "Troubadour",
+        "Strategist",
+        "Butler"
+      ]
+    }
+  },
+  {
+    "name": "Flora",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Maid",
+    "startLevel": "5",
+    "baseStats": {
+      "HP": "29",
+      "Str": "18",
+      "Mag": "16",
+      "Skl": "25",
+      "Spd": "15",
+      "Lck": "11",
+      "Def": "14",
+      "Res": "23",
+      "Mov": "6"
+    },
+    "personalSkill": {
+      "Icy Blood": [
+        "When user’s HP is not full and they sustain damage, the enemy receives the same damage and the enemy’s Skill and Speed is reduced by 3",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_172.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "35",
+      "Str": "40",
+      "Mag": "20",
+      "Skl": "45",
+      "Spd": "30",
+      "Lck": "35",
+      "Def": "30",
+      "Res": "30"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "-1",
+      "Skl": "+2",
+      "Spd": "0",
+      "Lck": "-1",
+      "Def": "+1",
+      "Res": "-1"
+    },
+    "baseClass": [
+      "Troubadour",
+      "Maid",
+      "Strategist"
+    ],
+    "heartSets": {
+      "Dark Mage": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Mercenary": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "partnerSets": {},
+    "buddySets": {}
+  },
+  {
+    "name": "Izana",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Onmyoji",
+    "startLevel": "5",
+    "baseStats": {
+      "HP": "31",
+      "Str": "8",
+      "Mag": "23",
+      "Skl": "25",
+      "Spd": "18",
+      "Lck": "17",
+      "Def": "14",
+      "Res": "24",
+      "Mov": "6"
+    },
+    "personalSkill": {
+      "Peacebringer": [
+        "Allies and enemies within a 2 tile radius deal 2 less damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_169.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "45",
+      "Str": "15",
+      "Mag": "35",
+      "Skl": "55",
+      "Spd": "30",
+      "Lck": "45",
+      "Def": "35",
+      "Res": "35"
+    },
+    "maxStats": {
+      "Str": "0",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "-2",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Monk",
+      "Onmyoji",
+      "Great Master"
+    ],
+    "heartSets": {
+      "Samurai": [
+        "Samurai",
+        "Swordmaster",
+        "Master of Arms"
+      ],
+      "Apothecary": [
+        "Apothecary",
+        "Merchant",
+        "Mechanist"
+      ]
+    },
+    "partnerSets": {},
+    "buddySets": {}
+  },
+  {
+    "name": "Kana M",
+    "gender": "M",
+    "isChild": true,
+    "fathers": [
+      "Jakob",
+      "Silas",
+      "Kaze",
+      "Shura",
+      "Izana",
+      "Shigure",
+      "Xander",
+      "Leo",
+      "Laslow",
+      "Niles",
+      "Arthur",
+      "Benny",
+      "Keaton",
+      "Forrest",
+      "Percy"
+    ],
+    "mothers": [
+      "Corrin"
+    ],
+    "startingClass": "Nohr Prince",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "7",
+      "Str": "3",
+      "Mag": "6",
+      "Skl": "8",
+      "Spd": "8",
+      "Lck": "9",
+      "Def": "5",
+      "Res": "5",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Draconic Heir": [
+        "When user is equipped with a Dragonstone, they recover 15% HP at the start of their Turn",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_174.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "30",
+      "Str": "35",
+      "Mag": "30",
+      "Skl": "40",
+      "Spd": "45",
+      "Lck": "45",
+      "Def": "25",
+      "Res": "25"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Nohr Prince",
+      "Nohr Noble",
+      "Hoshido Noble"
+    ],
+    "heartSets": {
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Jakob": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Dwyer": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Shura": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Izana": [
+        "Monk",
+        "Great Master",
+        "Onmyoji"
+      ],
+      "Shigure": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Siegbert": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Gunter": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Leo": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Odin": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Benny": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Ignatius": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Keaton": [
+        "Wolfskin",
+        "Wolfssegner",
+        ""
+      ],
+      "Forrest": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Percy": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    },
+    "partnerSets": {
+      "Sophie": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Midori": [
+        "Apothecary",
+        "Merchant",
+        "Mechanist"
+      ],
+      "Nina": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Velouria": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Ophelia": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Soleil": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Siegbert": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Percy": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    }
+  },
+  {
+    "name": "Kana F",
+    "gender": "F",
+    "isChild": true,
+    "fathers": [
+      "Corrin"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Sophie",
+      "Midori",
+      "Anna",
+      "Camilla",
+      "Elise",
+      "Peri",
+      "Selena",
+      "Effie",
+      "Nyx",
+      "Charlotte",
+      "Nina",
+      "Velouria"
+    ],
+    "startingClass": "Nohr Princess",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "7",
+      "Str": "3",
+      "Mag": "6",
+      "Skl": "8",
+      "Spd": "8",
+      "Lck": "9",
+      "Def": "5",
+      "Res": "5",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Draconic Heir": [
+        "When user is equipped with a Dragonstone, they recover 15% HP at the start of their Turn",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_174.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "30",
+      "Str": "35",
+      "Mag": "30",
+      "Skl": "40",
+      "Spd": "45",
+      "Lck": "45",
+      "Def": "25",
+      "Res": "25"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Nohr Princess",
+      "Nohr Noble",
+      "Hoshido Noble"
+    ],
+    "heartSets": {
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Merchant"
+      ],
+      "Sophie": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Midori": [
+        "Apothecary",
+        "Merchant",
+        "Mechanist"
+      ],
+      "Anna": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Flora": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Soleil": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Effie": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Ophelia": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Nina": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Velouria": [
+        "Wolfskin",
+        "Wolfssegner",
+        ""
+      ],
+      "Corrin": [
+        "Nohr Prince",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ]
+    },
+    "partnerSets": {
+      "Shigure": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Dwyer": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Siegbert": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Forrest": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Ignatius": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Percy": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    },
+    "buddySets": {
+      "Midori": [
+        "Apothecary",
+        "Merchant",
+        "Mechanist"
+      ],
+      "Velouria": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ]
+    }
+  },
+  {
+    "name": "Shigure",
+    "gender": "M",
+    "isChild": true,
+    "fathers": [
+      "Jakob",
+      "Silas",
+      "Kaze",
+      "Xander",
+      "Leo",
+      "Arthur",
+      "Benny",
+      "Laslow",
+      "Niles",
+      "Keaton"
+    ],
+    "mothers": [
+      "Azura"
+    ],
+    "startingClass": "Sky Knight",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "9",
+      "Str": "6",
+      "Mag": "1",
+      "Skl": "7",
+      "Spd": "7",
+      "Lck": "5",
+      "Def": "8",
+      "Res": "7",
+      "Mov": "7"
+    },
+    "personalSkill": {
+      "Perfect Pitch": [
+        "Allies within a 2 tile radius who have lower HP than the user recover 10% HP when the “Rally” command is used",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_176.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "35",
+      "Str": "45",
+      "Mag": "5",
+      "Skl": "45",
+      "Spd": "35",
+      "Lck": "25",
+      "Def": "35",
+      "Res": "25"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Sky Knight",
+      "Falcon Knight",
+      "Kinshi Knight"
+    ],
+    "heartSets": {
+      "Corrin": [
+        "Nohr Prince",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Jakob": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Silas": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Xander": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Leo": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Odin": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Benny": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Laslow": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Niles": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Keaton": [
+        "Wolfskin",
+        "Wolfssegner",
+        ""
+      ],
+      "Azura": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ]
+    },
+    "partnerSets": {
+      "Sophie": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Midori": [
+        "Apothecary",
+        "Merchant",
+        "Mechanist"
+      ],
+      "Nina": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Velouria": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Ophelia": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Soleil": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {}
+  },
+  {
+    "name": "Dwyer",
+    "gender": "M",
+    "isChild": true,
+    "fathers": [
+      "Jakob"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Camilla",
+      "Effie",
+      "Nyx",
+      "Charlotte",
+      "Selena"
+    ],
+    "startingClass": "Troubadour",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "8",
+      "Str": "7",
+      "Mag": "7",
+      "Skl": "2",
+      "Spd": "6",
+      "Lck": "4",
+      "Def": "6",
+      "Res": "7",
+      "Mov": "7"
+    },
+    "personalSkill": {
+      "Born Steward": [
+        "When fighting in My Castle, Hit rate and Avoid +20, damage +2 and damage received -2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_175.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "45",
+      "Str": "45",
+      "Mag": "30",
+      "Skl": "20",
+      "Spd": "30",
+      "Lck": "30",
+      "Def": "30",
+      "Res": "35"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Troubadour",
+      "Butler",
+      "Strategist"
+    ],
+    "heartSets": {
+      "Jakob": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Merchant"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Peri": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "partnerSets": {
+      "Midori": [
+        "Apothecary",
+        "Merchant",
+        "Mechanist"
+      ],
+      "Nina": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Velouria": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Ophelia": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Soleil": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Percy": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    }
+  },
+  {
+    "name": "Sophie",
+    "gender": "F",
+    "isChild": true,
+    "fathers": [
+      "Silas"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Camilla",
+      "Elise",
+      "Effie",
+      "Nyx",
+      "Charlotte",
+      "Selena"
+    ],
+    "startingClass": "Cavalier",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "8",
+      "Str": "6",
+      "Mag": "2",
+      "Skl": "7",
+      "Spd": "6",
+      "Lck": "10",
+      "Def": "4",
+      "Res": "6",
+      "Mov": "7"
+    },
+    "personalSkill": {
+      "Mischievous": [
+        "When user triggers the battle and their attack connects with the enemy, enemy’s Defence -3 and enemy is stripped",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_177.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "35",
+      "Str": "35",
+      "Mag": "10",
+      "Skl": "55",
+      "Spd": "50",
+      "Lck": "35",
+      "Def": "25",
+      "Res": "35"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Cavalier",
+      "Paladin",
+      "Great Knight"
+    ],
+    "heartSets": {
+      "Silas": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Merchant"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Effie": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Peri": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Selena": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ]
+    },
+    "partnerSets": {
+      "Shigure": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Dwyer": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Siegbert": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Percy": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Forrest": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Ignatius": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ]
+    },
+    "buddySets": {
+      "Velouria": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ]
+    }
+  },
+  {
+    "name": "Midori",
+    "gender": "F",
+    "isChild": true,
+    "fathers": [
+      "Kaze"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Camilla",
+      "Elise",
+      "Effie",
+      "Nyx",
+      "Charlotte",
+      "Selena",
+      "Peri"
+    ],
+    "startingClass": "Apothecary",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "8",
+      "Str": "6",
+      "Mag": "2",
+      "Skl": "10",
+      "Spd": "4",
+      "Lck": "10",
+      "Def": "4",
+      "Res": "2",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Lucky Charm": [
+        "Skills with an activation rate dependent on the Luck stat have their rate increased by 20%",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_178.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "45",
+      "Str": "35",
+      "Mag": "5",
+      "Skl": "55",
+      "Spd": "35",
+      "Lck": "50",
+      "Def": "30",
+      "Res": "20"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Apothecary",
+      "Merchant",
+      "Mechanist"
+    ],
+    "heartSets": {
+      "Kaze": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Merchant"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Effie": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "partnerSets": {
+      "Shigure": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Dwyer": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Siegbert": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Forrest": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Ignatius": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Percy": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    },
+    "buddySets": {
+      "Ophelia": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ]
+    }
+  },
+  {
+    "name": "Siegbert",
+    "gender": "M",
+    "isChild": true,
+    "fathers": [
+      "Xander"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Selena",
+      "Effie",
+      "Nyx",
+      "Charlotte"
+    ],
+    "startingClass": "Cavalier",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "7",
+      "Str": "5",
+      "Mag": "2",
+      "Skl": "7",
+      "Spd": "6",
+      "Lck": "7",
+      "Def": "6",
+      "Res": "3",
+      "Mov": "7"
+    },
+    "personalSkill": {
+      "Gallant": [
+        "When user is the support unit, if the lead unit is female, the lead unit’s damage +2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_187.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "40",
+      "Str": "45",
+      "Mag": "5",
+      "Skl": "45",
+      "Spd": "45",
+      "Lck": "45",
+      "Def": "35",
+      "Res": "20"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Cavalier",
+      "Paladin",
+      "Great Knight"
+    ],
+    "heartSets": {
+      "Xander": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Merchant"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Effie": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Peri": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Beruka": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ]
+    },
+    "partnerSets": {
+      "Sophie": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Midori": [
+        "Apothecary",
+        "Merchant",
+        "Mechanist"
+      ],
+      "Nina": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Ophelia": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Soleil": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Velouria": [
+        "Fighter",
+        "Hero",
+        "Berserker"
+      ]
+    },
+    "buddySets": {
+      "Ignatius": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Forrest": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ]
+    }
+  },
+  {
+    "name": "Forrest",
+    "gender": "M",
+    "isChild": true,
+    "fathers": [
+      "Leo"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Effie",
+      "Nyx",
+      "Charlotte",
+      "Beruka",
+      "Selena",
+      "Peri"
+    ],
+    "startingClass": "Troubadour",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "8",
+      "Str": "5",
+      "Mag": "9",
+      "Skl": "1",
+      "Spd": "4",
+      "Lck": "5",
+      "Def": "6",
+      "Res": "13",
+      "Mov": "7"
+    },
+    "personalSkill": {
+      "Fierce Counter": [
+        "When a male enemy triggers the battle, damage +2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_189.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "55",
+      "Str": "15",
+      "Mag": "65",
+      "Skl": "20",
+      "Spd": "35",
+      "Lck": "25",
+      "Def": "25",
+      "Res": "55"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Troubadour",
+      "Butler",
+      "Strategist"
+    ],
+    "heartSets": {
+      "Leo": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Great Merchant"
+      ],
+      "Effie": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Nyx": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "partnerSets": {
+      "Sophie": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Midori": [
+        "Apothecary",
+        "Merchant",
+        "Mechanist"
+      ],
+      "Nina": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Velouria": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Soleil": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Shigure": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Siegbert": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Ignatius": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ]
+    }
+  },
+  {
+    "name": "Soleil",
+    "gender": "F",
+    "isChild": true,
+    "fathers": [
+      "Laslow"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Camilla",
+      "Elise",
+      "Selena",
+      "Charlotte",
+      "Nyx",
+      "Effie",
+      "Peri"
+    ],
+    "startingClass": "Mercenary",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "6",
+      "Str": "7",
+      "Mag": "1",
+      "Skl": "3",
+      "Spd": "6",
+      "Lck": "7",
+      "Def": "5",
+      "Res": "6",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Sisterhood": [
+        "When user is the lead unit, if their support unit is female, damage +2 and damage received -2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_193.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "25",
+      "Str": "60",
+      "Mag": "0",
+      "Skl": "35",
+      "Spd": "35",
+      "Lck": "45",
+      "Def": "35",
+      "Res": "40"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Mercenary",
+      "Hero",
+      "Bow Knight"
+    ],
+    "heartSets": {
+      "Laslow": [
+        "Ninja",
+        "Master Ninja",
+        "Mechanist"
+      ],
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Merchant"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Selena": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Effie": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "partnerSets": {
+      "Shigure": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Dwyer": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Siegbert": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Forrest": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Ignatius": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Percy": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    },
+    "buddySets": {
+      "Sophie": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Nina": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Ophelia": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ]
+    }
+  },
+  {
+    "name": "Ophelia",
+    "gender": "F",
+    "isChild": true,
+    "fathers": [
+      "Odin"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Camilla",
+      "Elise",
+      "Effie",
+      "Nyx",
+      "Peri",
+      "Charlotte",
+      "Selena"
+    ],
+    "startingClass": "Dark Mage",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "7",
+      "Str": "3",
+      "Mag": "6",
+      "Skl": "6",
+      "Spd": "7",
+      "Lck": "12",
+      "Def": "2",
+      "Res": "5",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Bibliophile": [
+        "When user is carrying 3 or more Tomes, Critical rate +10",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_192.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "45",
+      "Str": "15",
+      "Mag": "45",
+      "Skl": "40",
+      "Spd": "45",
+      "Lck": "65",
+      "Def": "20",
+      "Res": "30"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Dark Mage",
+      "Sorcerer",
+      "Dark Knight"
+    ],
+    "heartSets": {
+      "Odin": [
+        "Samurai",
+        "Swordmaster",
+        "Master of Arms"
+      ],
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Merchant"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Hero",
+        "Berserker"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "partnerSets": {
+      "Shigure": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Dwyer": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Siegbert": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Forrest": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Ignatius": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Percy": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    },
+    "buddySets": {
+      "Midori": [
+        "Apothecary",
+        "Merchant",
+        "Mechanist"
+      ],
+      "Soleil": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    }
+  },
+  {
+    "name": "Nina",
+    "gender": "F",
+    "isChild": true,
+    "fathers": [
+      "Niles"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Camilla",
+      "Elise",
+      "Effie",
+      "Nyx",
+      "Peri",
+      "Charlotte",
+      "Selena"
+    ],
+    "startingClass": "Outlaw",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "5",
+      "Str": "8",
+      "Mag": "5",
+      "Skl": "5",
+      "Spd": "5",
+      "Lck": "11",
+      "Def": "3",
+      "Res": "10",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Daydream": [
+        "When user is adjacent to two male units paired up, damage +2 and damage received -2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_194.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "30",
+      "Str": "45",
+      "Mag": "30",
+      "Skl": "35",
+      "Spd": "40",
+      "Lck": "50",
+      "Def": "25",
+      "Res": "45"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Outlaw",
+      "Adventurer",
+      "Bow Knight"
+    ],
+    "heartSets": {
+      "Niles": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Merchant"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Effie": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Nyx": [
+        "Diviner",
+        "Onmyoji",
+        "Basara"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Charlotte": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "partnerSets": {
+      "Shigure": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Dwyer": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Siegbert": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Forrest": [
+        "Troubadour",
+        "Strategist",
+        "Maid"
+      ],
+      "Ignatius": [
+        "Knight",
+        "General",
+        "Great Knight"
+      ],
+      "Percy": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    },
+    "buddySets": {
+      "Soleil": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Velouria": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ]
+    }
+  },
+  {
+    "name": "Percy",
+    "gender": "M",
+    "isChild": true,
+    "fathers": [
+      "Arthur"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Camilla",
+      "Elise",
+      "Beruka",
+      "Selena",
+      "Effie",
+      "Peri"
+    ],
+    "startingClass": "Wyvern Rider",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "6",
+      "Str": "4",
+      "Mag": "0",
+      "Skl": "6",
+      "Spd": "6",
+      "Lck": "15",
+      "Def": "8",
+      "Res": "4",
+      "Mov": "7"
+    },
+    "personalSkill": {
+      "Fortunate Son": [
+        "Allies within a 2 tile radius have their Critical Evade increased by 15, while the user’s Critical Evade is increased by 5",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_191.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "30",
+      "Str": "30",
+      "Mag": "5",
+      "Skl": "45",
+      "Spd": "40",
+      "Lck": "75",
+      "Def": "55",
+      "Res": "15"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Wyvern Rider",
+      "Wyvern Lord",
+      "Malig Knight"
+    ],
+    "heartSets": {
+      "Arthur": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Merchant"
+      ],
+      "Camilla": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Charlotte": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Beruka": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Effie": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "partnerSets": {
+      "Sophie": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Midori": [
+        "Apothecary",
+        "Merchant",
+        "Mechanist"
+      ],
+      "Nina": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Ophelia": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Soleil": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ]
+    },
+    "buddySets": {
+      "Dwyer": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Ignatius": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ]
+    }
+  },
+  {
+    "name": "Ignatius",
+    "gender": "M",
+    "isChild": true,
+    "fathers": [
+      "Benny"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Elise",
+      "Camilla",
+      "Selena",
+      "Nyx",
+      "Peri"
+    ],
+    "startingClass": "Knight",
+    "startLevel": "14",
+    "baseStats": {
+      "HP": "8",
+      "Str": "7",
+      "Mag": "0",
+      "Skl": "6",
+      "Spd": "4",
+      "Lck": "7",
+      "Def": "6",
+      "Res": "7",
+      "Mov": "4"
+    },
+    "personalSkill": {
+      "Guarded Bravery": [
+        "When user is the lead unit, damage received -2. If no support unit available, damage received +2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_188.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "40",
+      "Str": "50",
+      "Mag": "0",
+      "Skl": "40",
+      "Spd": "30",
+      "Lck": "55",
+      "Def": "45",
+      "Res": "35"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Knight",
+      "General",
+      "Great Knight"
+    ],
+    "heartSets": {
+      "Benny": [
+        "Fighter",
+        "Berserker",
+        "Hero"
+      ],
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Merchant"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Effie": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Charlotte": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ]
+    },
+    "partnerSets": {
+      "Sophie": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Midori": [
+        "Apothecary",
+        "Merchant",
+        "Mechanist"
+      ],
+      "Nina": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ],
+      "Soleil": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Ophelia": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ]
+    },
+    "buddySets": {
+      "Siegbert": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Forrest": [
+        "Troubadour",
+        "Butler",
+        "Strategist"
+      ],
+      "Percy": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    }
+  },
+  {
+    "name": "Velouria",
+    "gender": "F",
+    "isChild": true,
+    "fathers": [
+      "Keaton"
+    ],
+    "mothers": [
+      "Azura",
+      "Felicia",
+      "Mozu",
+      "Camilla",
+      "Elise",
+      "Peri",
+      "Selena",
+      "Effie",
+      "Nyx"
+    ],
+    "startingClass": "Wolfskin",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "7",
+      "Str": "6",
+      "Mag": "0",
+      "Skl": "6",
+      "Spd": "6",
+      "Lck": "11",
+      "Def": "9",
+      "Res": "8",
+      "Mov": "5"
+    },
+    "personalSkill": {
+      "Goody Basket": [
+        "At the start of the Turn, Luck% chance of recovering 10% HP",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_190.png"
+      ]
+    },
+    "growthRates": {
+      "HP": "50",
+      "Str": "50",
+      "Mag": "0",
+      "Skl": "40",
+      "Spd": "40",
+      "Lck": "35",
+      "Def": "45",
+      "Res": "30"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "+1",
+      "Skl": "+1",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Wolfskin",
+      "Wolfssegner"
+    ],
+    "heartSets": {
+      "Keaton": [
+        "Fighter",
+        "Hero",
+        "Berserker"
+      ],
+      "Corrin": [
+        "Nohr Princess",
+        "Nohr Noble",
+        "Hoshido Noble"
+      ],
+      "Azura": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Felicia": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Mozu": [
+        "Villager",
+        "Master of Arms",
+        "Merchant"
+      ],
+      "Camilla": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Beruka": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ],
+      "Elise": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Charlotte": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Peri": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Selena": [
+        "Mercenary",
+        "Hero",
+        "Bow Knight"
+      ],
+      "Effie": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Nyx": [
+        "Dark Mage",
+        "Sorcerer",
+        "Dark Knight"
+      ]
+    },
+    "partnerSets": {
+      "Shigure": [
+        "Sky Knight",
+        "Falcon Knight",
+        "Kinshi Knight"
+      ],
+      "Dwyer": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Siegbert": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Forrest": [
+        "Troubadour",
+        "Maid",
+        "Strategist"
+      ],
+      "Ignatius": [
+        "Knight",
+        "Great Knight",
+        "General"
+      ],
+      "Percy": [
+        "Wyvern Rider",
+        "Wyvern Lord",
+        "Malig Knight"
+      ]
+    },
+    "buddySets": {
+      "Sophie": [
+        "Cavalier",
+        "Paladin",
+        "Great Knight"
+      ],
+      "Nina": [
+        "Outlaw",
+        "Adventurer",
+        "Bow Knight"
+      ]
+    }
+  }
+]
