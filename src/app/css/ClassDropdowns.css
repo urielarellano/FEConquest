@@ -13,11 +13,11 @@
 }
 
 .dropdown-button {
-    background: #fff;
+    background: rgb(255, 228, 228);
     width: fit-content;
     padding: 3px 12px;
     border-radius: 3px;
-    border: 2px solid #aaa;
+    border: 2px solid rgb(241, 186, 186);
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -25,7 +25,7 @@
     cursor: pointer;
 }
 .dropdown-button:hover {
-    background: #eee;
+    background: rgb(243, 217, 217);
 }
 
 .dropdown-button span {
@@ -122,11 +122,13 @@
         background: linear-gradient(100deg, rgb(227, 239, 246), rgb(166, 192, 234));
     }
     .dropdown-button {
-        background: #fff;
+        background: rgb(255, 234, 234);
+        border: 2px solid rgb(238, 200, 200);
         width: fit-content;
         align-self: center;
     }
     .dropdown-menu {
+        
         position: absolute;
         transform: translateY(3vh)
             translateX(25vw);
