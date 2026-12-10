@@ -1,8 +1,14 @@
 .class-choices {
     display: flex;
     flex-direction: row;
+    align-items: center;
     gap: 20px;
     z-index: 6;
+}
+/* squeezed labels wrap and leave a gap before the button, so keep them on one line */
+.choose-class > p, .choose-father > p, .choose-mother > p, .choose-talent > p,
+.class-choices .dropdown-button {
+    white-space: nowrap;
 }
 
 .choose-class, .choose-father, .choose-mother, .choose-talent {
@@ -77,6 +83,10 @@
     flex-direction: row !important;
     align-items: center;
     gap: 5px;
+}
+/* sharp pixels instead of blurry scaling for the sprites */
+.dropdown-menu img {
+    image-rendering: pixelated;
 }
 .dropdown-menu p:hover {
     cursor: pointer;
@@ -156,6 +166,21 @@
         padding-top: 3px;
         padding-bottom: 6px;
         background: linear-gradient(100deg, rgb(227, 239, 246), rgb(166, 192, 234));
+    }
+    /* at most 3 dropdowns per line, each column lined up */
+    .class-choices {
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        align-items: end; /* buttons line up even if a label takes two lines */
+    }
+    /* Kana: class and parent on the first line, Corrin parent's boon and bane on the second */
+    .class-choices:has(.parent-talent) {
+        grid-template-columns: repeat(2, auto);
+    }
+    /* labels can wrap here: they sit above the button, so there's no gap */
+    .choose-class > p, .choose-father > p, .choose-mother > p, .choose-talent > p {
+        white-space: normal;
+        text-align: center;
     }
     .dropdown-menu.talent-dropdown-menu {
         --open-height: 400px;

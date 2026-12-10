@@ -1,25 +1,14 @@
 'use client'
 import { Card } from '@/types/Character'
-import { getCards } from '@/services/getCards'
-import { useEffect, useState } from 'react';
 
 interface CardProps {
+  cards: Card[]; // fetched once in page.tsx, shared with the stats modal
+  isLoading: boolean;
   character: string;
   setCurrentCharacter: React.Dispatch<React.SetStateAction<string>>;
 }
 
-export default function Cards({ character, setCurrentCharacter }: CardProps) {
-    const [cards, setCards] = useState<Card[]>([]);
-    const [isLoading, setIsLoading] = useState(true);
-
-    useEffect(() => {
-        async function fetchCards() {
-            const data = await getCards();
-            setCards(data);
-            setIsLoading(false);
-        }
-        fetchCards();
-    }, []);
+export default function Cards({ cards, isLoading, character, setCurrentCharacter }: CardProps) {
 
     return (
         <div className="cards-container">

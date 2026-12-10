@@ -1,5 +1,6 @@
 import axios from "axios";
 import { CharClass } from '@/types/CharClass'
+import { StatBonus } from '@/types/Character'
 
 interface ApiClass {
     class: string;
@@ -7,6 +8,7 @@ interface ApiClass {
     skills: Record<string, string[]>;
     classGrowthRates: Record<string, string>;
     classMaxStats: Record<string, string>;
+    pairUpBonus?: StatBonus;
 }
 // parameter: string with classes like so: 'Archer,Sniper,Bow Knight'
 // returns an array of CharClass objects
@@ -51,7 +53,8 @@ export async function getClasses(char_classes: string): Promise<CharClass[]> {
                     Def: char_class.classMaxStats.Def,
                     Res: char_class.classMaxStats.Res,
                     Mov: char_class.classMaxStats.Mov
-                }
+                },
+                pairUpBonus: char_class.pairUpBonus
             }));
 
         return classes;

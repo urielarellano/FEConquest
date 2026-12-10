@@ -1,0 +1,852 @@
+{
+  "notes": [
+    "Copied from Serenes Forest. Character and Avatar values are per support rank as the site lists them, not yet added up.",
+    "A full S Support bonus is C + B + A + S, plus the support unit's class bonus.",
+    "Class rows the site lists together are split: 'Nohr Prince(ss)', 'Maid, Butler', 'Monk, Shrine Maiden'.",
+    "Blank class cells and '–' character cells mean no bonus."
+  ],
+  "sources": [
+    "https://serenesforest.net/fire-emblem-fates/nohrian-classes/pair-up-stats/",
+    "https://serenesforest.net/fire-emblem-fates/hoshidan-classes/pair-up-stats/",
+    "https://serenesforest.net/fire-emblem-fates/nohrian-characters/pair-up-stats/"
+  ],
+  "classes": {
+    "Nohr Princess": {
+      "Str": "2",
+      "Skl": "1",
+      "Spd": "1",
+      "Lck": "2"
+    },
+    "Nohr Prince": {
+      "Str": "2",
+      "Skl": "1",
+      "Spd": "1",
+      "Lck": "2"
+    },
+    "Nohr Noble": {
+      "Str": "2",
+      "Mag": "2",
+      "Skl": "1",
+      "Spd": "1",
+      "Res": "2"
+    },
+    "Cavalier": {
+      "Str": "2",
+      "Def": "2",
+      "Res": "2"
+    },
+    "Paladin": {
+      "Str": "2",
+      "Def": "2",
+      "Res": "2",
+      "Mov": "1"
+    },
+    "Great Knight": {
+      "Str": "2",
+      "Def": "4",
+      "Mov": "1"
+    },
+    "Knight": {
+      "Str": "2",
+      "Def": "4"
+    },
+    "General": {
+      "Str": "3",
+      "Def": "5"
+    },
+    "Fighter": {
+      "Str": "4",
+      "Spd": "2"
+    },
+    "Berserker": {
+      "Str": "5",
+      "Spd": "3"
+    },
+    "Mercenary": {
+      "Skl": "2",
+      "Spd": "3",
+      "Def": "1"
+    },
+    "Hero": {
+      "Skl": "3",
+      "Spd": "3",
+      "Def": "2"
+    },
+    "Bow Knight": {
+      "Skl": "3",
+      "Spd": "3",
+      "Mov": "1"
+    },
+    "Outlaw": {
+      "Spd": "2",
+      "Res": "2",
+      "Mov": "1"
+    },
+    "Adventurer": {
+      "Spd": "4",
+      "Res": "2",
+      "Mov": "1"
+    },
+    "Wyvern Rider": {
+      "Str": "3",
+      "Def": "3"
+    },
+    "Wyvern Lord": {
+      "Str": "3",
+      "Def": "3",
+      "Mov": "1"
+    },
+    "Malig Knight": {
+      "Mag": "2",
+      "Def": "2",
+      "Res": "2",
+      "Mov": "1"
+    },
+    "Dark Mage": {
+      "Mag": "3",
+      "Res": "3"
+    },
+    "Sorcerer": {
+      "Mag": "5",
+      "Res": "3"
+    },
+    "Dark Knight": {
+      "Mag": "3",
+      "Def": "3",
+      "Mov": "1"
+    },
+    "Troubadour": {
+      "Mag": "2",
+      "Lck": "2",
+      "Res": "2"
+    },
+    "Strategist": {
+      "Mag": "2",
+      "Lck": "2",
+      "Res": "2",
+      "Mov": "1"
+    },
+    "Maid": {
+      "Mag": "2",
+      "Spd": "3",
+      "Lck": "3"
+    },
+    "Butler": {
+      "Mag": "2",
+      "Spd": "3",
+      "Lck": "3"
+    },
+    "Wolfskin": {
+      "Str": "3",
+      "Spd": "3"
+    },
+    "Wolfssegner": {
+      "Str": "4",
+      "Spd": "4"
+    },
+    "Hoshido Noble": {
+      "Str": "2",
+      "Skl": "1",
+      "Spd": "1",
+      "Lck": "2",
+      "Def": "2"
+    },
+    "Samurai": {
+      "Spd": "4",
+      "Lck": "2"
+    },
+    "Swordmaster": {
+      "Spd": "5",
+      "Lck": "3"
+    },
+    "Master of Arms": {
+      "Str": "2",
+      "Skl": "2",
+      "Spd": "2",
+      "Def": "2"
+    },
+    "Oni Savage": {
+      "Str": "4",
+      "Def": "2"
+    },
+    "Oni Chieftain": {
+      "Str": "4",
+      "Def": "4"
+    },
+    "Blacksmith": {
+      "Str": "3",
+      "Skl": "2",
+      "Def": "3"
+    },
+    "Spear Fighter": {
+      "Str": "2",
+      "Skl": "2",
+      "Spd": "2"
+    },
+    "Spear Master": {
+      "Str": "3",
+      "Skl": "3",
+      "Spd": "2"
+    },
+    "Basara": {
+      "Lck": "5",
+      "Res": "3"
+    },
+    "Diviner": {
+      "Mag": "3",
+      "Spd": "3"
+    },
+    "Onmyoji": {
+      "Mag": "4",
+      "Spd": "4"
+    },
+    "Monk": {
+      "Mag": "2",
+      "Lck": "2",
+      "Res": "2"
+    },
+    "Shrine Maiden": {
+      "Mag": "2",
+      "Lck": "2",
+      "Res": "2"
+    },
+    "Great Master": {
+      "Mag": "3",
+      "Lck": "2",
+      "Res": "3"
+    },
+    "Priestess": {
+      "Mag": "3",
+      "Lck": "2",
+      "Res": "3"
+    },
+    "Sky Knight": {
+      "Spd": "3",
+      "Res": "3"
+    },
+    "Falcon Knight": {
+      "Spd": "3",
+      "Res": "3",
+      "Mov": "1"
+    },
+    "Kinshi Knight": {
+      "Skl": "2",
+      "Spd": "2",
+      "Lck": "2",
+      "Mov": "1"
+    },
+    "Archer": {
+      "Str": "2",
+      "Skl": "2",
+      "Spd": "2"
+    },
+    "Sniper": {
+      "Str": "2",
+      "Skl": "3",
+      "Spd": "3"
+    },
+    "Ninja": {
+      "Skl": "1",
+      "Spd": "3",
+      "Mov": "1"
+    },
+    "Master Ninja": {
+      "Skl": "2",
+      "Spd": "4",
+      "Mov": "1"
+    },
+    "Mechanist": {
+      "Str": "2",
+      "Skl": "2",
+      "Def": "2",
+      "Res": "2"
+    },
+    "Apothecary": {
+      "Str": "3",
+      "Def": "2",
+      "Res": "1"
+    },
+    "Merchant": {
+      "Str": "3",
+      "Def": "3",
+      "Res": "2"
+    },
+    "Kitsune": {
+      "Spd": "4",
+      "Lck": "2"
+    },
+    "Nine-Tails": {
+      "Spd": "5",
+      "Lck": "3"
+    },
+    "Songstress": {
+      "Skl": "2",
+      "Spd": "2",
+      "Lck": "4"
+    },
+    "Villager": {
+      "Skl": "3",
+      "Lck": "3"
+    }
+  },
+  "characters": {
+    "Felicia": {
+      "C": "Spd +1",
+      "B": "Res +1",
+      "A": "Mag +1",
+      "S": "Spd +1, Res +1"
+    },
+    "Jakob": {
+      "C": "Str +1",
+      "B": "Spd +1",
+      "A": "Skl +1",
+      "S": "Str +1, Skl +1"
+    },
+    "Kaze": {
+      "C": "Spd +1",
+      "B": "Skl +1",
+      "A": "Res +1",
+      "S": "Skl +1, Spd +1"
+    },
+    "Azura": {
+      "C": "Spd +1",
+      "B": "Skl +1",
+      "A": "Spd +1",
+      "S": "Spd +1, Lck +1"
+    },
+    "Silas": {
+      "C": "Str +1",
+      "B": "Skl +1",
+      "A": "Spd +1",
+      "S": "Str +1, Def +1"
+    },
+    "Shura": {
+      "C": "Spd +1",
+      "B": "Res +1",
+      "A": "Res +1",
+      "S": "Spd +1, Res +1"
+    },
+    "Izana": {
+      "C": "Skl +1",
+      "B": "Mag +1",
+      "A": "Def +1",
+      "S": "Skl +1, Res +1"
+    },
+    "Mozu": {
+      "C": "Skl +1",
+      "B": "Lck +1",
+      "A": "Spd +1",
+      "S": "Skl +1, Lck +1"
+    },
+    "Gunter": {
+      "C": "Def +1",
+      "B": "Str +1",
+      "A": "Skl +1",
+      "S": "Str +1, Def +1"
+    },
+    "Elise": {
+      "C": "Mag +1",
+      "B": "Mag +1",
+      "A": "Lck +1",
+      "S": "Mag +1, Spd +1"
+    },
+    "Arthur": {
+      "C": "Skl +1",
+      "B": "Str +1",
+      "A": "Str +1",
+      "S": "Skl +2"
+    },
+    "Effie": {
+      "C": "Str +1",
+      "B": "Lck +1",
+      "A": "Spd +1",
+      "S": "Str +2"
+    },
+    "Odin": {
+      "C": "Mag +1",
+      "B": "Str +1",
+      "A": "Lck +1",
+      "S": "Mag +1, Skl +1"
+    },
+    "Niles": {
+      "C": "Spd +1",
+      "B": "Spd +1",
+      "A": "Res +1",
+      "S": "Mag +1, Res +1"
+    },
+    "Nyx": {
+      "C": "Mag +1",
+      "B": "Spd +1",
+      "A": "Mag +1",
+      "S": "Mag +1, Spd +1"
+    },
+    "Camilla": {
+      "C": "Spd +1",
+      "B": "Res +1",
+      "A": "Str +1",
+      "S": "Str +1, Def +1"
+    },
+    "Selena": {
+      "C": "Spd +1",
+      "B": "Def +1",
+      "A": "Skl +1",
+      "S": "Str +1, Spd +1"
+    },
+    "Beruka": {
+      "C": "Skl +1",
+      "B": "Def +1",
+      "A": "Skl +1",
+      "S": "Lck +1, Def +1"
+    },
+    "Laslow": {
+      "C": "Skl +1",
+      "B": "Str +1",
+      "A": "Lck +1",
+      "S": "Str +1, Lck +1"
+    },
+    "Peri": {
+      "C": "Str +1",
+      "B": "Spd +1",
+      "A": "Res +1",
+      "S": "Str +1, Spd +1"
+    },
+    "Benny": {
+      "C": "Def +1",
+      "B": "Skl +1",
+      "A": "Str +1",
+      "S": "Str +1, Def +1"
+    },
+    "Charlotte": {
+      "C": "Str +1",
+      "B": "Str +1",
+      "A": "Spd +1",
+      "S": "Str +1, Spd +1"
+    },
+    "Leo": {
+      "C": "Mag +1",
+      "B": "Res +1",
+      "A": "Spd +1",
+      "S": "Mag +1, Lck +1"
+    },
+    "Keaton": {
+      "C": "Str +1",
+      "B": "Str +1",
+      "A": "Def +1",
+      "S": "Str +1, Def +1"
+    },
+    "Xander": {
+      "C": "Str +1",
+      "B": "Lck +1",
+      "A": "Def +1",
+      "S": "Str +1, Lck +1"
+    },
+    "Flora": {
+      "C": "Skl +1",
+      "B": "Def +1",
+      "A": "Res +1",
+      "S": "Str +1, Lck +1"
+    }
+  },
+  "avatar": {
+    "Sickly (HP)": {
+      "Robust (HP)": {
+        "C": "–",
+        "B": "–",
+        "A": "–",
+        "S": "–"
+      },
+      "Strong (Str)": {
+        "C": "Str +1",
+        "B": "Str +1",
+        "A": "Spd +1",
+        "S": "Str +1, Skl +1"
+      },
+      "Clever (Mag)": {
+        "C": "Str +1",
+        "B": "Mag +1",
+        "A": "Spd +1",
+        "S": "Mag +1, Spd +1"
+      },
+      "Deft (Skl)": {
+        "C": "Str +1",
+        "B": "Skl +1",
+        "A": "Spd +1",
+        "S": "Skl +1, Def +1"
+      },
+      "Quick (Spd)": {
+        "C": "Str +1",
+        "B": "Spd +1",
+        "A": "Spd +1",
+        "S": "Spd +1, Lck +1"
+      },
+      "Lucky (Lck)": {
+        "C": "Str +1",
+        "B": "Lck +1",
+        "A": "Spd +1",
+        "S": "Str +1, Lck +1"
+      },
+      "Sturdy (Def)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Spd +1",
+        "S": "Def +1, Res +1"
+      },
+      "Calm (Res)": {
+        "C": "Str +1",
+        "B": "Res +1",
+        "A": "Spd +1",
+        "S": "Mag +1, Res +1"
+      }
+    },
+    "Weak (Str)": {
+      "Robust (HP)": {
+        "C": "Def +1",
+        "B": "Lck +1",
+        "A": "Spd +1",
+        "S": "Def +1, Res +1"
+      },
+      "Strong (Str)": {
+        "C": "–",
+        "B": "–",
+        "A": "–",
+        "S": "–"
+      },
+      "Clever (Mag)": {
+        "C": "Mag +1",
+        "B": "Res +1",
+        "A": "Spd +1",
+        "S": "Mag +1, Res +1"
+      },
+      "Deft (Skl)": {
+        "C": "Skl +1",
+        "B": "Str +1",
+        "A": "Spd +1",
+        "S": "Skl +1, Res +1"
+      },
+      "Quick (Spd)": {
+        "C": "Spd +1",
+        "B": "Skl +1",
+        "A": "Spd +1",
+        "S": "Spd +1, Res +1"
+      },
+      "Lucky (Lck)": {
+        "C": "Lck +1",
+        "B": "Mag +1",
+        "A": "Spd +1",
+        "S": "Lck +1, Res +1"
+      },
+      "Sturdy (Def)": {
+        "C": "Def +1",
+        "B": "Lck +1",
+        "A": "Spd +1",
+        "S": "Def +1, Res +1"
+      },
+      "Calm (Res)": {
+        "C": "Res +1",
+        "B": "Spd +1",
+        "A": "Spd +1",
+        "S": "Res +2"
+      }
+    },
+    "Dull (Mag)": {
+      "Robust (HP)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Res +1",
+        "S": "Lck +1, Def +1"
+      },
+      "Strong (Str)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Skl +1",
+        "S": "Str +1, Def +1"
+      },
+      "Clever (Mag)": {
+        "C": "–",
+        "B": "–",
+        "A": "–",
+        "S": "–"
+      },
+      "Deft (Skl)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Def +1",
+        "S": "Str +1, Skl +1"
+      },
+      "Quick (Spd)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Lck +1",
+        "S": "Skl +1, Spd +1"
+      },
+      "Lucky (Lck)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Str +1",
+        "S": "Mag +1, Lck +1"
+      },
+      "Sturdy (Def)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Res +1",
+        "S": "Lck +1, Def +1"
+      },
+      "Calm (Res)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Mag +1",
+        "S": "Spd +1, Res +1"
+      }
+    },
+    "Clumsy (Skl)": {
+      "Robust (HP)": {
+        "C": "Lck +1",
+        "B": "Res +1",
+        "A": "Spd +1",
+        "S": "Def +1, Res +1"
+      },
+      "Strong (Str)": {
+        "C": "Def +1",
+        "B": "Skl +1",
+        "A": "Spd +1",
+        "S": "Str +1, Res +1"
+      },
+      "Clever (Mag)": {
+        "C": "Res +1",
+        "B": "Spd +1",
+        "A": "Spd +1",
+        "S": "Mag +1, Res +1"
+      },
+      "Deft (Skl)": {
+        "C": "–",
+        "B": "–",
+        "A": "–",
+        "S": "–"
+      },
+      "Quick (Spd)": {
+        "C": "Skl +1",
+        "B": "Lck +1",
+        "A": "Spd +1",
+        "S": "Spd +1, Res +1"
+      },
+      "Lucky (Lck)": {
+        "C": "Mag +1",
+        "B": "Str +1",
+        "A": "Spd +1",
+        "S": "Lck +1, Res +1"
+      },
+      "Sturdy (Def)": {
+        "C": "Lck +1",
+        "B": "Res +1",
+        "A": "Spd +1",
+        "S": "Def +1, Res +1"
+      },
+      "Calm (Res)": {
+        "C": "Spd +1",
+        "B": "Mag +1",
+        "A": "Spd +1",
+        "S": "Res +2"
+      }
+    },
+    "Slow (Spd)": {
+      "Robust (HP)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Def +1",
+        "S": "Def +1, Res +1"
+      },
+      "Strong (Str)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Str +1",
+        "S": "Str +1, Res +1"
+      },
+      "Clever (Mag)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Mag +1",
+        "S": "Mag +1, Res +1"
+      },
+      "Deft (Skl)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Skl +1",
+        "S": "Skl +1, Res +1"
+      },
+      "Quick (Spd)": {
+        "C": "–",
+        "B": "–",
+        "A": "–",
+        "S": "–"
+      },
+      "Lucky (Lck)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Lck +1",
+        "S": "Lck +1, Res +1"
+      },
+      "Sturdy (Def)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Def +1",
+        "S": "Def +1, Res +1"
+      },
+      "Calm (Res)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Res +1",
+        "S": "Res +2"
+      }
+    },
+    "Unlucky (Lck)": {
+      "Robust (HP)": {
+        "C": "Res +1",
+        "B": "Def +1",
+        "A": "Spd +1",
+        "S": "Def +1, Res +1"
+      },
+      "Strong (Str)": {
+        "C": "Skl +1",
+        "B": "Def +1",
+        "A": "Spd +1",
+        "S": "Str +1, Res +1"
+      },
+      "Clever (Mag)": {
+        "C": "Spd +1",
+        "B": "Def +1",
+        "A": "Spd +1",
+        "S": "Mag +1, Res +1"
+      },
+      "Deft (Skl)": {
+        "C": "Def +1",
+        "B": "Def +1",
+        "A": "Spd +1",
+        "S": "Skl +1, Res +1"
+      },
+      "Quick (Spd)": {
+        "C": "Lck +1",
+        "B": "Def +1",
+        "A": "Spd +1",
+        "S": "Spd +1, Res +1"
+      },
+      "Lucky (Lck)": {
+        "C": "–",
+        "B": "–",
+        "A": "–",
+        "S": "–"
+      },
+      "Sturdy (Def)": {
+        "C": "Res +1",
+        "B": "Def +1",
+        "A": "Spd +1",
+        "S": "Def +1, Res +1"
+      },
+      "Calm (Res)": {
+        "C": "Mag +1",
+        "B": "Def +1",
+        "A": "Spd +1",
+        "S": "Res +2"
+      }
+    },
+    "Fragile (Def)": {
+      "Robust (HP)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Spd +1",
+        "S": "Def +1, Res +1"
+      },
+      "Strong (Str)": {
+        "C": "Str +1",
+        "B": "Str +1",
+        "A": "Spd +1",
+        "S": "Str +1, Skl +1"
+      },
+      "Clever (Mag)": {
+        "C": "Str +1",
+        "B": "Mag +1",
+        "A": "Spd +1",
+        "S": "Mag +1, Spd +1"
+      },
+      "Deft (Skl)": {
+        "C": "Str +1",
+        "B": "Skl +1",
+        "A": "Spd +1",
+        "S": "Skl +1, Def +1"
+      },
+      "Quick (Spd)": {
+        "C": "Str +1",
+        "B": "Spd +1",
+        "A": "Spd +1",
+        "S": "Spd +1, Lck +1"
+      },
+      "Lucky (Lck)": {
+        "C": "Str +1",
+        "B": "Lck +1",
+        "A": "Spd +1",
+        "S": "Str +1, Lck +1"
+      },
+      "Sturdy (Def)": {
+        "C": "–",
+        "B": "–",
+        "A": "–",
+        "S": "–"
+      },
+      "Calm (Res)": {
+        "C": "Str +1",
+        "B": "Res +1",
+        "A": "Spd +1",
+        "S": "Mag +1, Res +1"
+      }
+    },
+    "Excitable (Res)": {
+      "Robust (HP)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Lck +1",
+        "S": "Def +2"
+      },
+      "Strong (Str)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Def +1",
+        "S": "Str +2"
+      },
+      "Clever (Mag)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Res +1",
+        "S": "Mag +2"
+      },
+      "Deft (Skl)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Str +1",
+        "S": "Skl +2"
+      },
+      "Quick (Spd)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Skl +1",
+        "S": "Spd +2"
+      },
+      "Lucky (Lck)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Mag +1",
+        "S": "Lck +2"
+      },
+      "Sturdy (Def)": {
+        "C": "Str +1",
+        "B": "Def +1",
+        "A": "Lck +1",
+        "S": "Def +2"
+      },
+      "Calm (Res)": {
+        "C": "–",
+        "B": "–",
+        "A": "–",
+        "S": "–"
+      }
+    }
+  }
+}

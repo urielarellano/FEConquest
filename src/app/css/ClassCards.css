@@ -11,7 +11,7 @@
 }
 @media (max-width: 1500px) {
     .full-stats {
-        max-height: 90vh;
+        max-height: 95vh;
     }
 }
 /* desktop: all 3 class cards next to each other */
@@ -183,6 +183,38 @@
     color: rgb(0, 151, 0);
 }
 
+/* pair up bonus: a small title row and a value row under the max stats */
+.max-stats table tbody tr.pair-up-title td {
+    border: none;
+    padding: 4px 0 2px 0 !important;
+    text-align: left;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: black;
+}
+/* the S in the title */
+.s-rank {
+    color: rgb(0, 110, 0);
+}
+/* e.g. "(choose a mother)" after the title */
+.pair-up-note {
+    text-transform: none;
+    font-weight: normal;
+    font-style: italic;
+    color: rgb(85, 85, 85);
+}
+/* thinner borders and less padding than the max stats row */
+.max-stats table tbody tr.pair-up-bonus td {
+    border: none; /* was 1px solid black */
+    font-size: 12px;
+    padding-top: 1px !important;
+    padding-bottom: 1px !important;
+    color: rgb(0, 90, 200);
+}
+.max-stats table tbody tr.pair-up-bonus td.no-bonus {
+    color: rgba(0, 0, 0, 0); /* hidden, was rgba(0, 0, 0, 0.45) */
+}
+
 /* small desktop: tighter tables so they fit in the narrower cards */
 @media (min-width: 1061px) and (max-width: 1400px) {
     .full-growth-rates table td,
@@ -193,5 +225,8 @@
     .full-growth-rates table,
     .max-stats table {
         width: 100%;
+    }
+    .max-stats table tbody tr.pair-up-bonus td {
+        font-size: 11px;
     }
 }

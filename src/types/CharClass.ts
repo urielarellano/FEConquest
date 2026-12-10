@@ -1,3 +1,5 @@
+import { StatBonus } from './Character';
+
 export type CharClass = {
     className: string;
     weapons: Record<string, string>;
@@ -23,4 +25,5 @@ export type CharClass = {
         Res: string;
         Mov: string;
     };
+    pairUpBonus?: StatBonus;
 }

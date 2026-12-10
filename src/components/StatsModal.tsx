@@ -2,7 +2,7 @@
 import { getCharacter, getNextCharacter, getPrevCharacter } from '@/services/getCharacter';
 import { getClasses } from '@/services/getClasses';
 import { applyTalents, getTalentStat } from '@/services/applyTalents';
-import { Character } from '@/types/Character';
+import { Card, Character } from '@/types/Character';
 import { CharClass } from '@/types/CharClass';
 import { EMPTY_CHARACTER } from '@/services/getCharacter';
 
@@ -11,11 +11,12 @@ import ClassBox from './ClassBox';
 import TalentDropdown from './TalentDropdown';
 
 interface StatsModalProps {
+  cards: Card[]; // every character's card, fetched once in page.tsx
   character: string;
   setCurrentCharacter: React.Dispatch<React.SetStateAction<string>>;
 }
 
-export default function StatsModal({ character, setCurrentCharacter }: StatsModalProps) {
+export default function StatsModal({ cards, character, setCurrentCharacter }: StatsModalProps) {
     const [characterInfo, setCharacterInfo] = useState<Character>(EMPTY_CHARACTER);
     const [classesInfo, setClassesInfo] = useState<CharClass[]>([]);
     const [motherInfo, setMotherInfo] = useState<Character>(EMPTY_CHARACTER);
@@ -37,6 +38,24 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
     // character info with the chosen boon/bane added (Corrin only)
     const adjustedInfo = applyTalents(characterInfo, boon, bane);
 
+    // Kana's fixed parent is Corrin, so boon/bane is chosen for that parent instead
+    const fatherHasTalents = characterInfo.isChild && !!fatherInfo.Boon;
+    const motherHasTalents = characterInfo.isChild && !!motherInfo.Boon;
+    const talentParent = fatherHasTalents ? 'Father' : motherHasTalents ? 'Mother' : undefined;
+    const talentOwner = fatherHasTalents ? fatherInfo : motherHasTalents ? motherInfo : characterInfo;
+    const adjustedFather = fatherHasTalents ? applyTalents(fatherInfo, boon, bane) : fatherInfo;
+    const adjustedMother = motherHasTalents ? applyTalents(motherInfo, boon, bane) : motherInfo;
+
+    // a parent's sprite in their starting class, for the father/mother dropdowns
+    const parentSprite = (name: string) => {
+        const startingClass = cards.find(card => card.name === name)?.startingClass;
+        return startingClass && (
+            <img src={`/sprites/${name}/${name}-${startingClass}.gif`}
+                alt={`${name} ${startingClass} sprite`}
+                style={{ width: 'auto', maxHeight: '24px' }}
+            />
+        );
+    };
 
     // close modal
     const outerModalClick = () => {
@@ -339,7 +358,7 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
                                                             alt={`${parent_name} ${classes[0]} sprite`}
                                                             style={{ width: 'auto', maxHeight: '24px' }} 
                                                         /> 
-                                                        <span>{parent_name + ' - ' +  `${classes.join('/ ')}`}</span>
+                                                        <span><b>{parent_name}</b>{' - ' + classes.join('/ ')}</span>
                                                     </p>
                                                 ))}
                                                 </>
@@ -360,7 +379,7 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
                                                         alt={`${partner_name} ${classes[0]} sprite`}
                                                         style={{ width: 'auto', maxHeight: '24px' }} 
                                                     />
-                                                    <span>{partner_name + ' - ' + `${classes.join('/ ')}`}</span>
+                                                    <span><b>{partner_name}</b>{' - ' + classes.join('/ ')}</span>
                                                 </p>
                                             ))}
                                         </div>
@@ -379,7 +398,7 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
                                                         alt={`${buddy_name} ${classes[0]} sprite`}
                                                         style={{ width: 'auto', maxHeight: '24px' }} 
                                                     />
-                                                    <span>{buddy_name + ' - ' + `${classes.join('/ ')}`}</span>
+                                                    <span><b>{buddy_name}</b>{' - ' + classes.join('/ ')}</span>
                                                 </p>
                                             ))}
                                         </div>
@@ -387,30 +406,13 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
                                 }
                             </div>
 
-                            {/* choose boon/bane (Corrin only) */}
-                            {characterInfo.Boon && characterInfo.Bane && (
-                            <>
-                                <TalentDropdown label="Boon"
-                                    talents={characterInfo.Boon}
-                                    selected={boon}
-                                    blockedStat={getTalentStat(characterInfo.Bane[bane])}
-                                    onSelect={setBoon}
-                                />
-                                <TalentDropdown label="Bane"
-                                    talents={characterInfo.Bane}
-                                    selected={bane}
-                                    blockedStat={getTalentStat(characterInfo.Boon[boon])}
-                                    onSelect={setBane}
-                                />
-                            </>
-                            )}
-
-                            {/* choose father/mother */}
+                            {/* choose father/mother (not Kana's Corrin parent, who can't change) */}
                             {characterInfo.isChild && (
                             <>
                                 {/* set father */}
+                                {!fatherHasTalents && (
                                 <div className="choose-father" ref={fathersDropdownRef}>
-                                    <p>Set Father:</p>
+                                    <p>Father:</p>
                                     <button className='dropdown-button'
                                         onClick={toggleFathersDropdown}>
                                         {fatherInfo.name || 'None'}<span>&#10095;</span>
@@ -425,16 +427,19 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
                                                         fetchParentInfo(father)}}
                                                     className='class-choice'
                                                 >
-                                                    &#10146; {father}
+                                                    {parentSprite(father)}
+                                                    <span>{father}</span>
                                                 </p>
                                             ))}
                                         </div>
                                     )}
                                 </div>
+                                )}
 
                                 {/* set mother */}
+                                {!motherHasTalents && (
                                 <div className="choose-mother" ref={mothersDropdownRef}>
-                                    <p>Set Mother:</p>
+                                    <p>Mother:</p>
                                     <button className='dropdown-button'
                                         onClick={toggleMothersDropdown}>
                                         {motherInfo.name || 'None'}<span>&#10095;</span>
@@ -449,12 +454,34 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
                                                         fetchParentInfo(mother)}}
                                                     className='class-choice'
                                                 >
-                                                    &#10146; {mother}
+                                                    {parentSprite(mother)}
+                                                    <span>{mother}</span>
                                                 </p>
                                             ))}
                                         </div>
                                     )}
                                 </div>
+                                )}
+                            </>
+                            )}
+
+                            {/* choose boon/bane (Corrin, or Kana's Corrin parent) */}
+                            {talentOwner.Boon && talentOwner.Bane && (
+                            <>
+                                <TalentDropdown label="Boon"
+                                    parent={talentParent}
+                                    talents={talentOwner.Boon}
+                                    selected={boon}
+                                    blockedStat={getTalentStat(talentOwner.Bane[bane])}
+                                    onSelect={setBoon}
+                                />
+                                <TalentDropdown label="Bane"
+                                    parent={talentParent}
+                                    talents={talentOwner.Bane}
+                                    selected={bane}
+                                    blockedStat={getTalentStat(talentOwner.Boon[boon])}
+                                    onSelect={setBane}
+                                />
                             </>
                             )}
                         </div>
@@ -465,8 +492,10 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
                                 <p>Base Class</p>
                                 <ClassBox characterInfo={adjustedInfo} 
                                     classInfo={classesInfo[0]}
-                                    fatherInfo={fatherInfo}
-                                    motherInfo={motherInfo}
+                                    fatherInfo={adjustedFather}
+                                    motherInfo={adjustedMother}
+                                    boon={boon}
+                                    bane={bane}
                                 />
                             </div>
                             <div className="promotions">
@@ -477,14 +506,18 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
 
                                         <ClassBox characterInfo={adjustedInfo} 
                                             classInfo={classesInfo[1]}
-                                            fatherInfo={fatherInfo}
-                                            motherInfo={motherInfo}
+                                            fatherInfo={adjustedFather}
+                                            motherInfo={adjustedMother}
+                                            boon={boon}
+                                            bane={bane}
                                         />
                                     
                                         {classesInfo[2] && (<ClassBox characterInfo={adjustedInfo} 
                                             classInfo={classesInfo[2]}
-                                            fatherInfo={fatherInfo}
-                                            motherInfo={motherInfo}
+                                            fatherInfo={adjustedFather}
+                                            motherInfo={adjustedMother}
+                                            boon={boon}
+                                            bane={bane}
                                         />)}
                                     </div>
                                 </>

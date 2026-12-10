@@ -47,6 +47,16 @@ export type Talent = {
     maxStats: Record<'Str' | 'Mag' | 'Skl' | 'Spd' | 'Lck' | 'Def' | 'Res', string>;
 };
 
+// a pair up bonus for each stat, e.g. { Str: '+3', Mag: '0', ... }
+export type StatBonus = Record<'HP' | 'Str' | 'Mag' | 'Skl' | 'Spd' | 'Lck' | 'Def' | 'Res' | 'Mov', string>;
+
+// a character's own pair up bonus at each support rank
+export type PairUpRanks = Record<'C' | 'B' | 'A' | 'S', StatBonus>;
+
+// Corrin's pair up data depends on boon and bane, key: bane, then boon
+// e.g. pairUpRanks['Weak (Str)']['Calm (Res)']
+export type ByTalent<T> = Record<string, Record<string, T>>;
+
 export type Character = {
     name: string;
     gender: string;
@@ -85,4 +95,9 @@ export type Character = {
     // only Corrin and Corrin M have these, key: name e.g. 'Robust (HP)'
     Boon?: Record<string, Talent>;
     Bane?: Record<string, Talent>;
+
+    // adults only (children's comes from their parents), not counting the class
+    // Corrin and Corrin M's are ByTalent
+    pairUpSBonus?: StatBonus | ByTalent<StatBonus>;
+    pairUpRanks?: PairUpRanks | ByTalent<PairUpRanks>;
 };

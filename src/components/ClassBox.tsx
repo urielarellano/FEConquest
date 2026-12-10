@@ -1,6 +1,7 @@
 import { EMPTY_CHARACTER } from "@/services/getCharacter";
 import { Character } from "@/types/Character"
 import { CharClass } from "@/types/CharClass"
+import { getPairUpBonus } from "@/services/getPairUpBonus";
 import { useEffect } from "react";
 
 interface ClassBoxProps {
@@ -8,10 +9,14 @@ interface ClassBoxProps {
     classInfo: CharClass;
     fatherInfo: Character;
     motherInfo: Character;
+    boon: string; // Corrin's, or Kana's Corrin parent's, '' if none
+    bane: string;
 }
 
-export default function ClassBox({ characterInfo, classInfo, fatherInfo, motherInfo }: ClassBoxProps ) {
-    
+export default function ClassBox({ characterInfo, classInfo, fatherInfo, motherInfo, boon, bane }: ClassBoxProps ) {
+
+    const pairUp = getPairUpBonus(characterInfo, classInfo, fatherInfo, motherInfo, boon, bane);
+
 
     // take in character growthRates
     // add class growthRates and return as Record<string, string>
@@ -199,6 +204,18 @@ export default function ClassBox({ characterInfo, classInfo, fatherInfo, motherI
                             <td>{final_max_stats.Def}</td>
                             <td>{final_max_stats.Res}</td>
                             <td>{final_max_stats.Mov}</td>
+                        </tr>
+                        {/* same table as max stats so the columns line up */}
+                        <tr className="pair-up-title">
+                            <td colSpan={9}>
+                                Pair up <span className="s-rank">S</span>-rank bonus
+                                {pairUp.note && <span className="pair-up-note"> ({pairUp.note})</span>}
+                            </td>
+                        </tr>
+                        <tr className="pair-up-bonus">
+                            {Object.entries(pairUp.bonus).map(([stat, bonus]) => (
+                                <td key={stat} className={bonus === '0' ? 'no-bonus' : ''}>{bonus}</td>
+                            ))}
                         </tr>
                     </tbody>
                 </table>

@@ -30,6 +30,17 @@ const classSchema = new mongoose.Schema({
         Def: String,
         Res: String,
         Mov: String
+    },
+    pairUpBonus: {
+        HP: String,
+        Str: String,
+        Mag: String,
+        Skl: String,
+        Spd: String,
+        Lck: String,
+        Def: String,
+        Res: String,
+        Mov: String
     }
 });
 

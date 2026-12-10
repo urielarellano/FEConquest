@@ -76,7 +76,9 @@ export async function getCharacter(character_name: string): Promise<Character> {
             partnerSets: data.partnerSets,
             buddySets: data.buddySets,
             Boon: data.Boon,
-            Bane: data.Bane
+            Bane: data.Bane,
+            pairUpSBonus: data.pairUpSBonus,
+            pairUpRanks: data.pairUpRanks
         }
         return character;
     } catch(err) {

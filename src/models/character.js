@@ -79,6 +79,12 @@ const characterSchema = new mongoose.Schema({
     // only Corrin and Corrin M have these
     Boon: { type: Object },
     Bane: { type: Object },
+
+    // pair up bonus at S support, not counting the class (adults only)
+    // Corrin and Corrin M's are keyed by bane, then boon
+    pairUpSBonus: { type: Object },
+    // the same bonus split into C, B, A and S, used to work out children's
+    pairUpRanks: { type: Object },
 });
 
 const Character = mongoose.models.Character || mongoose.model('Character', characterSchema, 'new-characters');

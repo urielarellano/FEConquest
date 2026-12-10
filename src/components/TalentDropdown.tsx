@@ -4,14 +4,15 @@ import { getTalentStat } from '@/services/applyTalents';
 
 interface TalentDropdownProps {
     label: 'Boon' | 'Bane';
+    parent?: 'Father' | 'Mother'; // Kana only: the talents are their Corrin parent's
     talents: Record<string, Talent>;
     selected: string; // '' means none
     blockedStat?: string; // stat already used by the other dropdown
     onSelect: (name: string) => void;
 }
 
-// dropdown to choose Corrin's boon or bane
-export default function TalentDropdown({ label, talents, selected, blockedStat, onSelect }: TalentDropdownProps) {
+// dropdown to choose Corrin's boon or bane (or Kana's Corrin parent's)
+export default function TalentDropdown({ label, parent, talents, selected, blockedStat, onSelect }: TalentDropdownProps) {
     const [open, setOpen] = useState(false);
     const dropdownRef = useRef<HTMLDivElement>(null);
 
@@ -31,8 +32,8 @@ export default function TalentDropdown({ label, talents, selected, blockedStat, 
     };
 
     return (
-        <div className={`choose-talent choose-${label.toLowerCase()}`} ref={dropdownRef}>
-            <p>Set {label}:</p>
+        <div className={`choose-talent choose-${label.toLowerCase()} ${parent ? 'parent-talent' : ''}`} ref={dropdownRef}>
+            <p>{parent ? `${parent}'s ` : ''}{label}:</p>
             <button className="dropdown-button" onClick={() => setOpen(prev => !prev)}>
                 {selected || 'None'}<span>&#10095;</span>
             </button>
