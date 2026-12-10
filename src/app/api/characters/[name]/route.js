@@ -10,7 +10,7 @@ export async function GET(req, context) {
     await connectToDB();
     const character = await Character.findOne(
       { name: char_name },
-      'name gender isChild fathers mothers personalSkill growthRates maxStats baseClass heartSets partnerSets buddySets -_id'
+      'name gender isChild fathers mothers personalSkill growthRates maxStats baseClass heartSets partnerSets buddySets Boon Bane -_id'
     );
 
     if (!character) {

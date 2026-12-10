@@ -75,6 +75,10 @@ const characterSchema = new mongoose.Schema({
         of: [String],
         default: {}
     },
+
+    // only Corrin and Corrin M have these
+    Boon: { type: Object },
+    Bane: { type: Object },
 });
 
 const Character = mongoose.models.Character || mongoose.model('Character', characterSchema, 'new-characters');

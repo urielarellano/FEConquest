@@ -1,12 +1,14 @@
 'use client'
 import { getCharacter, getNextCharacter, getPrevCharacter } from '@/services/getCharacter';
 import { getClasses } from '@/services/getClasses';
+import { applyTalents, getTalentStat } from '@/services/applyTalents';
 import { Character } from '@/types/Character';
 import { CharClass } from '@/types/CharClass';
 import { EMPTY_CHARACTER } from '@/services/getCharacter';
 
 import { useEffect, useRef, useState } from 'react';
 import ClassBox from './ClassBox';
+import TalentDropdown from './TalentDropdown';
 
 interface StatsModalProps {
   character: string;
@@ -18,6 +20,8 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
     const [classesInfo, setClassesInfo] = useState<CharClass[]>([]);
     const [motherInfo, setMotherInfo] = useState<Character>(EMPTY_CHARACTER);
     const [fatherInfo, setFatherInfo] = useState<Character>(EMPTY_CHARACTER);
+    const [boon, setBoon] = useState('');
+    const [bane, setBane] = useState('');
     const [loading, setLoading] = useState(false);
     const [showClasses, setShowClasses] = useState(false);
     const [showFathers, setShowFathers] = useState(false);
@@ -29,6 +33,9 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
     const modalRef = useRef<HTMLDivElement>(null);
     const outerRef = useRef<HTMLDivElement>(null);
     const leftRightRef = useRef<HTMLDivElement>(null);
+
+    // character info with the chosen boon/bane added (Corrin only)
+    const adjustedInfo = applyTalents(characterInfo, boon, bane);
 
 
     // close modal
@@ -163,6 +170,9 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
     // load character info, classes info and father/mother info
     // whenever character changes
     useEffect(() => {
+        setBoon('');
+        setBane('');
+
         async function fetchData() {
             const character_info = await getCharacter(character);
             setCharacterInfo(character_info);
@@ -377,6 +387,24 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
                                 }
                             </div>
 
+                            {/* choose boon/bane (Corrin only) */}
+                            {characterInfo.Boon && characterInfo.Bane && (
+                            <>
+                                <TalentDropdown label="Boon"
+                                    talents={characterInfo.Boon}
+                                    selected={boon}
+                                    blockedStat={getTalentStat(characterInfo.Bane[bane])}
+                                    onSelect={setBoon}
+                                />
+                                <TalentDropdown label="Bane"
+                                    talents={characterInfo.Bane}
+                                    selected={bane}
+                                    blockedStat={getTalentStat(characterInfo.Boon[boon])}
+                                    onSelect={setBane}
+                                />
+                            </>
+                            )}
+
                             {/* choose father/mother */}
                             {characterInfo.isChild && (
                             <>
@@ -435,7 +463,7 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
                         <div className="class-cards">
                             <div className="base">
                                 <p>Base Class</p>
-                                <ClassBox characterInfo={characterInfo} 
+                                <ClassBox characterInfo={adjustedInfo} 
                                     classInfo={classesInfo[0]}
                                     fatherInfo={fatherInfo}
                                     motherInfo={motherInfo}
@@ -447,13 +475,13 @@ export default function StatsModal({ character, setCurrentCharacter }: StatsModa
                                     <p>Class Promotions</p>
                                     <div className="promotion-boxes">
 
-                                        <ClassBox characterInfo={characterInfo} 
+                                        <ClassBox characterInfo={adjustedInfo} 
                                             classInfo={classesInfo[1]}
                                             fatherInfo={fatherInfo}
                                             motherInfo={motherInfo}
                                         />
                                     
-                                        {classesInfo[2] && (<ClassBox characterInfo={characterInfo} 
+                                        {classesInfo[2] && (<ClassBox characterInfo={adjustedInfo} 
                                             classInfo={classesInfo[2]}
                                             fatherInfo={fatherInfo}
                                             motherInfo={motherInfo}

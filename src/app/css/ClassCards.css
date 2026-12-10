@@ -1,17 +1,35 @@
 .class-cards {
     display: grid;
-    grid-template-columns: repeat(2, auto);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
     justify-items: center;
     width: 100%;
-    gap: 15px;
+    gap: 5px;
+}
+/* scroll if the cards are taller than the screen */
+.full-stats {
+    overflow-y: auto;
 }
 @media (max-width: 1500px) {
-    .class-cards {
-        grid-template-columns: repeat(1, auto);
-    }
     .full-stats {
         max-height: 90vh;
-        overflow-y: auto;
+    }
+}
+/* desktop: all 3 class cards next to each other */
+@media (min-width: 1061px) {
+    .promotion-boxes {
+        width: 100%;
+        justify-content: center;
+    }
+    .promotion-boxes .class-box {
+        width: calc(50% - 2.5px);
+        min-width: 0;
+    }
+}
+/* smaller screens: base class on top, promotions below */
+@media (max-width: 1060px) {
+    .class-cards {
+        grid-template-columns: repeat(1, auto);
+        gap: 15px;
     }
 }
 
@@ -163,4 +181,17 @@
 }
 .max-stats table tbody td {
     color: rgb(0, 151, 0);
+}
+
+/* small desktop: tighter tables so they fit in the narrower cards */
+@media (min-width: 1061px) and (max-width: 1400px) {
+    .full-growth-rates table td,
+    .max-stats table td {
+        font-size: 11px;
+        padding: 3px 1px !important;
+    }
+    .full-growth-rates table,
+    .max-stats table {
+        width: 100%;
+    }
 }

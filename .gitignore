@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# personal Claude Code settings
+.claude/settings.local.json
+
+# python cache
+__pycache__/

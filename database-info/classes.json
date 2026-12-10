@@ -1,0 +1,2444 @@
+[
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020db"
+    },
+    "class": "Nohr Princess",
+    "weapons": {
+      "Sword": "B",
+      "Dragonstone": "B"
+    },
+    "skills": {
+      "Nobility": [
+        "1",
+        "Experience gained x 1.2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_106.png"
+      ],
+      "Dragon Fang": [
+        "10",
+        "(Skill x 0.75)% chance of adding 50% of the user's Attack Power as damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_28.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "15",
+      "Str": "15",
+      "Mag": "10",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "10",
+      "Def": "10",
+      "Res": "5"
+    },
+    "classMaxStats": {
+      "HP": "40",
+      "Str": "23",
+      "Mag": "17",
+      "Skl": "19",
+      "Spd": "21",
+      "Lck": "22",
+      "Def": "21",
+      "Res": "19",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020dc"
+    },
+    "class": "Nohr Noble",
+    "weapons": {
+      "Sword": "A",
+      "Tome": "B",
+      "Dragonstone": "A"
+    },
+    "skills": {
+      "Draconic Hex": [
+        "5",
+        "After battle, enemy's stats -4",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_10.png"
+      ],
+      "Nohrian Trust": [
+        "15",
+        "User shares their support unit's battle skills *2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_42.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "15",
+      "Str": "10",
+      "Mag": "15",
+      "Skl": "5",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "5",
+      "Res": "15"
+    },
+    "classMaxStats": {
+      "HP": "60",
+      "Str": "32",
+      "Mag": "31",
+      "Skl": "28",
+      "Spd": "32",
+      "Lck": "27",
+      "Def": "29",
+      "Res": "32",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020dd"
+    },
+    "class": "Cavalier",
+    "weapons": {
+      "Sword": "B",
+      "Lance": "B"
+    },
+    "skills": {
+      "Elbow Room": [
+        "1",
+        "When user fights in terrain with no terrain effects, damage +3 during battles",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_51.png"
+      ],
+      "Shelter": [
+        "10",
+        "Select the “Shelter” command to make an adjacent ally the user's support unit",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_44.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "15",
+      "Def": "10",
+      "Res": "5"
+    },
+    "classMaxStats": {
+      "HP": "40",
+      "Str": "22",
+      "Mag": "15",
+      "Skl": "21",
+      "Spd": "20",
+      "Lck": "24",
+      "Def": "22",
+      "Res": "21",
+      "Mov": "7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020de"
+    },
+    "class": "Paladin",
+    "weapons": {
+      "Sword": "A",
+      "Lance": "A"
+    },
+    "skills": {
+      "Defender": [
+        "5",
+        "When user is the lead unit while paired up, all stats +1",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_71.png"
+      ],
+      "Aegis": [
+        "15",
+        "Skill% chance of halving damage from Bow, Magic, Dagger, Dragonstone, Breath or Stone attacks",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_34.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "15",
+      "Def": "10",
+      "Res": "10"
+    },
+    "classMaxStats": {
+      "HP": "60",
+      "Str": "31",
+      "Mag": "26",
+      "Skl": "30",
+      "Spd": "30",
+      "Lck": "32",
+      "Def": "32",
+      "Res": "32",
+      "Mov": "8"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020df"
+    },
+    "class": "Great Knight",
+    "weapons": {
+      "Sword": "B",
+      "Lance": "A",
+      "Axe": "B"
+    },
+    "skills": {
+      "Luna": [
+        "5",
+        "Skill% chance of ignoring half the enemy's Defence (if user has a physical weapon) or Resistance (if user has a magical weapon)",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_30.png"
+      ],
+      "Armored Blow": [
+        "15",
+        "When user triggers the battle, physical damage received -10",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_61.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "20",
+      "Mag": "0",
+      "Skl": "10",
+      "Spd": "5",
+      "Lck": "5",
+      "Def": "20",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "65",
+      "Str": "35",
+      "Mag": "25",
+      "Skl": "29",
+      "Spd": "27",
+      "Lck": "28",
+      "Def": "37",
+      "Res": "28",
+      "Mov": "7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020e0"
+    },
+    "class": "Knight",
+    "weapons": {
+      "Lance": "A"
+    },
+    "skills": {
+      "Defence +2": [
+        "1",
+        "Defence +2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_07.png"
+      ],
+      "Natural Cover": [
+        "10",
+        "When user fights in terrain with terrain effects, damage received -3 during battles",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_52.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "20",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "5",
+      "Lck": "10",
+      "Def": "20",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "45",
+      "Str": "24",
+      "Mag": "15",
+      "Skl": "22",
+      "Spd": "17",
+      "Lck": "22",
+      "Def": "26",
+      "Res": "18",
+      "Mov": "4"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020e1"
+    },
+    "class": "General",
+    "weapons": {
+      "Lance": "A",
+      "Axe": "B"
+    },
+    "skills": {
+      "Wary Fighter": [
+        "5",
+        "During battles, neither the user or enemy can perform follow up attacks",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_64.png"
+      ],
+      "Pavise": [
+        "15",
+        "Skill% chance of halving damage from Sword, Lance, Axe, Beaststone, Claw or Puppet attacks",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_33.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "25",
+      "Str": "20",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "0",
+      "Lck": "10",
+      "Def": "20",
+      "Res": "5"
+    },
+    "classMaxStats": {
+      "HP": "70",
+      "Str": "38",
+      "Mag": "25",
+      "Skl": "32",
+      "Spd": "25",
+      "Lck": "32",
+      "Def": "40",
+      "Res": "30",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020e2"
+    },
+    "class": "Fighter",
+    "weapons": {
+      "Axe": "B"
+    },
+    "skills": {
+      "HP +5": [
+        "1",
+        "Maximum HP +5",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_01.png"
+      ],
+      "Gamble": [
+        "10",
+        "Hit rate -10, Critical rate +10",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_85.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "20",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "5",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "45",
+      "Str": "25",
+      "Mag": "15",
+      "Skl": "23",
+      "Spd": "22",
+      "Lck": "21",
+      "Def": "19",
+      "Res": "18",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020e3"
+    },
+    "class": "Berserker",
+    "weapons": {
+      "Axe": "S"
+    },
+    "skills": {
+      "Rally Strength": [
+        "5",
+        "Strength +4 to all allies within a 2 tile radius for one Turn when the “Rally” command is used",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_16.png"
+      ],
+      "Axefaire": [
+        "15",
+        "When user is equipped with an Axe, damage +5 during battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_67.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "30",
+      "Str": "25",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "70",
+      "Str": "40",
+      "Mag": "25",
+      "Skl": "32",
+      "Spd": "33",
+      "Lck": "25",
+      "Def": "27",
+      "Res": "25",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020e4"
+    },
+    "class": "Mercenary",
+    "weapons": {
+      "Sword": "B"
+    },
+    "skills": {
+      "Good Fortune": [
+        "1",
+        "Luck% chance of recovering 20% HP at the start of the user's Turn",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_91.png"
+      ],
+      "Strong Riposte": [
+        "10",
+        "When enemy triggers the battle, damage +3",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_50.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "20",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "5"
+    },
+    "classMaxStats": {
+      "HP": "40",
+      "Str": "22",
+      "Mag": "15",
+      "Skl": "24",
+      "Spd": "22",
+      "Lck": "20",
+      "Def": "21",
+      "Res": "19",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020e5"
+    },
+    "class": "Hero",
+    "weapons": {
+      "Sword": "A",
+      "Axe": "B"
+    },
+    "skills": {
+      "Sol": [
+        "5",
+        "Skill% chance of restoring half the damage dealt to the enemy",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_29.png"
+      ],
+      "Axebreaker": [
+        "15",
+        "Hit rate and Avoid +50 when the enemy is equipped with an Axe",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_81.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "20",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "60",
+      "Str": "32",
+      "Mag": "25",
+      "Skl": "35",
+      "Spd": "32",
+      "Lck": "31",
+      "Def": "30",
+      "Res": "27",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020e6"
+    },
+    "class": "Bow Knight",
+    "weapons": {
+      "Sword": "B",
+      "Bow": "A"
+    },
+    "skills": {
+      "Rally Skill": [
+        "5",
+        "Skill +4 to all allies within a 2 tile radius for one Turn when the “Rally” command is used",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_18.png"
+      ],
+      "Shurikenbreaker": [
+        "15",
+        "Hit rate and Avoid +50 when the enemy is equipped with a Dagger",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_82.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "10",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "10",
+      "Def": "0",
+      "Res": "10"
+    },
+    "classMaxStats": {
+      "HP": "55",
+      "Str": "29",
+      "Mag": "25",
+      "Skl": "32",
+      "Spd": "33",
+      "Lck": "30",
+      "Def": "27",
+      "Res": "32",
+      "Mov": "8"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020e7"
+    },
+    "class": "Outlaw",
+    "weapons": {
+      "Bow": "B"
+    },
+    "skills": {
+      "Locktouch": [
+        "1",
+        "User can open doors and chests without requiring keys",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_112.png"
+      ],
+      "Movement +1": [
+        "10",
+        "Movement +1",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_09.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "10",
+      "Mag": "5",
+      "Skl": "10",
+      "Spd": "20",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "20"
+    },
+    "classMaxStats": {
+      "HP": "35",
+      "Str": "19",
+      "Mag": "18",
+      "Skl": "20",
+      "Spd": "24",
+      "Lck": "18",
+      "Def": "17",
+      "Res": "22",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020e8"
+    },
+    "class": "Adventurer",
+    "weapons": {
+      "Bow": "A",
+      "Staff": "B"
+    },
+    "skills": {
+      "Lucky Seven": [
+        "5",
+        "Hit rate and Avoid +20 for the first seven Turns",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_87.png"
+      ],
+      "Pass": [
+        "15",
+        "User can pass through tiles occupied by enemy units",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_111.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "5",
+      "Mag": "15",
+      "Skl": "5",
+      "Spd": "20",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "20"
+    },
+    "classMaxStats": {
+      "HP": "50",
+      "Str": "27",
+      "Mag": "31",
+      "Skl": "27",
+      "Spd": "34",
+      "Lck": "27",
+      "Def": "25",
+      "Res": "34",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020e9"
+    },
+    "class": "Wyvern Rider",
+    "weapons": {
+      "Axe": "B"
+    },
+    "skills": {
+      "Strength +2": [
+        "1",
+        "Strength +2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_02.png"
+      ],
+      "Lunge": [
+        "10",
+        "Select the “Lunge” command to swap places with an enemy after an attack",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_46.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "15",
+      "Mag": "5",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "5",
+      "Def": "20",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "40",
+      "Str": "22",
+      "Mag": "17",
+      "Skl": "21",
+      "Spd": "20",
+      "Lck": "19",
+      "Def": "24",
+      "Res": "15",
+      "Mov": "7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020ea"
+    },
+    "class": "Wyvern Lord",
+    "weapons": {
+      "Lance": "B",
+      "Axe": "A"
+    },
+    "skills": {
+      "Rally Defence": [
+        "5",
+        "Defence +4 to all allies within a 2 tile radius for one Turn when the “Rally” command is used",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_21.png"
+      ],
+      "Swordbreaker": [
+        "15",
+        "Hit rate and Avoid +50 when the enemy is equipped with a Sword",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_79.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "10",
+      "Lck": "5",
+      "Def": "20",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "60",
+      "Str": "33",
+      "Mag": "25",
+      "Skl": "33",
+      "Spd": "29",
+      "Lck": "28",
+      "Def": "35",
+      "Res": "26",
+      "Mov": "8"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020eb"
+    },
+    "class": "Malig Knight",
+    "weapons": {
+      "Axe": "A",
+      "Tome": "B"
+    },
+    "skills": {
+      "Savage Blow": [
+        "5",
+        "When user triggers the battle, enemies within a 2 tile radius have their HP reduced by 20% after the battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_102.png"
+      ],
+      "Trample": [
+        "15",
+        "Unless enemy is on a mount, damage +5",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_63.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "15",
+      "Mag": "15",
+      "Skl": "10",
+      "Spd": "5",
+      "Lck": "0",
+      "Def": "10",
+      "Res": "15"
+    },
+    "classMaxStats": {
+      "HP": "55",
+      "Str": "31",
+      "Mag": "30",
+      "Skl": "28",
+      "Spd": "27",
+      "Lck": "25",
+      "Def": "31",
+      "Res": "31",
+      "Mov": "8"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020ec"
+    },
+    "class": "Dark Mage",
+    "weapons": {
+      "Tome": "B"
+    },
+    "skills": {
+      "Heartseeker": [
+        "1",
+        "When fighting adjacent to an enemy, enemy's Avoid -20",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_89.png"
+      ],
+      "Malefic Aura": [
+        "10",
+        "Enemies within a 2 tile radius receive 2 extra damage from magical attacks",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_76.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "10",
+      "Mag": "20",
+      "Skl": "0",
+      "Spd": "10",
+      "Lck": "0",
+      "Def": "5",
+      "Res": "10"
+    },
+    "classMaxStats": {
+      "HP": "35",
+      "Str": "19",
+      "Mag": "24",
+      "Skl": "16",
+      "Spd": "19",
+      "Lck": "18",
+      "Def": "19",
+      "Res": "22",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020ed"
+    },
+    "class": "Sorcerer",
+    "weapons": {
+      "Tome": "S"
+    },
+    "skills": {
+      "Vengeance": [
+        "5",
+        "Skill x 1.5% chance of adding half the user's (Max HP – Current HP) as damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_32.png"
+      ],
+      "Bowbreaker": [
+        "15",
+        "Hit rate and Avoid +50 when the enemy is equipped with a Bow",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_83.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "0",
+      "Mag": "25",
+      "Skl": "0",
+      "Spd": "10",
+      "Lck": "0",
+      "Def": "5",
+      "Res": "15"
+    },
+    "classMaxStats": {
+      "HP": "50",
+      "Str": "25",
+      "Mag": "35",
+      "Skl": "26",
+      "Spd": "29",
+      "Lck": "26",
+      "Def": "29",
+      "Res": "33",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020ee"
+    },
+    "class": "Dark Knight",
+    "weapons": {
+      "Sword": "B",
+      "Tome": "A"
+    },
+    "skills": {
+      "Seal Magic": [
+        "5",
+        "After battle, enemy's Magic -6 *1",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_12.png"
+      ],
+      "Lifetaker": [
+        "15",
+        "When user triggers the battle, recover 50% HP after defeating the enemy",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_98.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "15",
+      "Str": "20",
+      "Mag": "10",
+      "Skl": "5",
+      "Spd": "5",
+      "Lck": "5",
+      "Def": "15",
+      "Res": "5"
+    },
+    "classMaxStats": {
+      "HP": "55",
+      "Str": "32",
+      "Mag": "31",
+      "Skl": "28",
+      "Spd": "27",
+      "Lck": "31",
+      "Def": "34",
+      "Res": "30",
+      "Mov": "8"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020ef"
+    },
+    "class": "Troubadour",
+    "weapons": {
+      "Staff": "B"
+    },
+    "skills": {
+      "Resistance +2": [
+        "1",
+        "Resistance +2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_08.png"
+      ],
+      "Gentilhomme": [
+        "10",
+        "(If the user is male) Female allies within a 2 tile radius receive 2 less damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_73.png"
+      ],
+      "Demoiselle": [
+        "10",
+        "(If the user is female) Male allies within a 2 tile radius receive 2 less damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_74.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "0",
+      "Mag": "10",
+      "Skl": "20",
+      "Spd": "10",
+      "Lck": "15",
+      "Def": "0",
+      "Res": "15"
+    },
+    "classMaxStats": {
+      "HP": "35",
+      "Str": "16",
+      "Mag": "19",
+      "Skl": "24",
+      "Spd": "20",
+      "Lck": "23",
+      "Def": "16",
+      "Res": "21",
+      "Mov": "7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020f0"
+    },
+    "class": "Strategist",
+    "weapons": {
+      "Tome": "B",
+      "Staff": "A"
+    },
+    "skills": {
+      "Rally Resistance": [
+        "5",
+        "Resistance +4 to all allies within a 2 tile radius for one Turn when the “Rally” command is used",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_22.png"
+      ],
+      "Inspiration": [
+        "15",
+        "Allies within a 2 tile radius deal 2 extra damage and receive 2 less damage during battles",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_75.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "0",
+      "Mag": "15",
+      "Skl": "5",
+      "Spd": "10",
+      "Lck": "20",
+      "Def": "0",
+      "Res": "15"
+    },
+    "classMaxStats": {
+      "HP": "45",
+      "Str": "25",
+      "Mag": "33",
+      "Skl": "28",
+      "Spd": "31",
+      "Lck": "33",
+      "Def": "25",
+      "Res": "32",
+      "Mov": "8"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020f1"
+    },
+    "class": "Maid",
+    "weapons": {
+      "Dagger": "B",
+      "Staff": "S"
+    },
+    "skills": {
+      "Live to Serve": [
+        "5",
+        "When healing an ally, the user recovers the same amount of HP",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_100.png"
+      ],
+      "Tomebreaker": [
+        "15",
+        "Hit rate and Avoid +50 when the enemy is equipped with a Tome",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_84.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "10",
+      "Mag": "10",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "10",
+      "Def": "5",
+      "Res": "10"
+    },
+    "classMaxStats": {
+      "HP": "50",
+      "Str": "28",
+      "Mag": "31",
+      "Skl": "33",
+      "Spd": "33",
+      "Lck": "32",
+      "Def": "29",
+      "Res": "29",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020f2"
+    },
+    "class": "Wolfskin",
+    "weapons": {
+      "Beaststone": "B"
+    },
+    "skills": {
+      "Odd Shaped": [
+        "1",
+        "During odd-numbered Turns, damage +4",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_54.png"
+      ],
+      "Beastbane": [
+        "10",
+        "When user is a Wolfskin or Kitsune, their attacks are effective against Beast units",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_40.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "20",
+      "Mag": "0",
+      "Skl": "5",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "45",
+      "Str": "24",
+      "Mag": "15",
+      "Skl": "18",
+      "Spd": "22",
+      "Lck": "17",
+      "Def": "21",
+      "Res": "15",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68547ee517b6f837dbc020f3"
+    },
+    "class": "Wolfssegner",
+    "weapons": {
+      "Beaststone": "S"
+    },
+    "skills": {
+      "Better Odds": [
+        "5",
+        "Recover 40% HP at the start of odd-numbered Turns",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_96.png"
+      ],
+      "Grisly Wound": [
+        "15",
+        "The enemy's HP is reduced by 20% after the battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_103.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "20",
+      "Mag": "0",
+      "Skl": "5",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "65",
+      "Str": "36",
+      "Mag": "25",
+      "Skl": "29",
+      "Spd": "31",
+      "Lck": "26",
+      "Def": "32",
+      "Res": "26",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcdd"
+    },
+    "class": "Hoshido Noble",
+    "weapons": {
+      "Sword": "A",
+      "Staff": "B",
+      "Dragonstone": "A"
+    },
+    "skills": {
+      "Dragon Ward": [
+        "5",
+        "Allies adjacent to the user have a Luck x 0.5% chance of receiving half damage from enemy attacks",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_35.png"
+      ],
+      "Hoshidan Unity": [
+        "15",
+        "Adds 10% to skill activation rates",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_43.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "15",
+      "Str": "15",
+      "Mag": "10",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "10",
+      "Def": "15",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "60",
+      "Str": "34",
+      "Mag": "28",
+      "Skl": "29",
+      "Spd": "30",
+      "Lck": "33",
+      "Def": "31",
+      "Res": "28",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcde"
+    },
+    "class": "Samurai",
+    "weapons": {
+      "Sword": "B"
+    },
+    "skills": {
+      "Duelist’s Blow": [
+        "1",
+        "When user triggers the battle, Avoid +30",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_57.png"
+      ],
+      "Vantage": [
+        "10",
+        "At the start of battle, when the user has under half HP, they attack first",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_39.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "10",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "20",
+      "Lck": "15",
+      "Def": "0",
+      "Res": "10"
+    },
+    "classMaxStats": {
+      "HP": "40",
+      "Str": "20",
+      "Mag": "16",
+      "Skl": "23",
+      "Spd": "25",
+      "Lck": "24",
+      "Def": "18",
+      "Res": "20",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcdf"
+    },
+    "class": "Swordmaster",
+    "weapons": {
+      "Sword": "S"
+    },
+    "skills": {
+      "Astra": [
+        "5",
+        "Skill x 0.5% chance of triggering 5 consecutive hits with half damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_27.png"
+      ],
+      "Swordfaire": [
+        "15",
+        "When user is equipped with a Sword, damage +5 during battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_65.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "10",
+      "Mag": "5",
+      "Skl": "15",
+      "Spd": "20",
+      "Lck": "15",
+      "Def": "0",
+      "Res": "10"
+    },
+    "classMaxStats": {
+      "HP": "55",
+      "Str": "30",
+      "Mag": "28",
+      "Skl": "32",
+      "Spd": "35",
+      "Lck": "33",
+      "Def": "27",
+      "Res": "31",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bce0"
+    },
+    "class": "Master of Arms",
+    "weapons": {
+      "Sword": "A",
+      "Lance": "B",
+      "Axe": "B"
+    },
+    "skills": {
+      "Seal Strength": [
+        "5",
+        "After battle, enemy's Strength -6 *1",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_11.png"
+      ],
+      "Life and Death": [
+        "15",
+        "During battles, damage +10, damage received +10",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_55.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "10",
+      "Def": "10",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "65",
+      "Str": "33",
+      "Mag": "25",
+      "Skl": "30",
+      "Spd": "30",
+      "Lck": "31",
+      "Def": "31",
+      "Res": "28",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bce1"
+    },
+    "class": "Oni Savage",
+    "weapons": {
+      "Axe": "B"
+    },
+    "skills": {
+      "Seal Resistance": [
+        "1",
+        "After battle, enemy's Resistance -6 *1",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_15.png"
+      ],
+      "Shove": [
+        "10",
+        "Select the “Shove” command to push an adjacent ally 1 tile",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_45.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "20",
+      "Mag": "10",
+      "Skl": "0",
+      "Spd": "10",
+      "Lck": "0",
+      "Def": "20",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "45",
+      "Str": "24",
+      "Mag": "19",
+      "Skl": "16",
+      "Spd": "20",
+      "Lck": "17",
+      "Def": "23",
+      "Res": "18",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bce2"
+    },
+    "class": "Oni Chieftain",
+    "weapons": {
+      "Axe": "A",
+      "Tome": "B"
+    },
+    "skills": {
+      "Death Blow": [
+        "5",
+        "When user triggers the battle, Critical rate +20",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_59.png"
+      ],
+      "Counter": [
+        "15",
+        "When an adjacent enemy triggers the battle and inflicts damage, the enemy receives the same damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_37.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "20",
+      "Mag": "15",
+      "Skl": "0",
+      "Spd": "10",
+      "Lck": "0",
+      "Def": "20",
+      "Res": "5"
+    },
+    "classMaxStats": {
+      "HP": "60",
+      "Str": "34",
+      "Mag": "28",
+      "Skl": "25",
+      "Spd": "30",
+      "Lck": "25",
+      "Def": "36",
+      "Res": "31",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bce3"
+    },
+    "class": "Blacksmith",
+    "weapons": {
+      "Sword": "B",
+      "Axe": "A"
+    },
+    "skills": {
+      "Salvage Blow": [
+        "5",
+        "When user triggers the battle, Luck% chance of receiving a Katana, Naginata, Club, Yumi or Shuriken if the user defeats the enemy",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_104.png"
+      ],
+      "Lancebreaker": [
+        "15",
+        "Hit rate and Avoid +50 when the enemy is equipped with a Lance",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_80.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "10",
+      "Lck": "5",
+      "Def": "15",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "65",
+      "Str": "33",
+      "Mag": "25",
+      "Skl": "32",
+      "Spd": "31",
+      "Lck": "30",
+      "Def": "32",
+      "Res": "27",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bce4"
+    },
+    "class": "Spear Fighter",
+    "weapons": {
+      "Lance": "B"
+    },
+    "skills": {
+      "Seal Defence": [
+        "1",
+        "After battle, enemy's Defence -6 *1",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_14.png"
+      ],
+      "Swap": [
+        "10",
+        "Select the “Swap” command to swap places with an adjacent ally on the map",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_47.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "15",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "5"
+    },
+    "classMaxStats": {
+      "HP": "40",
+      "Str": "22",
+      "Mag": "15",
+      "Skl": "23",
+      "Spd": "22",
+      "Lck": "21",
+      "Def": "22",
+      "Res": "21",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bce5"
+    },
+    "class": "Spear Master",
+    "weapons": {
+      "Lance": "S"
+    },
+    "skills": {
+      "Seal Speed": [
+        "5",
+        "After battle, enemy's Speed -6 *1",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_13.png"
+      ],
+      "Lancefaire": [
+        "15",
+        "When user is equipped with a Lance, damage +5 during battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_66.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "15",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "5"
+    },
+    "classMaxStats": {
+      "HP": "60",
+      "Str": "34",
+      "Mag": "25",
+      "Skl": "33",
+      "Spd": "32",
+      "Lck": "29",
+      "Def": "30",
+      "Res": "29",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bce6"
+    },
+    "class": "Basara",
+    "weapons": {
+      "Lance": "A",
+      "Tome": "B"
+    },
+    "skills": {
+      "Rend Heaven": [
+        "5",
+        "Skill x 1.5% chance of adding half the enemy's Strength (if user has a physical weapon) or Magic (if user has a magical weapon) as damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_31.png"
+      ],
+      "Quixotic": [
+        "15",
+        "User and enemy's Hit rate +30 and skill activation rate +15% during battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_90.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "10",
+      "Mag": "10",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "15",
+      "Def": "5",
+      "Res": "10"
+    },
+    "classMaxStats": {
+      "HP": "65",
+      "Str": "31",
+      "Mag": "30",
+      "Skl": "30",
+      "Spd": "31",
+      "Lck": "35",
+      "Def": "30",
+      "Res": "32",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bce7"
+    },
+    "class": "Diviner",
+    "weapons": {
+      "Tome": "B"
+    },
+    "skills": {
+      "Magic +2": [
+        "1",
+        "Magic +2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_03.png"
+      ],
+      "Future Sight": [
+        "10",
+        "When user triggers the battle, Luck% chance of gaining double experience when user defeats the enemy",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_107.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "5",
+      "Mag": "15",
+      "Skl": "10",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "0",
+      "Res": "10"
+    },
+    "classMaxStats": {
+      "HP": "35",
+      "Str": "17",
+      "Mag": "22",
+      "Skl": "20",
+      "Spd": "23",
+      "Lck": "19",
+      "Def": "16",
+      "Res": "20",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bce8"
+    },
+    "class": "Onmyoji",
+    "weapons": {
+      "Tome": "A",
+      "Staff": "B"
+    },
+    "skills": {
+      "Rally Magic": [
+        "5",
+        "Magic +4 to all allies within a 2 tile radius for one Turn when the “Rally” command is used",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_17.png"
+      ],
+      "Tomefaire": [
+        "15",
+        "When user is equipped with a Tome, damage +5 during battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_70.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "0",
+      "Mag": "20",
+      "Skl": "10",
+      "Spd": "15",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "15"
+    },
+    "classMaxStats": {
+      "HP": "45",
+      "Str": "25",
+      "Mag": "33",
+      "Skl": "31",
+      "Spd": "32",
+      "Lck": "27",
+      "Def": "25",
+      "Res": "31",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bce9"
+    },
+    "class": "Monk",
+    "weapons": {
+      "Staff": "B"
+    },
+    "skills": {
+      "Miracle": [
+        "1",
+        "Luck% chance of leaving the user with 1 HP when they have 2 or more HP",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_36.png"
+      ],
+      "Rally Luck": [
+        "10",
+        "Luck +8 to all allies within a 2 tile radius for one Turn when the “Rally” command is used",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_20.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "5",
+      "Mag": "10",
+      "Skl": "10",
+      "Spd": "15",
+      "Lck": "15",
+      "Def": "0",
+      "Res": "20"
+    },
+    "classMaxStats": {
+      "HP": "35",
+      "Str": "18",
+      "Mag": "21",
+      "Skl": "20",
+      "Spd": "22",
+      "Lck": "23",
+      "Def": "17",
+      "Res": "24",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcea"
+    },
+    "class": "Great Master",
+    "weapons": {
+      "Lance": "B",
+      "Staff": "A"
+    },
+    "skills": {
+      "Renewal": [
+        "5",
+        "Recover 30% HP at the start of the user's Turn",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_94.png"
+      ],
+      "Countermagic": [
+        "15",
+        "When the enemy triggers the battle and inflicts magical damage, the enemy receives the same damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_38.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "15",
+      "Mag": "5",
+      "Skl": "5",
+      "Spd": "15",
+      "Lck": "15",
+      "Def": "10",
+      "Res": "10"
+    },
+    "classMaxStats": {
+      "HP": "55",
+      "Str": "32",
+      "Mag": "30",
+      "Skl": "31",
+      "Spd": "33",
+      "Lck": "32",
+      "Def": "28",
+      "Res": "32",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bceb"
+    },
+    "class": "Priestess",
+    "weapons": {
+      "Bow": "B",
+      "Staff": "A"
+    },
+    "skills": {
+      "Darting Blow": [
+        "1",
+        "When user triggers the battle, follow up attack speed +5",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_58.png"
+      ],
+      "Camaraderie": [
+        "10",
+        "Recover 10% HP at the start of the user's Turn if there are allies within a 2 tile radius",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_93.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "10",
+      "Mag": "10",
+      "Skl": "5",
+      "Spd": "15",
+      "Lck": "15",
+      "Def": "0",
+      "Res": "20"
+    },
+    "classMaxStats": {
+      "HP": "50",
+      "Str": "29",
+      "Mag": "32",
+      "Skl": "30",
+      "Spd": "33",
+      "Lck": "34",
+      "Def": "26",
+      "Res": "34",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcec"
+    },
+    "class": "Sky Knight",
+    "weapons": {
+      "Lance": "B"
+    },
+    "skills": {
+      "Darting Blow": [
+        "1",
+        "When user triggers the battle, follow up attack speed +5",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_58.png"
+      ],
+      "Camaraderie": [
+        "10",
+        "Recover 10% HP at the start of the user's Turn if there are allies within a 2 tile radius",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_93.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "10",
+      "Mag": "0",
+      "Skl": "10",
+      "Spd": "15",
+      "Lck": "20",
+      "Def": "0",
+      "Res": "20"
+    },
+    "classMaxStats": {
+      "HP": "35",
+      "Str": "19",
+      "Mag": "16",
+      "Skl": "21",
+      "Spd": "23",
+      "Lck": "25",
+      "Def": "18",
+      "Res": "25",
+      "Mov": "7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bced"
+    },
+    "class": "Falcon Knight",
+    "weapons": {
+      "Lance": "A",
+      "Staff": "B"
+    },
+    "skills": {
+      "Rally Speed": [
+        "5",
+        "Speed +4 to all allies within a 2 tile radius for one Turn when the “Rally” command is used",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_19.png"
+      ],
+      "Warding Blow": [
+        "15",
+        "When user triggers the battle, magical damage received -20",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_62.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "10",
+      "Mag": "10",
+      "Skl": "10",
+      "Spd": "15",
+      "Lck": "20",
+      "Def": "0",
+      "Res": "20"
+    },
+    "classMaxStats": {
+      "HP": "55",
+      "Str": "28",
+      "Mag": "27",
+      "Skl": "30",
+      "Spd": "34",
+      "Lck": "35",
+      "Def": "27",
+      "Res": "35",
+      "Mov": "8"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcee"
+    },
+    "class": "Kinshi Knight",
+    "weapons": {
+      "Lance": "B",
+      "Bow": "A"
+    },
+    "skills": {
+      "Air Superiority": [
+        "5",
+        "Hit rate and Avoid +30 when facing Flying enemies",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_88.png"
+      ],
+      "Amaterasu": [
+        "15",
+        "Allies within a 2 tile radius recover 20% HP at the start of the user's Turn",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_97.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "5",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "15",
+      "Def": "0",
+      "Res": "15"
+    },
+    "classMaxStats": {
+      "HP": "50",
+      "Str": "27",
+      "Mag": "26",
+      "Skl": "33",
+      "Spd": "31",
+      "Lck": "34",
+      "Def": "25",
+      "Res": "31",
+      "Mov": "8"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcef"
+    },
+    "class": "Archer",
+    "weapons": {
+      "Bow": "B"
+    },
+    "skills": {
+      "Skill +2": [
+        "1",
+        "Skill +2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_04.png"
+      ],
+      "Quick Draw": [
+        "10",
+        "When user triggers the battle, damage +4",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_49.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "40",
+      "Str": "21",
+      "Mag": "15",
+      "Skl": "23",
+      "Spd": "21",
+      "Lck": "20",
+      "Def": "20",
+      "Res": "17",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcf0"
+    },
+    "class": "Sniper",
+    "weapons": {
+      "Bow": "S"
+    },
+    "skills": {
+      "Certain Blow": [
+        "5",
+        "When user triggers the battle, Hit rate +40",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_60.png"
+      ],
+      "Bowfaire": [
+        "15",
+        "When user is equipped with a Bow, damage +5 during battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_69.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "20",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "55",
+      "Str": "31",
+      "Mag": "25",
+      "Skl": "35",
+      "Spd": "33",
+      "Lck": "30",
+      "Def": "31",
+      "Res": "28",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcf1"
+    },
+    "class": "Ninja",
+    "weapons": {
+      "Dagger": "B"
+    },
+    "skills": {
+      "Locktouch": [
+        "1",
+        "User can open doors and chests without requiring keys",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_112.png"
+      ],
+      "Poison Strike": [
+        "10",
+        "When user triggers the battle, the enemy's HP is reduced by 20% after the battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_101.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "5",
+      "Str": "5",
+      "Mag": "0",
+      "Skl": "20",
+      "Spd": "20",
+      "Lck": "0",
+      "Def": "5",
+      "Res": "15"
+    },
+    "classMaxStats": {
+      "HP": "35",
+      "Str": "17",
+      "Mag": "15",
+      "Skl": "25",
+      "Spd": "25",
+      "Lck": "18",
+      "Def": "19",
+      "Res": "20",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcf2"
+    },
+    "class": "Master Ninja",
+    "weapons": {
+      "Sword": "B",
+      "Dagger": "S"
+    },
+    "skills": {
+      "Lethality": [
+        "5",
+        "Skill x 0.25% chance of instantly defeating the enemy when dealing 1 or more damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_25.png"
+      ],
+      "Shurikenfaire": [
+        "15",
+        "When user is equipped with a Dagger, damage +5 during battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_68.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "5",
+      "Str": "5",
+      "Mag": "0",
+      "Skl": "20",
+      "Spd": "20",
+      "Lck": "0",
+      "Def": "5",
+      "Res": "20"
+    },
+    "classMaxStats": {
+      "HP": "55",
+      "Str": "27",
+      "Mag": "25",
+      "Skl": "35",
+      "Spd": "35",
+      "Lck": "28",
+      "Def": "26",
+      "Res": "34",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcf3"
+    },
+    "class": "Mechanist",
+    "weapons": {
+      "Dagger": "A",
+      "Bow": "B"
+    },
+    "skills": {
+      "Golembane": [
+        "5",
+        "Attacks are effective against Mechanists, Automatons and Stoneborn",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_41.png"
+      ],
+      "Replicate": [
+        "15",
+        "Select “Replicate” once per map-- create a replica with the same stats, items and HP as the user (What happens to the replica happens to the user, vice versa)",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_48.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "10",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "10",
+      "Lck": "5",
+      "Def": "5",
+      "Res": "15"
+    },
+    "classMaxStats": {
+      "HP": "60",
+      "Str": "30",
+      "Mag": "25",
+      "Skl": "33",
+      "Spd": "30",
+      "Lck": "30",
+      "Def": "31",
+      "Res": "31",
+      "Mov": "7"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcf4"
+    },
+    "class": "Apothecary",
+    "weapons": {
+      "Bow": "B"
+    },
+    "skills": {
+      "Potent Potion": [
+        "1",
+        "The effect of HP recovery and stat-boosting potions is increased by 50%",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_99.png"
+      ],
+      "Quick Salve": [
+        "10",
+        "After consuming a HP recovery or stat-boosting potion, the user can perform another action",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_109.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "20",
+      "Mag": "0",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "5"
+    },
+    "classMaxStats": {
+      "HP": "45",
+      "Str": "24",
+      "Mag": "15",
+      "Skl": "19",
+      "Spd": "19",
+      "Lck": "21",
+      "Def": "23",
+      "Res": "20",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcf5"
+    },
+    "class": "Merchant",
+    "weapons": {
+      "Lance": "B",
+      "Bow": "A"
+    },
+    "skills": {
+      "Profiteer": [
+        "5",
+        "Luck% chance of obtaining a Gold Bar after moving during the first seven Turns",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_105.png"
+      ],
+      "Spendthrift": [
+        "15",
+        "During battles, user spends a Gold Bar for damage +10 and damage received -10",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_56.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "20",
+      "Str": "20",
+      "Mag": "0",
+      "Skl": "10",
+      "Spd": "5",
+      "Lck": "15",
+      "Def": "10",
+      "Res": "5"
+    },
+    "classMaxStats": {
+      "HP": "65",
+      "Str": "33",
+      "Mag": "25",
+      "Skl": "29",
+      "Spd": "28",
+      "Lck": "32",
+      "Def": "33",
+      "Res": "30",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcf6"
+    },
+    "class": "Kitsune",
+    "weapons": {
+      "Beaststone": "B"
+    },
+    "skills": {
+      "Evenhanded": [
+        "1",
+        "During even-numbered Turns, damage +4",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_53.png"
+      ],
+      "Beastbane": [
+        "10",
+        "When user is a Wolfskin or Kitsune, their attacks are effective against Beast units",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_40.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "10",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "20",
+      "Lck": "10",
+      "Def": "0",
+      "Res": "20"
+    },
+    "classMaxStats": {
+      "HP": "40",
+      "Str": "20",
+      "Mag": "18",
+      "Skl": "23",
+      "Spd": "24",
+      "Lck": "24",
+      "Def": "18",
+      "Res": "23",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcf7"
+    },
+    "class": "Nine-Tails",
+    "weapons": {
+      "Beaststone": "S"
+    },
+    "skills": {
+      "Even Better": [
+        "5",
+        "Recover 40% HP at the start of even-numbered Turns",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_95.png"
+      ],
+      "Grisly Wound": [
+        "15",
+        "The enemy's HP is reduced by 20% after the battle",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_103.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "10",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "20",
+      "Lck": "10",
+      "Def": "0",
+      "Res": "20"
+    },
+    "classMaxStats": {
+      "HP": "55",
+      "Str": "29",
+      "Mag": "29",
+      "Skl": "33",
+      "Spd": "34",
+      "Lck": "33",
+      "Def": "27",
+      "Res": "34",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcf8"
+    },
+    "class": "Songstress",
+    "weapons": {
+      "Lance": "C"
+    },
+    "skills": {
+      "Luck +4": [
+        "1",
+        "Luck +4",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_06.png"
+      ],
+      "Inspiring Song": [
+        "10",
+        "Skill, Speed and Luck +3 for one Turn for the unit who receives the user's song",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_24.png"
+      ],
+      "Voice of Peace": [
+        "25",
+        "Enemies within a 2 tile radius deal 2 less physical damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_77.png"
+      ],
+      "Foreign Princess": [
+        "35",
+        "“Foreign Army” enemies within a 2 tile radius deal 2 less damage and receive 2 extra damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_78.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "10",
+      "Mag": "0",
+      "Skl": "20",
+      "Spd": "20",
+      "Lck": "20",
+      "Def": "0",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "45",
+      "Str": "28",
+      "Mag": "27",
+      "Skl": "31",
+      "Spd": "31",
+      "Lck": "35",
+      "Def": "27",
+      "Res": "28",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6855ba2ed6636469fa57bcf9"
+    },
+    "class": "Villager",
+    "weapons": {
+      "Lance": "C"
+    },
+    "skills": {
+      "Aptitude": [
+        "1",
+        "Adds 10% to all growth rates during Level Ups",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_108.png"
+      ],
+      "Underdog": [
+        "10",
+        "Hit rate and Avoid +15 when user's Level is lower than the enemy (promoted units count as Level +20)",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_86.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "10",
+      "Str": "10",
+      "Mag": "0",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "20",
+      "Def": "10",
+      "Res": "0"
+    },
+    "classMaxStats": {
+      "HP": "35",
+      "Str": "19",
+      "Mag": "15",
+      "Skl": "19",
+      "Spd": "19",
+      "Lck": "22",
+      "Def": "18",
+      "Res": "15",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6859ef70813b28fde610ea8e"
+    },
+    "class": "Shrine Maiden",
+    "weapons": {
+      "Staff": "B"
+    },
+    "skills": {
+      "Miracle": [
+        "1",
+        "Luck% chance of leaving the user with 1 HP when they have 2 or more HP",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_36.png"
+      ],
+      "Rally Luck": [
+        "10",
+        "Luck +8 to all allies within a 2 tile radius for one Turn when the “Rally” command is used",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_20.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "5",
+      "Mag": "10",
+      "Skl": "10",
+      "Spd": "15",
+      "Lck": "15",
+      "Def": "0",
+      "Res": "20"
+    },
+    "classMaxStats": {
+      "HP": "35",
+      "Str": "18",
+      "Mag": "21",
+      "Skl": "20",
+      "Spd": "22",
+      "Lck": "23",
+      "Def": "17",
+      "Res": "24",
+      "Mov": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "685a01d9813b28fde610ea8f"
+    },
+    "class": "Butler",
+    "weapons": {
+      "Dagger": "B",
+      "Staff": "S"
+    },
+    "skills": {
+      "Live to Serve": [
+        "5",
+        "When healing an ally, the user recovers the same amount of HP",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_100.png"
+      ],
+      "Tomebreaker": [
+        "15",
+        "Hit rate and Avoid +50 when the enemy is equipped with a Tome",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_84.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "0",
+      "Str": "10",
+      "Mag": "10",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "10",
+      "Def": "5",
+      "Res": "10"
+    },
+    "classMaxStats": {
+      "HP": "50",
+      "Str": "28",
+      "Mag": "31",
+      "Skl": "33",
+      "Spd": "33",
+      "Lck": "32",
+      "Def": "29",
+      "Res": "29",
+      "Mov": "6"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68e81b466d686c48f6fd977e"
+    },
+    "class": "Nohr Prince",
+    "weapons": {
+      "Sword": "B",
+      "Dragonstone": "B"
+    },
+    "skills": {
+      "Nobility": [
+        "1",
+        "Experience gained x 1.2",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_106.png"
+      ],
+      "Dragon Fang": [
+        "10",
+        "(Skill x 0.75)% chance of adding 50% of the user's Attack Power as damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_28.png"
+      ]
+    },
+    "classGrowthRates": {
+      "HP": "15",
+      "Str": "15",
+      "Mag": "10",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "10",
+      "Def": "10",
+      "Res": "5"
+    },
+    "classMaxStats": {
+      "HP": "40",
+      "Str": "23",
+      "Mag": "17",
+      "Skl": "19",
+      "Spd": "21",
+      "Lck": "22",
+      "Def": "21",
+      "Res": "19",
+      "Mov": "5"
+    }
+  }
+]

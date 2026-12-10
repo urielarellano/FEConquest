@@ -152,5 +152,12 @@
     padding-right: 1%;
 }
 
-
-
+/* small desktop: narrower art so all 3 class cards fit in a row */
+@media (min-width: 1061px) and (max-width: 1400px) {
+    .character-panel {
+        width: 17vw;
+    }
+    .class-info-panel {
+        width: 81%;
+    }
+}

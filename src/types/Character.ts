@@ -40,6 +40,13 @@ export type Card = {
     startingWeapons: Record<string, string>;
 }
 
+// stat changes from one of Corrin's boons or banes
+export type Talent = {
+    baseStats: Record<'HP' | 'Str' | 'Mag' | 'Skl' | 'Spd' | 'Lck' | 'Def' | 'Res', string>;
+    growthRates: Record<'HP' | 'Str' | 'Mag' | 'Skl' | 'Spd' | 'Lck' | 'Def' | 'Res', string>;
+    maxStats: Record<'Str' | 'Mag' | 'Skl' | 'Spd' | 'Lck' | 'Def' | 'Res', string>;
+};
+
 export type Character = {
     name: string;
     gender: string;
@@ -74,4 +81,8 @@ export type Character = {
     heartSets: Record<string, string[]>;
     partnerSets: Record<string, string[]>;
     buddySets: Record<string, string[]>;
+
+    // only Corrin and Corrin M have these, key: name e.g. 'Robust (HP)'
+    Boon?: Record<string, Talent>;
+    Bane?: Record<string, Talent>;
 };

@@ -15,7 +15,7 @@ export async function GET(req, context) {
 
     const prevChar = await Character.findOne(
       { _id: { $lt: current._id } },
-      'name gender fathers mothers personalSkill growthRates maxStats baseClass heartSets partnerSets buddySets -_id'
+      'name gender fathers mothers personalSkill growthRates maxStats baseClass heartSets partnerSets buddySets Boon Bane -_id'
     ).sort({ _id: -1 });
 
     if (!prevChar) {

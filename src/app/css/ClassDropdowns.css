@@ -5,7 +5,7 @@
     z-index: 6;
 }
 
-.choose-class, .choose-father, .choose-mother {
+.choose-class, .choose-father, .choose-mother, .choose-talent {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -89,13 +89,49 @@
     flex-direction: column;
     gap: 4px;
 }
+/* same as dropdown-animation, but these menus have no fixed height to grow to */
+@keyframes talent-dropdown-animation {
+    0% {
+        opacity: 0.5;
+        max-height: 0;
+    }
+    100% {
+        opacity: 1;
+        max-height: var(--open-height);
+    }
+}
+
+/* boon/bane dropdowns open right below their button */
+.choose-talent {
+    position: relative;
+}
+.dropdown-menu.talent-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 4px);
+    right: 0;
+    transform: none;
+    flex-direction: column;
+    width: max-content;
+    height: auto !important;
+    max-height: none;
+    overflow: hidden;
+    gap: 5px;
+    --open-height: 275px; /* about the height of the full menu */
+    animation: talent-dropdown-animation 0.25s ease-out;
+}
+.dropdown-menu p.blocked-choice,
+.dropdown-menu p.blocked-choice:hover {
+    color: #999;
+    background: none;
+    cursor: not-allowed;
+}
 .heart-sets, .partner-sets {
     border-right: 1px solid black;
 }
 
 /* semi mobile */
 @media screen and (max-width: 1060px) {
-    .choose-class, .choose-father, .choose-mother {
+    .choose-class, .choose-father, .choose-mother, .choose-talent {
         flex-direction: column;
         gap: 1px;
     }
@@ -120,6 +156,17 @@
         padding-top: 3px;
         padding-bottom: 6px;
         background: linear-gradient(100deg, rgb(227, 239, 246), rgb(166, 192, 234));
+    }
+    .dropdown-menu.talent-dropdown-menu {
+        --open-height: 400px;
+    }
+    /* fit class, boon and bane on one line */
+    .class-choices:has(.choose-talent) {
+        gap: 6px;
+    }
+    .class-choices:has(.choose-talent) .dropdown-button {
+        padding: 3px 7px;
+        font-size: 14px;
     }
     .dropdown-button {
         background: rgb(255, 234, 234);
