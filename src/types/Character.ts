@@ -1,5 +1,6 @@
 export type Card = {
     name: string;
+    gender: string;
     isChild: boolean;
     fathers: string[];
     mothers: string[];

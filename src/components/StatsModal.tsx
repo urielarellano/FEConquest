@@ -46,12 +46,23 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
     const adjustedFather = fatherHasTalents ? applyTalents(fatherInfo, boon, bane) : fatherInfo;
     const adjustedMother = motherHasTalents ? applyTalents(motherInfo, boon, bane) : motherInfo;
 
+    // if a character has no sprite for a class (e.g. Beruka as a Sky Knight),
+    // show the default sprite for their gender instead, like ClassBox does
+    const defaultSpriteOnError = (name: string, className: string) =>
+        (e: React.SyntheticEvent<HTMLImageElement>) => {
+            const gender = cards.find(card => card.name === name)?.gender;
+            if (gender && !e.currentTarget.src.includes('default_sprites')) {
+                e.currentTarget.src = `/sprites/default_sprites/${gender}-${className}.gif`;
+            }
+        };
+
     // a parent's sprite in their starting class, for the father/mother dropdowns
     const parentSprite = (name: string) => {
         const startingClass = cards.find(card => card.name === name)?.startingClass;
         return startingClass && (
             <img src={`/sprites/${name}/${name}-${startingClass}.gif`}
                 alt={`${name} ${startingClass} sprite`}
+                onError={defaultSpriteOnError(name, startingClass)}
                 style={{ width: 'auto', maxHeight: '24px' }}
             />
         );
@@ -305,6 +316,7 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
                                                     <img 
                                                         src={`/sprites/${characterInfo.name}/${characterInfo.name}-${characterInfo.baseClass[0]}.gif`}
                                                         alt={`${characterInfo.name} ${characterInfo.baseClass[0]} sprite`}
+                                                        onError={defaultSpriteOnError(characterInfo.name, characterInfo.baseClass[0])}
                                                         style={{ width: 'auto', maxHeight: '24px' }} 
                                                     /> 
                                                     <span>{'Base - ' + `${characterInfo.baseClass.join('/ ')}`}</span>
@@ -341,6 +353,7 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
                                                     <img 
                                                         src={`/sprites/${characterInfo.name}/${characterInfo.name}-${characterInfo.baseClass[0]}.gif`}
                                                         alt={`${characterInfo.name} ${characterInfo.baseClass[0]} sprite`}
+                                                        onError={defaultSpriteOnError(characterInfo.name, characterInfo.baseClass[0])}
                                                         style={{ width: 'auto', maxHeight: '24px' }} 
                                                     />
                                                     <span>{'Base - ' + `${characterInfo.baseClass.join('/ ')}`}</span>
@@ -356,6 +369,7 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
                                                         <img 
                                                             src={`/sprites/${parent_name}/${parent_name}-${classes[0]}.gif`}
                                                             alt={`${parent_name} ${classes[0]} sprite`}
+                                                            onError={defaultSpriteOnError(parent_name, classes[0])}
                                                             style={{ width: 'auto', maxHeight: '24px' }} 
                                                         /> 
                                                         <span><b>{parent_name}</b>{' - ' + classes.join('/ ')}</span>
@@ -377,6 +391,7 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
                                                     <img 
                                                         src={`/sprites/${partner_name}/${partner_name}-${classes[0]}.gif`}
                                                         alt={`${partner_name} ${classes[0]} sprite`}
+                                                        onError={defaultSpriteOnError(partner_name, classes[0])}
                                                         style={{ width: 'auto', maxHeight: '24px' }} 
                                                     />
                                                     <span><b>{partner_name}</b>{' - ' + classes.join('/ ')}</span>
@@ -396,6 +411,7 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
                                                     <img 
                                                         src={`/sprites/${buddy_name}/${buddy_name}-${classes[0]}.gif`}
                                                         alt={`${buddy_name} ${classes[0]} sprite`}
+                                                        onError={defaultSpriteOnError(buddy_name, classes[0])}
                                                         style={{ width: 'auto', maxHeight: '24px' }} 
                                                     />
                                                     <span><b>{buddy_name}</b>{' - ' + classes.join('/ ')}</span>

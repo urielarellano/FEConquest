@@ -6,7 +6,7 @@ export async function GET() {
     await connectToDB();
     const cards = await Character.find(
       {},
-      'name isChild fathers mothers startingClass startLevel baseStats growthRates startingClassGrowthRates startingWeapons -_id'
+      'name gender isChild fathers mothers startingClass startLevel baseStats growthRates startingClassGrowthRates startingWeapons -_id'
     ).sort({ _id: 1 });
     return Response.json(cards);
   } catch (err) {

@@ -11,6 +11,7 @@ export async function getCards(): Promise<Card[]> {
         const cards: Card[] = data.map(card => {
                 return {
                     name: card.name,
+                    gender: card.gender,
                     isChild: card.isChild,
                     fathers: card.fathers,
                     mothers: card.mothers,
