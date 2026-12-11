@@ -3,6 +3,7 @@
 import Cards from "@/components/Cards";
 import FullStats from "@/components/StatsModal";
 import GameSwitch from "@/components/GameSwitch";
+import BackToTop from "@/components/BackToTop";
 import "@/app/css/globals.css";
 import '@/app/css/mobile.css';
 import '@/app/css/Modal.css';
@@ -94,8 +95,12 @@ export default function Home({ initialGame }: HomeProps) {
       <FullStats cards={cards} game={game} character={currentCharacter} setCurrentCharacter={setCurrentCharacter}/>
       <Cards cards={cards} isLoading={isLoading} isSwitching={isSwitching}
         character={currentCharacter} setCurrentCharacter={setCurrentCharacter}
-        // a second switch at the bottom of the page, only shown on mobile (mobile.css)
-        footer={<GameSwitch game={game} onSwitch={switchGame} className="game-switch-bottom" />}
+        footer={<>
+          {/* a second switch at the bottom of the page, only shown on mobile (mobile.css) */}
+          <GameSwitch game={game} onSwitch={switchGame} className="game-switch-bottom" />
+          {/* bottom right of the page, desktop only (globals.css / mobile.css) */}
+          <BackToTop />
+        </>}
       />
     </div>
   );

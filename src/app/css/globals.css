@@ -370,3 +370,36 @@
 .site.birthright .base-stats thead td {
   background-color: #ffd7d7;
 }
+
+/* "back to top" button: end of the page, bottom right, desktop only.
+   A see-through tint of the header colour (purple on Conquest, red on
+   Birthright), so it blends into the background more than the other buttons. */
+.back-to-top {
+  align-self: flex-end;
+  margin: 10px 24px 24px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background-color: rgba(78, 62, 200, 0.6);
+  color: rgb(255, 255, 255);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: background-color 0.4s ease, box-shadow 0.2s ease;
+}
+.back-to-top:hover {
+  background-color: rgba(78, 62, 200, 0.72);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.back-to-top:focus-visible {
+  outline: 2px solid rgb(50, 34, 171);
+  outline-offset: 2px;
+}
+.site.birthright .back-to-top {
+  background-color: rgba(190, 50, 60, 0.6);
+}
+.site.birthright .back-to-top:hover {
+  background-color: rgba(190, 50, 60, 0.72);
+}
