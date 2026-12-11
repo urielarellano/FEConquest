@@ -113,7 +113,8 @@ export default function ClassBox({ characterInfo, classInfo, fatherInfo, motherI
             </div>
 
             <div className="skill-list">
-                {characterInfo.personalSkill && (() => {
+                {/* capturables have no personal skill: personalSkill is {} */}
+                {Object.keys(characterInfo.personalSkill ?? {}).length > 0 && (() => {
                     const [skillName, [desc, icon]] = Object.entries(characterInfo.personalSkill)[0];
                     return (
                         <div className="skill"

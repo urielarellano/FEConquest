@@ -283,7 +283,13 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
                         <>
                         <img src={`/fullsize_art/${characterInfo.name}-fullsize.webp`}
                             alt={`${characterInfo.name} fullsize`} 
-                            className="character-fullsize" 
+                            className="character-fullsize"
+                            onError={e => {
+                                // most capturables have no fullsize art: show their portrait
+                                if (!e.currentTarget.src.includes('character_portraits')) {
+                                    e.currentTarget.src = `/character_portraits/${characterInfo.name}.webp`;
+                                }
+                            }}
                         />
                         <h1 className="character-name">{characterInfo.name}</h1>
                         </>

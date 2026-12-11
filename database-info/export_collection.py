@@ -22,7 +22,9 @@ from pymongo import MongoClient
 from pymongo.errors import PyMongoError
 
 DB_NAME = "FEConquest"
-COLLECTIONS = ["new-characters", "classes", "characters", "sprites"]
+COLLECTIONS = [
+    "new-characters", "birthright-characters", "classes", "characters", "sprites",
+]
 
 OUTPUT_DIR = Path(__file__).resolve().parent
 ENV_FILE = OUTPUT_DIR.parent / ".env.local"

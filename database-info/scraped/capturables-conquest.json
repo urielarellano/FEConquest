@@ -1,0 +1,660 @@
+[
+  {
+    "name": "Lloyd",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Berserker",
+    "startLevel": "Varies",
+    "baseStats": {
+      "HP": "–",
+      "Str": "–",
+      "Mag": "–",
+      "Skl": "–",
+      "Spd": "–",
+      "Lck": "–",
+      "Def": "–",
+      "Res": "–",
+      "Mov": "6"
+    },
+    "personalSkill": {},
+    "growthRates": {
+      "HP": "115",
+      "Str": "85",
+      "Mag": "5",
+      "Skl": "50",
+      "Spd": "45",
+      "Lck": "35",
+      "Def": "15",
+      "Res": "10"
+    },
+    "maxStats": {
+      "Str": "+2",
+      "Mag": "-1",
+      "Skl": "+2",
+      "Spd": "-3",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "0"
+    },
+    "baseClass": [
+      "Fighter",
+      "Berserker",
+      "Hero"
+    ],
+    "heartSets": {},
+    "partnerSets": {},
+    "buddySets": {},
+    "startingWeapons": {
+      "Axe": "S"
+    },
+    "startingClassGrowthRates": {
+      "HP": "30",
+      "Str": "25",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "0"
+    },
+    "isCapturable": true,
+    "capturedIn": "Paralogue 2 - Dragon Blood"
+  },
+  {
+    "name": "Llewelyn",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Berserker",
+    "startLevel": "Varies",
+    "baseStats": {
+      "HP": "–",
+      "Str": "–",
+      "Mag": "–",
+      "Skl": "–",
+      "Spd": "–",
+      "Lck": "–",
+      "Def": "–",
+      "Res": "–",
+      "Mov": "6"
+    },
+    "personalSkill": {},
+    "growthRates": {
+      "HP": "115",
+      "Str": "70",
+      "Mag": "5",
+      "Skl": "40",
+      "Spd": "60",
+      "Lck": "35",
+      "Def": "25",
+      "Res": "5"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "-1",
+      "Skl": "-3",
+      "Spd": "+2",
+      "Lck": "0",
+      "Def": "+3",
+      "Res": "-2"
+    },
+    "baseClass": [
+      "Fighter",
+      "Berserker",
+      "Hero"
+    ],
+    "heartSets": {},
+    "partnerSets": {},
+    "buddySets": {},
+    "startingWeapons": {
+      "Axe": "S"
+    },
+    "startingClassGrowthRates": {
+      "HP": "30",
+      "Str": "25",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "0"
+    },
+    "isCapturable": true,
+    "capturedIn": "Paralogue 2 - Dragon Blood"
+  },
+  {
+    "name": "Nichol",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Malig Knight",
+    "startLevel": "Varies",
+    "baseStats": {
+      "HP": "–",
+      "Str": "–",
+      "Mag": "–",
+      "Skl": "–",
+      "Spd": "–",
+      "Lck": "–",
+      "Def": "–",
+      "Res": "–",
+      "Mov": "8"
+    },
+    "personalSkill": {},
+    "growthRates": {
+      "HP": "35",
+      "Str": "60",
+      "Mag": "35",
+      "Skl": "55",
+      "Spd": "50",
+      "Lck": "15",
+      "Def": "45",
+      "Res": "35"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "-1",
+      "Skl": "+1",
+      "Spd": "0",
+      "Lck": "-1",
+      "Def": "+1",
+      "Res": "-1"
+    },
+    "baseClass": [
+      "Wyvern Rider",
+      "Malig Knight",
+      "Wyvern Lord"
+    ],
+    "heartSets": {},
+    "partnerSets": {},
+    "buddySets": {},
+    "startingWeapons": {
+      "Axe": "A",
+      "Tome": "B"
+    },
+    "startingClassGrowthRates": {
+      "HP": "0",
+      "Str": "15",
+      "Mag": "15",
+      "Skl": "10",
+      "Spd": "5",
+      "Lck": "0",
+      "Def": "10",
+      "Res": "15"
+    },
+    "isCapturable": true,
+    "capturedIn": "Paralogue 5 - Bold Approach"
+  },
+  {
+    "name": "Candace",
+    "gender": "F",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Adventurer",
+    "startLevel": "Varies",
+    "baseStats": {
+      "HP": "–",
+      "Str": "–",
+      "Mag": "–",
+      "Skl": "–",
+      "Spd": "–",
+      "Lck": "–",
+      "Def": "–",
+      "Res": "–",
+      "Mov": "6"
+    },
+    "personalSkill": {},
+    "growthRates": {
+      "HP": "45",
+      "Str": "25",
+      "Mag": "35",
+      "Skl": "25",
+      "Spd": "45",
+      "Lck": "55",
+      "Def": "35",
+      "Res": "55"
+    },
+    "maxStats": {
+      "Str": "0",
+      "Mag": "+1",
+      "Skl": "-2",
+      "Spd": "-2",
+      "Lck": "+2",
+      "Def": "+1",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Outlaw",
+      "Adventurer",
+      "Bow Knight"
+    ],
+    "heartSets": {},
+    "partnerSets": {},
+    "buddySets": {},
+    "startingWeapons": {
+      "Bow": "A",
+      "Staff": "B"
+    },
+    "startingClassGrowthRates": {
+      "HP": "0",
+      "Str": "5",
+      "Mag": "15",
+      "Skl": "5",
+      "Spd": "20",
+      "Lck": "0",
+      "Def": "0",
+      "Res": "20"
+    },
+    "isCapturable": true,
+    "capturedIn": "Paralogue 6 - Herbal Remedy"
+  },
+  {
+    "name": "Haitaka",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Spear Fighter",
+    "startLevel": "10",
+    "baseStats": {
+      "HP": "31",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "16",
+      "Spd": "13",
+      "Lck": "7",
+      "Def": "11+1",
+      "Res": "6+1",
+      "Mov": "5"
+    },
+    "personalSkill": {},
+    "growthRates": {
+      "HP": "55",
+      "Str": "65",
+      "Mag": "5",
+      "Skl": "60",
+      "Spd": "60",
+      "Lck": "20",
+      "Def": "45",
+      "Res": "35"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "0",
+      "Skl": "+2",
+      "Spd": "+2",
+      "Lck": "-2",
+      "Def": "-2",
+      "Res": "0"
+    },
+    "baseClass": [
+      "Spear Fighter",
+      "Spear Master",
+      "Basara"
+    ],
+    "heartSets": {},
+    "partnerSets": {},
+    "buddySets": {},
+    "startingWeapons": {
+      "Lance": "B"
+    },
+    "startingClassGrowthRates": {
+      "HP": "15",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "5"
+    },
+    "isCapturable": true,
+    "capturedIn": "Conquest Chapter 9: Another Trial",
+    "difficultyStats": {
+      "Normal": {
+        "startLevel": "10",
+        "baseStats": {
+          "HP": "30",
+          "Str": "14",
+          "Mag": "0",
+          "Skl": "15",
+          "Spd": "12",
+          "Lck": "7",
+          "Def": "9+1",
+          "Res": "5+1",
+          "Mov": "5"
+        }
+      },
+      "Hard": {
+        "startLevel": "10",
+        "baseStats": {
+          "HP": "31",
+          "Str": "15",
+          "Mag": "0",
+          "Skl": "16",
+          "Spd": "13",
+          "Lck": "7",
+          "Def": "11+1",
+          "Res": "6+1",
+          "Mov": "5"
+        }
+      },
+      "Lunatic": {
+        "startLevel": "10",
+        "baseStats": {
+          "HP": "31",
+          "Str": "15",
+          "Mag": "0",
+          "Skl": "16",
+          "Spd": "13",
+          "Lck": "7",
+          "Def": "11+1",
+          "Res": "6+1",
+          "Mov": "5"
+        }
+      }
+    }
+  },
+  {
+    "name": "Kumagera",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Oni Chieftain",
+    "startLevel": "1",
+    "baseStats": {
+      "HP": "38",
+      "Str": "23",
+      "Mag": "14",
+      "Skl": "13",
+      "Spd": "14",
+      "Lck": "5",
+      "Def": "21",
+      "Res": "13",
+      "Mov": "6"
+    },
+    "personalSkill": {},
+    "growthRates": {
+      "HP": "75",
+      "Str": "75",
+      "Mag": "25",
+      "Skl": "45",
+      "Spd": "30",
+      "Lck": "15",
+      "Def": "65",
+      "Res": "15"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "0",
+      "Skl": "+1",
+      "Spd": "0",
+      "Lck": "-1",
+      "Def": "+1",
+      "Res": "-1"
+    },
+    "baseClass": [
+      "Oni Savage",
+      "Oni Chieftain",
+      "Blacksmith"
+    ],
+    "heartSets": {},
+    "partnerSets": {},
+    "buddySets": {},
+    "startingWeapons": {
+      "Axe": "A",
+      "Tome": "B"
+    },
+    "startingClassGrowthRates": {
+      "HP": "10",
+      "Str": "20",
+      "Mag": "15",
+      "Skl": "0",
+      "Spd": "10",
+      "Lck": "0",
+      "Def": "20",
+      "Res": "5"
+    },
+    "isCapturable": true,
+    "capturedIn": "Conquest Chapter 14: Voice of Paradise",
+    "difficultyStats": {
+      "Normal": {
+        "startLevel": "1",
+        "baseStats": {
+          "HP": "36",
+          "Str": "20",
+          "Mag": "13",
+          "Skl": "12",
+          "Spd": "13",
+          "Lck": "5",
+          "Def": "19",
+          "Res": "11",
+          "Mov": "6"
+        }
+      },
+      "Hard": {
+        "startLevel": "1",
+        "baseStats": {
+          "HP": "38",
+          "Str": "23",
+          "Mag": "14",
+          "Skl": "13",
+          "Spd": "14",
+          "Lck": "5",
+          "Def": "21",
+          "Res": "13",
+          "Mov": "6"
+        }
+      },
+      "Lunatic": {
+        "startLevel": "1",
+        "baseStats": {
+          "HP": "38",
+          "Str": "23",
+          "Mag": "14",
+          "Skl": "13",
+          "Spd": "14",
+          "Lck": "5",
+          "Def": "21",
+          "Res": "13",
+          "Mov": "6"
+        }
+      }
+    }
+  },
+  {
+    "name": "Gazak",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Fighter",
+    "startLevel": "Varies",
+    "baseStats": {
+      "HP": "–",
+      "Str": "–",
+      "Mag": "–",
+      "Skl": "–",
+      "Spd": "–",
+      "Lck": "–",
+      "Def": "–",
+      "Res": "–",
+      "Mov": "5"
+    },
+    "personalSkill": {},
+    "growthRates": {
+      "HP": "95",
+      "Str": "60",
+      "Mag": "5",
+      "Skl": "40",
+      "Spd": "40",
+      "Lck": "20",
+      "Def": "70",
+      "Res": "15"
+    },
+    "maxStats": {
+      "Str": "+1",
+      "Mag": "-1",
+      "Skl": "-2",
+      "Spd": "-2",
+      "Lck": "-2",
+      "Def": "+3",
+      "Res": "+3"
+    },
+    "baseClass": [
+      "Fighter",
+      "Berserker",
+      "Hero"
+    ],
+    "heartSets": {},
+    "partnerSets": {},
+    "buddySets": {},
+    "startingWeapons": {
+      "Axe": "B"
+    },
+    "startingClassGrowthRates": {
+      "HP": "20",
+      "Str": "20",
+      "Mag": "0",
+      "Skl": "15",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "5",
+      "Res": "0"
+    },
+    "isCapturable": true,
+    "capturedIn": "Paralogue 16 - Abducted"
+  },
+  {
+    "name": "Senno",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Apothecary",
+    "startLevel": "Varies",
+    "baseStats": {
+      "HP": "–",
+      "Str": "–",
+      "Mag": "–",
+      "Skl": "–",
+      "Spd": "–",
+      "Lck": "–",
+      "Def": "–",
+      "Res": "–",
+      "Mov": "5"
+    },
+    "personalSkill": {},
+    "growthRates": {
+      "HP": "65",
+      "Str": "60",
+      "Mag": "20",
+      "Skl": "60",
+      "Spd": "35",
+      "Lck": "40",
+      "Def": "50",
+      "Res": "30"
+    },
+    "maxStats": {
+      "Str": "-2",
+      "Mag": "+2",
+      "Skl": "0",
+      "Spd": "+1",
+      "Lck": "+1",
+      "Def": "-3",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Apothecary",
+      "Merchant",
+      "Mechanist"
+    ],
+    "heartSets": {},
+    "partnerSets": {},
+    "buddySets": {},
+    "startingWeapons": {
+      "Bow": "B"
+    },
+    "startingClassGrowthRates": {
+      "HP": "20",
+      "Str": "20",
+      "Mag": "0",
+      "Skl": "10",
+      "Spd": "10",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "5"
+    },
+    "isCapturable": true,
+    "capturedIn": "Paralogue 20: Ultimate Power"
+  },
+  {
+    "name": "Zhara",
+    "gender": "M",
+    "isChild": false,
+    "fathers": [],
+    "mothers": [],
+    "startingClass": "Mercenary",
+    "startLevel": "Varies",
+    "baseStats": {
+      "HP": "–",
+      "Str": "–",
+      "Mag": "–",
+      "Skl": "–",
+      "Spd": "–",
+      "Lck": "–",
+      "Def": "–",
+      "Res": "–",
+      "Mov": "5"
+    },
+    "personalSkill": {},
+    "growthRates": {
+      "HP": "60",
+      "Str": "50",
+      "Mag": "10",
+      "Skl": "55",
+      "Spd": "50",
+      "Lck": "65",
+      "Def": "45",
+      "Res": "30"
+    },
+    "maxStats": {
+      "Str": "-2",
+      "Mag": "+2",
+      "Skl": "-2",
+      "Spd": "+1",
+      "Lck": "+3",
+      "Def": "-3",
+      "Res": "+1"
+    },
+    "baseClass": [
+      "Mercenary",
+      "Hero",
+      "Bow Knight"
+    ],
+    "heartSets": {},
+    "partnerSets": {},
+    "buddySets": {},
+    "startingWeapons": {
+      "Sword": "B"
+    },
+    "startingClassGrowthRates": {
+      "HP": "10",
+      "Str": "15",
+      "Mag": "0",
+      "Skl": "20",
+      "Spd": "15",
+      "Lck": "5",
+      "Def": "10",
+      "Res": "5"
+    },
+    "isCapturable": true,
+    "capturedIn": "Paralogue 21 - Bright Smile"
+  }
+]

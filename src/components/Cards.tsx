@@ -27,6 +27,12 @@ export default function Cards({ cards, isLoading, character, setCurrentCharacter
                         <img className='sprite'
                             src={`/sprites/${card.name}/${card.name}-${card.startingClass}.gif`}
                             alt={`${card.name} sprite`}
+                            onError={e => {
+                                // e.g. Candace has no sprites of her own
+                                if (!e.currentTarget.src.includes('default_sprites')) {
+                                    e.currentTarget.src = `/sprites/default_sprites/${card.gender}-${card.startingClass}.gif`;
+                                }
+                            }}
                         />
                         <p>{card.name}</p>
                     </div>

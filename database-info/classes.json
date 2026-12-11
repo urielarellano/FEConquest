@@ -2106,15 +2106,15 @@
       "Staff": "A"
     },
     "skills": {
-      "Darting Blow": [
-        "1",
-        "When user triggers the battle, follow up attack speed +5",
-        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_58.png"
+      "Renewal": [
+        "5",
+        "Recover 30% HP at the start of the user's Turn",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_94.png"
       ],
-      "Camaraderie": [
-        "10",
-        "Recover 10% HP at the start of the user's Turn if there are allies within a 2 tile radius",
-        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_93.png"
+      "Countermagic": [
+        "15",
+        "When the enemy triggers the battle and inflicts magical damage, the enemy receives the same damage",
+        "https://serenesforest.net/wp-content/uploads/2015/06/fe15skill_38.png"
       ]
     },
     "classGrowthRates": {
