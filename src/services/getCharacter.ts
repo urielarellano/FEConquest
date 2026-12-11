@@ -79,7 +79,8 @@ export async function getCharacter(character_name: string, game: Game): Promise<
             Boon: data.Boon,
             Bane: data.Bane,
             pairUpSBonus: data.pairUpSBonus,
-            pairUpRanks: data.pairUpRanks
+            pairUpRanks: data.pairUpRanks,
+            capturedIn: data.capturedIn
         }
         return character;
     } catch(err) {

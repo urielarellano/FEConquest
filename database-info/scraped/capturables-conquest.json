@@ -314,7 +314,7 @@
       "Res": "5"
     },
     "isCapturable": true,
-    "capturedIn": "Conquest Chapter 9: Another Trial",
+    "capturedIn": "Conquest Chapter 9 - Another Trial",
     "difficultyStats": {
       "Normal": {
         "startLevel": "10",
@@ -422,7 +422,7 @@
       "Res": "5"
     },
     "isCapturable": true,
-    "capturedIn": "Conquest Chapter 14: Voice of Paradise",
+    "capturedIn": "Conquest Chapter 14 - Voice of Paradise",
     "difficultyStats": {
       "Normal": {
         "startLevel": "1",
@@ -592,7 +592,7 @@
       "Res": "5"
     },
     "isCapturable": true,
-    "capturedIn": "Paralogue 20: Ultimate Power"
+    "capturedIn": "Paralogue 20 - Ultimate Power"
   },
   {
     "name": "Zhara",

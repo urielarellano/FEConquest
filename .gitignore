@@ -45,3 +45,6 @@ next-env.d.ts
 
 # python cache
 __pycache__/
+
+# scraper page cache (re-created by the scrapers with --cache)
+/web-scrapes/cache/

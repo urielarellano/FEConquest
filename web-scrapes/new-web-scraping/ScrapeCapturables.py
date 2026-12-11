@@ -3,7 +3,7 @@
 Nothing here touches the database. The result is two JSON files to review, in
 the same shape as the adult records in new-characters, plus:
     isCapturable    true
-    capturedIn      where they're captured, e.g. "Conquest Chapter 9: Another Trial"
+    capturedIn      where they're captured, e.g. "Conquest Chapter 9 - Another Trial"
     difficultyStats only for the three with fixed stats (Daniela, Haitaka, Kumagera):
                     {"Normal": {"startLevel": ..., "baseStats": {...}}, "Hard": ..., "Lunatic": ...}
 
@@ -165,7 +165,8 @@ def build_capturable(name, fetcher, classes):
     notes = []
 
     encounter_name, boxes = pick_encounter(name, encounters(soup))
-    captured_in = CAPTURED_IN.get(name, encounter_name)
+    # the wiki writes both "Paralogue 20: Ultimate Power" and "Paralogue 2 - Dragon Blood"
+    captured_in = CAPTURED_IN.get(name, encounter_name).replace(": ", " - ", 1)
 
     record = {
         "name": name,

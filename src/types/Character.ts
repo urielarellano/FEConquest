@@ -101,4 +101,7 @@ export type Character = {
     // Corrin and Corrin M's are ByTalent
     pairUpSBonus?: StatBonus | ByTalent<StatBonus>;
     pairUpRanks?: PairUpRanks | ByTalent<PairUpRanks>;
+
+    // capturables only, e.g. 'Paralogue 2 - Dragon Blood'
+    capturedIn?: string;
 };

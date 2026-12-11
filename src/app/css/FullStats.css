@@ -140,6 +140,13 @@
     font-size: 30px;
     font-weight: bold;
 }
+/* e.g. 'Revelation only', or where a capturable is captured */
+.character-note {
+    font-size: 15px;
+    font-style: italic;
+    text-align: center;
+    margin-top: -4px;
+}
 
 
 .class-info-panel {
@@ -160,4 +167,9 @@
     .class-info-panel {
         width: 81%;
     }
+}
+
+/* Birthright mode: warm instead of blue */
+.site.birthright .full-stats {
+  background: linear-gradient(110deg, rgb(250, 241, 232), rgb(238, 204, 178));
 }

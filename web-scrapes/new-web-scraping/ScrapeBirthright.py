@@ -175,10 +175,10 @@ IMAGES = {
     "Fuga": ("Fuuga_(FE14).png", None, "Fuga_Force_of_Gales_Heroes.png"),
     "Shiro": ("Shinonome_portrait.png", None, "Shiro_Attack.png"),
     "Kiragi": ("Kisaragi_fullportrait.png", None, "Kiragi_Fight.png"),
-    "Asugi": ("Grey_portrait.png", None, None),
+    "Asugi": ("Grey_portrait.png", "4Koma_Asugi.png", None),
     "Selkie": ("Kinu_portrait.png", "Selkie_Artwork.png", "Selkie_Heroes.png"),
-    "Hisame": ("Hisame.png", None, None),
-    "Mitama": ("Mitama_portrait.png", None, None),
+    "Hisame": ("Hisame.png", "4Koma_Hisame.png", None),
+    "Mitama": ("Mitama_portrait.png", "4Koma_Mitama.png", None),
     "Caeldori": ("Matoi_portrait.png", None, "Caeldori_Heroes.png"),
     "Rhajat": ("Rhajat_portrait.png", None, "Rhajat_Heroes.png"),
 }

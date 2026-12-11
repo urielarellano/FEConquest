@@ -230,3 +230,8 @@
         font-size: 11px;
     }
 }
+
+/* Birthright mode: light red instead of light purple (the yellow growth rates stay) */
+.site.birthright .max-stats table thead td {
+    background-color: #ffd7d7;
+}

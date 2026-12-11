@@ -237,3 +237,26 @@
         width: 60%;
     }
 }
+
+/* Birthright mode: warm instead of blue */
+@media screen and (max-width: 760px) {
+    .site.birthright .class-choices {
+        background: linear-gradient(100deg, rgb(250, 241, 232), rgb(236, 190, 160));
+    }
+}
+
+/* Birthright mode: light blue dropdown buttons, the opposite of the warm
+   background (Conquest has light red ones against its blue background) */
+.site.birthright .dropdown-button {
+    background: rgb(228, 236, 255);
+    border-color: rgb(186, 203, 241);
+}
+.site.birthright .dropdown-button:hover {
+    background: rgb(217, 225, 243);
+}
+@media screen and (max-width: 760px) {
+    .site.birthright .dropdown-button {
+        background: rgb(234, 240, 255);
+        border-color: rgb(200, 213, 238);
+    }
+}

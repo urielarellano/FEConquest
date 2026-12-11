@@ -7,12 +7,6 @@ export function gameQuery(game: Game): string {
     return game === 'birthright' ? '?game=birthright' : '';
 }
 
-// read the game from the page URL (browser only)
-export function gameFromUrl(): Game {
-    const game = new URLSearchParams(window.location.search).get('game');
-    return game === 'birthright' ? 'birthright' : 'conquest';
-}
-
 // put the game in the page URL without reloading, so the link stays on that game
 export function setGameInUrl(game: Game) {
     const url = new URL(window.location.href);

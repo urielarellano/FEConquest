@@ -6,10 +6,16 @@ import { Card, Character } from '@/types/Character';
 import { CharClass } from '@/types/CharClass';
 import { EMPTY_CHARACTER } from '@/services/getCharacter';
 import { Game } from '@/lib/game';
+import { spriteFallback } from '@/lib/sprites';
 
 import { useEffect, useRef, useState } from 'react';
 import ClassBox from './ClassBox';
 import TalentDropdown from './TalentDropdown';
+
+// shown under the character's name in the detail view
+const CHARACTER_NOTES: Record<string, string> = {
+    Fuga: 'Revelation only',
+};
 
 interface StatsModalProps {
   cards: Card[]; // every character's card, fetched once in page.tsx
@@ -48,15 +54,10 @@ export default function StatsModal({ cards, game, character, setCurrentCharacter
     const adjustedFather = fatherHasTalents ? applyTalents(fatherInfo, boon, bane) : fatherInfo;
     const adjustedMother = motherHasTalents ? applyTalents(motherInfo, boon, bane) : motherInfo;
 
-    // if a character has no sprite for a class (e.g. Beruka as a Sky Knight),
-    // show the default sprite for their gender instead, like ClassBox does
+    // if a character has no sprite for a class (e.g. Beruka as a Sky Knight, or
+    // Sakura as a Monk), try the other-gender class, then the default sprites
     const defaultSpriteOnError = (name: string, className: string) =>
-        (e: React.SyntheticEvent<HTMLImageElement>) => {
-            const gender = cards.find(card => card.name === name)?.gender;
-            if (gender && !e.currentTarget.src.includes('default_sprites')) {
-                e.currentTarget.src = `/sprites/default_sprites/${gender}-${className}.gif`;
-            }
-        };
+        spriteFallback(name, cards.find(card => card.name === name)?.gender, className);
 
     // a parent's sprite in their starting class, for the father/mother dropdowns
     const parentSprite = (name: string) => {
@@ -294,6 +295,12 @@ export default function StatsModal({ cards, game, character, setCurrentCharacter
                             }}
                         />
                         <h1 className="character-name">{characterInfo.name}</h1>
+                        {CHARACTER_NOTES[characterInfo.name] && (
+                            <p className="character-note">{CHARACTER_NOTES[characterInfo.name]}</p>
+                        )}
+                        {characterInfo.capturedIn && (
+                            <p className="character-note">Captured in {characterInfo.capturedIn}</p>
+                        )}
                         </>
                     )}
                 </section>

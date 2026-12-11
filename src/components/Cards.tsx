@@ -4,14 +4,16 @@ import { Card } from '@/types/Character'
 interface CardProps {
   cards: Card[]; // fetched once in page.tsx, shared with the stats modal
   isLoading: boolean;
+  isSwitching: boolean; // switching games: the cards fade out until the new ones arrive
   character: string;
   setCurrentCharacter: React.Dispatch<React.SetStateAction<string>>;
+  footer?: React.ReactNode; // shown below the cards, e.g. the mobile game switch
 }
 
-export default function Cards({ cards, isLoading, character, setCurrentCharacter }: CardProps) {
+export default function Cards({ cards, isLoading, isSwitching, character, setCurrentCharacter, footer }: CardProps) {
 
     return (
-        <div className="cards-container">
+        <div className={`cards-container ${isSwitching ? 'switching' : ''}`}>
             <h1>Character list:</h1>
 
             {isLoading && (
@@ -152,6 +154,8 @@ export default function Cards({ cards, isLoading, character, setCurrentCharacter
                     )}
                 )}
             </div>
+
+            {footer}
         </div>
     )
 }
