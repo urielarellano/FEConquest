@@ -5,6 +5,7 @@ import { applyTalents, getTalentStat } from '@/services/applyTalents';
 import { Card, Character } from '@/types/Character';
 import { CharClass } from '@/types/CharClass';
 import { EMPTY_CHARACTER } from '@/services/getCharacter';
+import { Game } from '@/lib/game';
 
 import { useEffect, useRef, useState } from 'react';
 import ClassBox from './ClassBox';
@@ -12,11 +13,12 @@ import TalentDropdown from './TalentDropdown';
 
 interface StatsModalProps {
   cards: Card[]; // every character's card, fetched once in page.tsx
+  game: Game; // which game's characters to fetch
   character: string;
   setCurrentCharacter: React.Dispatch<React.SetStateAction<string>>;
 }
 
-export default function StatsModal({ cards, character, setCurrentCharacter }: StatsModalProps) {
+export default function StatsModal({ cards, game, character, setCurrentCharacter }: StatsModalProps) {
     const [characterInfo, setCharacterInfo] = useState<Character>(EMPTY_CHARACTER);
     const [classesInfo, setClassesInfo] = useState<CharClass[]>([]);
     const [motherInfo, setMotherInfo] = useState<Character>(EMPTY_CHARACTER);
@@ -160,7 +162,7 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
     async function fetchNextCharacter(character_name: string) {
         if (loading) return;
         setLoading(true);
-        const character_info = await getNextCharacter(character_name);
+        const character_info = await getNextCharacter(character_name, game);
         if (character_info.name !== '') {
             setCharacterInfo(character_info);
             setCurrentCharacter(character_info.name);
@@ -170,7 +172,7 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
     async function fetchPrevCharacter(character_name: string) {
         if (loading) return;
         setLoading(true);
-        const character_info = await getPrevCharacter(character_name);
+        const character_info = await getPrevCharacter(character_name, game);
         if (character_info.name !== '') {
             setCharacterInfo(character_info);
             setCurrentCharacter(character_info.name);
@@ -187,7 +189,7 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
 
     // get parent character info
     async function fetchParentInfo(parent_name: string) {
-        const parent_info = await getCharacter(parent_name);
+        const parent_info = await getCharacter(parent_name, game);
         if (parent_info.gender === 'M' || 
             (character === 'Kana F' && parent_info.name === 'Corrin') ||
             (character === 'Shigure' && parent_info.name === 'Corrin')) {
@@ -204,7 +206,7 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
         setBane('');
 
         async function fetchData() {
-            const character_info = await getCharacter(character);
+            const character_info = await getCharacter(character, game);
             setCharacterInfo(character_info);
 
             const start_classes_string = character_info.baseClass.join(",");
@@ -220,7 +222,7 @@ export default function StatsModal({ cards, character, setCurrentCharacter }: St
             }
         }
         fetchData();
-    }, [character]);
+    }, [character, game]);
 
 
     useEffect(() => {

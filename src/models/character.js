@@ -85,7 +85,23 @@ const characterSchema = new mongoose.Schema({
     pairUpSBonus: { type: Object },
     // the same bonus split into C, B, A and S, used to work out children's
     pairUpRanks: { type: Object },
+
+    // capturable enemies, listed after everyone else
+    isCapturable: Boolean,
+    capturedIn: String,
+    // stats per difficulty, only for capturables with fixed stats
+    difficultyStats: { type: Object },
 });
 
+// Conquest and Birthright characters share a shape but live in separate collections
 const Character = mongoose.models.Character || mongoose.model('Character', characterSchema, 'new-characters');
+const BirthrightCharacter = mongoose.models.BirthrightCharacter
+    || mongoose.model('BirthrightCharacter', characterSchema, 'birthright-characters');
+
+// the model for a request's ?game= value; anything but 'birthright' means Conquest
+export function getCharacterModel(req) {
+    const game = new URL(req.url).searchParams.get('game');
+    return game === 'birthright' ? BirthrightCharacter : Character;
+}
+
 export default Character;

@@ -1,5 +1,6 @@
 import axios from 'axios';
 import { Character } from "@/types/Character";
+import { Game, gameQuery } from '@/lib/game';
 
 export const EMPTY_CHARACTER: Character = {
     name: '',
@@ -35,11 +36,11 @@ export const EMPTY_CHARACTER: Character = {
     buddySets: {}
 };
 
-// parameter: name of character as a string
+// parameters: name of character as a string, and which game's characters to look in
 // returns a Character object
-export async function getCharacter(character_name: string): Promise<Character> {
+export async function getCharacter(character_name: string, game: Game): Promise<Character> {
     try {
-        const response = await axios.get<Character>(`/api/characters/${character_name}`);
+        const response = await axios.get<Character>(`/api/characters/${character_name}${gameQuery(game)}`);
         const data = response.data;
 
         const character: Character = {
@@ -87,17 +88,17 @@ export async function getCharacter(character_name: string): Promise<Character> {
     }
 }
 
-export async function getPrevCharacter(character_name: string): Promise<Character> {
+export async function getPrevCharacter(character_name: string, game: Game): Promise<Character> {
     try {
-        return getCharacter(`${character_name}/prev`)
+        return getCharacter(`${character_name}/prev`, game)
     } catch (err) {
         return EMPTY_CHARACTER;
     }
 }
 
-export async function getNextCharacter(character_name: string): Promise<Character> {
+export async function getNextCharacter(character_name: string, game: Game): Promise<Character> {
     try {
-        return getCharacter(`${character_name}/next`)
+        return getCharacter(`${character_name}/next`, game)
     } catch (err) {
         return EMPTY_CHARACTER;
     }

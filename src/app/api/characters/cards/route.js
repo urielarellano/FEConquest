@@ -1,7 +1,8 @@
-import Character from '@/models/character';
+import { getCharacterModel } from '@/models/character';
 import { connectToDB } from '@/lib/mongoose';
 
-export async function GET() {
+export async function GET(req) {
+  const Character = getCharacterModel(req);
   try {
     await connectToDB();
     const cards = await Character.find(

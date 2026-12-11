@@ -1,7 +1,8 @@
-import Character from '@/models/character';
+import { getCharacterModel } from '@/models/character';
 import { connectToDB } from '@/lib/mongoose';
 
 export async function GET(req, context) {
+  const Character = getCharacterModel(req);
   const { params } = context;
   try {
     const parries = await params;

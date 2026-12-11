@@ -1,11 +1,11 @@
 import axios from 'axios';
 import { Card } from "@/types/Character";
-import { CharClass } from '@/types/CharClass';
+import { Game, gameQuery } from '@/lib/game';
  
 // return an array of Card objects (all character cards)
-export async function getCards(): Promise<Card[]> {
+export async function getCards(game: Game): Promise<Card[]> {
     try {
-        const response = await axios.get<Card[]>('/api/characters/cards');
+        const response = await axios.get<Card[]>(`/api/characters/cards${gameQuery(game)}`);
         const data = response.data;
 
         const cards: Card[] = data.map(card => {
