@@ -17,6 +17,16 @@
     align-items: center;
     gap: 5px;
 }
+/* Each dropdown gets z-index 1 from the global * rule, which (as flex items)
+   gives each its own layer, so an open menu was drawn under the dropdowns
+   after it (e.g. Kana's Set Class / Father menus under her Boon and Bane).
+   Lift whichever dropdown has its menu open above the rest. */
+.choose-class:has(.dropdown-menu),
+.choose-father:has(.dropdown-menu),
+.choose-mother:has(.dropdown-menu),
+.choose-talent:has(.dropdown-menu) {
+    z-index: 10;
+}
 
 .dropdown-button {
     background: rgb(255, 228, 228);

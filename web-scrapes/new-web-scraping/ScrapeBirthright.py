@@ -145,7 +145,7 @@ CLASS_ALIASES = {"Weapon Master": "Master of Arms", "Puppeteer": "Mechanist"}
 FUGA_SKILL = {
     "Wind Disciple": [
         "Grants Hit rate and Avoid +10 when HP is less than full",
-        "https://static.wikia.nocookie.net/fireemblem/images/d/de/Wind_Blood.png/revision/latest?cb=20150627032629",
+        "/skill_icons/Wind_Disciple.png",  # self-hosted: the wiki blocks images shown on other sites
     ]
 }
 
